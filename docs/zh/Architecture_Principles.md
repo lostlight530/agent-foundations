@@ -1908,3 +1908,28 @@ Agent 等变性要求 `Π(D2, iota(A)) = iota(Π(D1,A))`：对不含特殊语义
 - UNKNOWN_RETAINED：全文详细论证、provider 语义、真实效果对账与实测性能。
 - NEXT_RETEST_CONDITION：固定工具及远端效果端 revision，注入派发前丢失与提交后确认丢失，保存相同客户端观察和独立效果端回执；验证幂等范围与有效期，并对照本地只读工具。
 - 已执行精确 API 读取；完整工作树获取、FOUNDATION/validate.py、合同测试及远端失败实验 NOT_EXECUTED。W47 Cascade 保留；W48 及 11 月结算 NOT_DUE。仅向中英文 Architecture Principles owner append-only；来源登记、Verified Core、旧 Jules/GPT 历史及 Runtime 不变。Draft 等待 Human Maintainer。
+
+
+## 2026-11-29 GPT Native Daily — Fate-sharing：先确定权威任务状态的生命周期
+
+**Canonical task：** foundations/research/daily；**容器：** Architecture Principles；**Producer：** GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY；逻辑日 2026-11-29 Asia/Shanghai；**研究身份：** foundations/research/daily/2026-11-29/fate-sharing-task-owner；base main eb20c411db6bf274ba5df97e8d3b867911a3731f。证据合同 blob 405085ee8c3d61075cd09b1c558059a6b788786a；来源登记 blob 5c569375d640eaed7eb4eb787515ff4beb1ceb19。对登记表、四个英文领域容器及 canonical ARCHITECTURE 检索精确标题、DOI 与 fate-sharing 字符串未命中；这仅是有限词法去重，不是全部历史语义新颖性证明。
+
+### 原始学术来源与有限机制
+- David D. Clark，*The Design Philosophy of the DARPA Internet Protocols*，ACM SIGCOMM 1988，106–114 页，会议论文 DOI [10.1145/52324.52336](https://doi.org/10.1145/52324.52336)。2026-11-29 查阅[大学托管的原论文扫描件](https://courses.washington.edu/ee461/handouts/clark88.pdf)第 3–4 节及渲染的 107–108 页。1988 年历史来源，并非 11 月新发表；另一个期刊载体不增加独立研究数。
+- Clark 讨论将关键传输同步状态置于通信端点，使中间网络故障不必抹掉仍存活的会话。在该模型下，依赖某状态的实体本身丧失时，可以接受同时丧失其状态。架构把生存性置于较高优先级，并将更多信任交给主机算法；原文不保证端点崩溃恢复、所有协议无状态或外部效果持久化。
+- 五轴候选：CLAIM=SUPPORTED（有限历史设计论证）；EVIDENCE=E2_PEER_REVIEWED（SIGCOMM 原论文、已查阅相关节）；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED。FULL_TEXT_SUPPORTED 仅指上述节级命题，而非全篇核验。不新增 Sxx 或 AF-*，不提升定理或本地能力。
+
+### 架构映射与 Counterevidence Gate
+- 先定义逻辑任务 owner 与终止条件，再放置关键状态。可替换 worker、模型会话、connector 或 transport 的寿命不能直接等同于跨该组件持续的任务。若组件 C 丢失而任务 T 仍有效时，关键状态 S 变得无法恢复，则该放置方式违反候选任务连续性约束。这是设计谓词，并非从 TCP 推导的定理。
+- 候选状态类别：推理临时缓存可随 worker 消失；审批作用域、未结效果身份、checkpoint revision 与对账义务可能必须跨 worker 保留。由真实逻辑 owner 或具备独立恢复合同的服务持有。某接口无状态不意味着这些状态不需要存在。
+- 负例（概念 fixture，NOT_EXECUTED）：worker A 获得有效审批并派发远端效果，记录结果之前崩溃；worker B 恢复仍有效的逻辑任务，但效果身份只在 A 内存中而丢失。checkpoint 无法单独区分提交与未派发，仍需独立效果端证据。反向边界：若合同明确任务随 worker 终止且不存在未结效果债务，临时 scratch 仅存于该 worker 可以合理。复制及持久化另有一致性、保留、权限与可用性义务。
+- 与 11-22 端到端正确性（充分终态证据应位于何处）和 11-26 部分失败（客户端观察能推断什么）区分：fate-sharing 问的是哪一个实体的失效允许抹去哪些状态。这些是互补的架构问题，不是彼此独立的运行确认。
+
+### EVIDENCE_DELTA
+- NEW_EVIDENCE：查阅 Clark 原论文第 3–4 节，提取明确的状态放置与生命周期权衡，不声明新出版。
+- CORRECTED_INTERPRETATION：transport 或 worker 无状态 != 逻辑任务无状态；进程丢失 != 已授权任务终止。
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION；中英同源。
+- NEW_COUNTEREVIDENCE：worker 丢失但任务仍有效且效果身份未结；反向对照无效果债务的 worker 生命周期任务。
+- UNKNOWN_RETAINED：实际 task owner 策略、store/replica 故障域、跨 worker 审批有效性、恢复行为与实测效果对账。
+- NEXT_RETEST_CONDITION：固定真实 task owner、worker 与权威效果端；在派发前后、提交后回执前注入 worker 崩溃，观察任务身份存续、状态恢复、审批作用域、独立效果读回与重放授权。
+- 已执行精确 API 读取和原文节级查阅；完整工作树、FOUNDATION/validate.py、跨领域语义去重及恢复实验 NOT_EXECUTED。W48 和 11 月未关闭；此前已闭合周未重新完整审核。仅对中英文 Architecture Principles append-only；登记表、Verified Core、历史内容与 Runtime 不变。Draft 等待 Human Maintainer。
