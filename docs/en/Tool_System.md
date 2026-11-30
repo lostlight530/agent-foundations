@@ -1418,3 +1418,27 @@ The paper's security object is a behavior *family* under contexts, not merely th
 - **UNKNOWN_RETAINED:** permission-state coupling, real provider receipt semantics, multi-service atomicity, implementation in this repository, theorem/experiment reproduction, source registry admission.
 - **NEXT_RETEST_CONDITION:** pin exact actor grant, tool resource/revision and provider sandbox; inject response loss/crash and control retries; retain operation IDs, effect/readback records, authorization decisions and terminal stdout/stderr/exit for an independent verifier.
 - **Delivery:** only append to the original `docs/en/Tool_System.md` and corresponding Chinese owner; all earlier Jules/GPT historical bytes remain unchanged. Full checkout, `FOUNDATION/validate.py`, theory replication, permission tools, external effect sink and regression tests: **NOT_EXECUTED** in this Weekly. November Monthly **NOT_DUE**. Human Maintainer approval and merge pending.
+
+## 2026-W48 Weekly Research Cascade — tools — remote effects and proof obligations
+
+- Canonical task: foundations/research/weekly; closed ISO W48, 2026-11-23 through 2026-11-29 Asia/Shanghai; actual synthesis 2026-11-30. GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY. Base main fb17f47dc6eb988162363434c35fe812f976d0a2; run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade; domain Tool_System.
+- Exact eight current bilingual owning files read at the pinned base; seven Daily research identities matched by date/domain across EN/ZH (Memory 2, Collaboration 3, Architecture 2, Tool 0). Full source identity matrix in the Architecture W48 section. Original evidence grade retained; no new Source Registry or Verified Core promotion. Governing EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a, SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19 and MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2.
+- Exact base EN/ZH blob pair: 5f83dd2f8e69f5a29b7b1ef8d4fea58145e56c75 / 2ff59dcf50cbbfaed63b78dc92abe20277f70a0e. W49 November 30 excluded from closed-week inputs. Daily source limitations and producer identities are inherited; original papers, proofs and experiments not independently replayed this week.
+
+### Bounded cross-domain weaving
+- No new Tool-owned W48 Daily chunk was found in either language. This is a legitimate coverage distribution, not a missing invented Daily. The Weekly maps seven existing research units to the Tool owner only where the effect boundary is relevant.
+- Nov26 Waldo: identical client timeout can mean no dispatch or committed effect with missing response. Nov25 Burrows: recipient-side fencing can reject stale requests under its assumptions, not authenticate payload or guarantee deduplication. Nov24 Gray–Lamport: decision agreement is not sink settlement. Keep each source's original evidence level (E5, E2, E4 respectively).
+- Nov29 Clark motivates retaining operation identity across a replaceable worker; Nov27 termination detection does not resolve a pending remote effect. Nov23 cut and Nov28 write skew bound state observation and concurrent decision invariants, not Tool authorization.
+- Candidate effect receipt chain: (actor_grant, action_id, resolved_target/revision, payload_digest, owner_epoch, dispatch_id, provider_idempotency_scope, response, sink_effect_id, readback, reconciliation_cutoff). Require the task postcondition separately; absence of a response or a completed worker cannot settle the effect.
+- Counterexamples: stale grant with valid schema, identical timeout with opposite sink states, valid epoch reused for duplicate effect, restored checkpoint with unresolved operation. Positive control: authoritative pre-dispatch rejection or a scoped idempotency/readback contract can reduce uncertainty. These are design fixtures, NOT_EXECUTED here.
+- Retest against actual pinned sink/provider: enforce authorization and fencing independently, inject response loss before/after commit, vary operation identity and idempotency expiry, observe authoritative effect state and user-intended postcondition. No Tool runtime capability or deployed defense is established.
+
+### Five-axis boundary and EVIDENCE_DELTA
+- CLAIM=PROPOSED for the cross-domain Agent mapping; original bounded paper claims retain their stated levels. EVIDENCE=INHERITED_ORIGINAL_SURFACES (E2/E4/E5 as specified in source records); MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. No new Sxx or AF-* admission.
+- NEW_EVIDENCE: exact bilingual source custody and explicit cross-domain proof-obligation relations, not a new external experiment.
+- CORRECTED_INTERPRETATION: local/state/coordination observations do not establish authorized external completion.
+- UNCHANGED_BOUNDARY: PAPER != MAPPING != IMPLEMENTATION != VALIDATION; EN/ZH one research identity.
+- NEW_COUNTEREVIDENCE: bounded domain counterexamples above; original Daily controls retain their independent execution identity.
+- UNKNOWN_RETAINED: actual runtime, source/full-proof coverage, authorization, effect and validation.
+- NEXT_RETEST_CONDITION: named revision, exact state/operation identities, independent authority and outcome oracles, controlled positive and negative cases.
+- Actual pinned API/body/identity reads performed; full FOUNDATION/validate.py, paper reproduction, local runtime and independent external tests NOT_EXECUTED. Append-only existing owner pair, no historic rewrite, registry/core/host changes. W48 closed; November natural month OPEN. Draft awaits Human Maintainer.
