@@ -3077,3 +3077,27 @@ Theorem 4 给出普通拓扑下的不可能性结果：如果没有可信方位�
 - UNKNOWN_RETAINED：真实 Agent 委派账、持久化债务恢复、通道语义、效果状态、本地实现与独立证明。
 - NEXT_RETEST_CONDITION：固定有限根任务及 epoch，注入子任务延迟确认、重复投递、重启、外部效果超时；独立比较根空闲、未结算义务、权威效果收据和人工后置条件。
 - 已实际读取固定 GitHub API 与档案原文；本地 git clone DNS 失败（exit 128）。Foundation 完整 validator、证明复验、委派运行实验 NOT_EXECUTED。W48 与十一月自然月结算 NOT_DUE。只追加现有中英文 Collaboration 文件，不改历史、Source Registry、Verified Core 或 Runtime。Draft 等待 Human Maintainer。
+
+## 2026-W48 Weekly Research Cascade — 协作——决定、所有权、终止与结算
+
+- Canonical task：foundations/research/weekly；已闭合 ISO W48，2026-11-23 至 2026-11-29 Asia/Shanghai；实际编织 2026-11-30。GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY。base main fb17f47dc6eb988162363434c35fe812f976d0a2；run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade；domain Collaboration_System。
+- 固定 base 实际读取八份中英文 owner，七个 Daily 科研身份按日期/领域中英匹配（Memory 2、Collaboration 3、Architecture 2、Tool 0）。完整来源身份矩阵见 Architecture W48。保留原证据等级，不晋级 Source Registry 或 Verified Core。权威 EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a、SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19、MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2。
+- 精确 base EN/ZH blob 对：cd6d3a99b92965d2af4093054b482744d3009512 / 103a645418dd5952e783a2c8bbb11abce3fa0e2d。11 月 30 日 W49 排除。继承 Daily 原始来源限制及 producer；本周未独立复演论文、证明、实验。
+
+### 有界跨容器编织
+- 三个直接 Daily owner：11-24 Gray–Lamport（E4 预印本摘要，期刊元数据独立）、11-25 Burrows（E2 OSDI 选定章节）、11-27 Dijkstra–Scholten（E5 档案手稿，出版身份独立）。三个来源的故障模型和证明对象不同，不是某个完成保证的三次互证。
+- 提交共识可与外部结算未知并存；advisory ownership 可能需要接收端检查且不能自动去重；根任务返回 idle 时仍可能存在后代确认债务。封闭计算假设下的终止检测不推出用户任务成功。
+- 11-26 部分失败歧义和 11-29 fate-sharing 只作为恢复的不同候选约束。11-23 一致切面只有因果/状态作用域匹配才有助于观察债务。11-28 写偏斜提醒：各自有效的投票可能违反共同应用不变量。
+- 候选协作合同：(root_task_id, logical_owner, epoch, delegation_id, parent_id, participant_vote, decision_id, outstanding_obligation, sink_fence, operation_id, authoritative_effect_state, reconciliation_cutoff)。终端响应不是关闭义务账。
+- 反例：父回调后后代仍在延迟执行；旧请求早于 sink 获知新 epoch；COMMIT 共识后远端回执丢失导致重放。反向对照：封闭有限只读计算可在无外部结算义务时终止。均为概念反例，Weekly NOT_EXECUTED。
+- 复验：固定有限 root 与显式准入关闭；注入参与者/协调者丢失、重复回调、旧 epoch、重启与 commit 后响应丢失。分别观测投票、持久决定、后代债务、独立授权与效果读回。不声称实现多 Agent 传输、共识或 fencing。
+
+### 五轴与 EVIDENCE_DELTA
+- 跨领域 Agent 映射 CLAIM=PROPOSED；原论文有限命题保留原状态。EVIDENCE=INHERITED_ORIGINAL_SURFACES（原记录指定 E2/E4/E5）；MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED。不新增 Sxx 或 AF-*。
+- NEW_EVIDENCE：精确双语来源保全及明确的跨领域证明义务关系，不是新增外部实验。
+- CORRECTED_INTERPRETATION：局部、状态或协调观察不建立已授权外部完成。
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION；中英文同一科研身份。
+- NEW_COUNTEREVIDENCE：上述有界领域反例；原 Daily 对照保留独立执行身份。
+- UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
+- NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
+- 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
