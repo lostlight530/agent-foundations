@@ -1804,3 +1804,27 @@ serial control: {'a': 0, 'b': 1} invariant: True
 **五轴与 Evidence Delta。** CLAIM=SUPPORTED 仅限原文读/写偏斜的有限区分；记忆 witness 映射 CLAIM=PROPOSED。EVIDENCE=E2_PEER_REVIEWED（指定原文页）加独立抽象反例与外部提案；MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE；IMPLEMENTATION=NOT_IMPLEMENTED；Agent 记忆合同 VALIDATION=NOT_TESTED。NEW_EVIDENCE：读一致性与不变量保持的机制区分、真实执行的不同写集反例。CORRECTED_INTERPRETATION：同一快照不证明并发更新安全。UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION。NEW_COUNTEREVIDENCE：各自有效的退役操作可共同删除全部 witness。UNKNOWN_RETAINED：真实存储隔离、约束强制、授权、注册表准入、运行结果。NEXT_RETEST_CONDITION：固定存储引擎/版本和事务策略，构造 read skew/write skew 对照，记录读写集、提交/回滚及权威提交后约束检查；独立验证授权和持久性。
 
 **交付。** 仅 append 既有 EN/ZH Memory System，保留 Jules/GPT 历史、注册表、Verified Core、其它领域与 runtime。完整 FOUNDATION/validate.py、论文证明复现、真实记忆集成、ADK 测试 NOT_EXECUTED。需 Human Maintainer 审查；Draft 不证明 main 已保留。
+
+## 2026-W48 Weekly Research Cascade — 记忆——一致观察不是保持不变量的恢复
+
+- Canonical task：foundations/research/weekly；已闭合 ISO W48，2026-11-23 至 2026-11-29 Asia/Shanghai；实际编织 2026-11-30。GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY。base main fb17f47dc6eb988162363434c35fe812f976d0a2；run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade；domain Memory_System。
+- 固定 base 实际读取八份中英文 owner，七个 Daily 科研身份按日期/领域中英匹配（Memory 2、Collaboration 3、Architecture 2、Tool 0）。完整来源身份矩阵见 Architecture W48。保留原证据等级，不晋级 Source Registry 或 Verified Core。权威 EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a、SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19、MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2。
+- 精确 base EN/ZH blob 对：6c667a959c70367ce69aa523f27d5c7ebaa1b33c / cdf24f4ab2e4a37b03e3cdfa0050e9f8b2e9ff10。11 月 30 日 W49 排除。继承 Daily 原始来源限制及 producer；本周未独立复演论文、证明、实验。
+
+### 有界跨容器编织
+- 11-23 Chandy–Lamport 与 11-28 Berenson 等是 Memory 两个直接 owner 输入，均为 E2 原文选定页。前者双进程切面对照与后者不相交写入对照属于不同谓词。一致快照不证明新操作后的可达性正确或持久恢复。
+- 某 memory witness 在一个合法切面中存在，却可在联合不安全的维护操作中消失。因果一致切面不自动保持应用不变量；反过来，应用不变量也可独立于时钟同时性得到强制执行。
+- 11-29 Clark 只作为状态寿命的设计类比：逻辑任务跨 worker 存活时，其决定性证据身份可能需要独立保留；worker 临时对象也可有意过期。11-24 commit 与 11-27 termination 是不同证明义务，不是 Memory 新独立来源。
+- 候选记录：(task_owner, source_witness_id, source_revision, store_identity, read_cut, read_set, write_set, retention_invariant_id, commit_or_abort, postcommit_oracle, authority_grant)。核对原始来源与实际保留状态，不以摘要相同或路径相同代替。
+- 复验：不一致分布式切面、一致旧切面、不相交写偏斜、已提交 witness reopen、效果前后 worker 丢失。要求权威不变量 oracle 与恢复身份；不声称部署或证明复演。
+- 共享 ADK #8415 线索继承 11-28，也出现在 GAS。作者层读事务提案与抽象写偏斜反例或 Memory System 实现不是同一证据。
+
+### 五轴与 EVIDENCE_DELTA
+- 跨领域 Agent 映射 CLAIM=PROPOSED；原论文有限命题保留原状态。EVIDENCE=INHERITED_ORIGINAL_SURFACES（原记录指定 E2/E4/E5）；MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED。不新增 Sxx 或 AF-*。
+- NEW_EVIDENCE：精确双语来源保全及明确的跨领域证明义务关系，不是新增外部实验。
+- CORRECTED_INTERPRETATION：局部、状态或协调观察不建立已授权外部完成。
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION；中英文同一科研身份。
+- NEW_COUNTEREVIDENCE：上述有界领域反例；原 Daily 对照保留独立执行身份。
+- UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
+- NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
+- 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
