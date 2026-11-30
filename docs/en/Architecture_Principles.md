@@ -1917,3 +1917,26 @@ Delivery: append-only bilingual Daily research in the two existing Architecture 
 - UNKNOWN_RETAINED: actual task-owner policy, store/replica failure domain, cross-worker approval validity, recovery behavior and measured effect reconciliation.
 - NEXT_RETEST_CONDITION: pin a real task owner, worker and authoritative sink; inject worker death before/after dispatch and after commit but before receipt; observe surviving task identity, state retrieval, approval scope, independent effect readback and whether replay is authorized.
 - Exact API reads and source section review executed; full checkout, FOUNDATION/validate.py, cross-domain semantic deduplication and recovery experiment NOT_EXECUTED. W48/November not closed; previous closed-week completeness not reaudited. Append-only paired EN/ZH Architecture Principles; registry, Verified Core, historical text and runtime unchanged. Draft for Human Maintainer.
+
+## 2026-11-30 GPT Native Daily Research — invariant-confluence as a coordination gate
+
+### Identity and source custody
+- Canonical task foundations/research/daily; logical 2026-11-30 Asia/Shanghai; GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY. Base main 0de2bb995f294e80452e2770861838b9fe6728f7; run foundations/research/daily/2026-11-30/0de2bb99/invariant-confluence. Paired EN/ZH is one research identity.
+- Peter Bailis, Alan Fekete, Michael J. Franklin, Ali Ghodsi, Joseph M. Hellerstein, Ion Stoica, *Coordination Avoidance in Database Systems (Extended Version)*, [arXiv:1402.2237v4](https://arxiv.org/abs/1402.2237v4), first submitted 2014-02-10, v4 2014-10-30. On Nov30 the original arXiv version metadata and extended text sections 3–4, Definition 6 and Theorem 1 were inspected. v1 has different author/title metadata; preserve v4 identity. Historical paper, not new publication.
+- Limited exact-string deduplication of arXiv ID/title/author/confluence in SOURCES and four English owners plus Chinese Architecture owner returned no hit; no comprehensive semantic novelty or admission proof.
+
+### Mechanism and bounded architectural consequence
+- Under the paper's declared transaction model, invariant I and merge operator, invariant confluence requires every pair of invariant-valid reachable states with a common ancestor to remain valid after merge. The stated theorem connects this condition to globally invariant-valid, coordination-free, transactionally available, convergent execution. The model assumptions matter; the theorem is not a universal license for coordination-free agents.
+- Candidate architecture gate: classify operation family, reachable state space, invariant, merge semantics and effect scope before choosing coordination. For a grow-only set of immutable evidence IDs, union preserves membership monotonicity in the simple model; it does not ensure truth, authenticity, revocation or completeness. For an exclusive assignment invariant, two separate actors may each locally assign the same task to themselves; union of these assignments can violate uniqueness. Both locally valid states share the same empty ancestor. This is a conceptual counterexample, NOT_EXECUTED.
+- A coordination-free append path and a coordinated exclusive authority transition may coexist. Where the invariant or reachable operations are unknown, do not assume safe merge. Distinguish state merge from real-world irreversible effects; fencing, authorization, sink readback and recovery remain distinct.
+- Relates to Nov28 coherent snapshots versus invariant preservation, and Nov29 fate-sharing. This adds an explicit invariant/operation/merge admission predicate, not a new reproduction of either source or the authors' benchmark.
+
+### Five axes and Counterevidence Gate
+- CLAIM=SUPPORTED only for the scoped paper result; proposed Agent mapping CLAIM=PROPOSED. EVIDENCE=E4_PREPRINT (inspected arXiv v4 text; publication-level equivalence not independently verified); MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+- NEW_EVIDENCE: source-bound definition and theorem, explicit merge gate candidate.
+- CORRECTED_INTERPRETATION: local validity and convergence do not imply global invariant preservation.
+- UNCHANGED_BOUNDARY: PAPER != MAPPING != IMPLEMENTATION != VALIDATION.
+- NEW_COUNTEREVIDENCE: two exclusive assignments can each be valid yet merge invalid; immutable evidence union alone cannot enforce authority.
+- UNKNOWN_RETAINED: actual Agent invariant, merge contract, effect authority, implementation and validation.
+- NEXT_RETEST_CONDITION: pin operation family and merge function; enumerate common-ancestor reachable states and positive/negative merges; measure actual coordinator/sink/authorization receipts separately.
+- No Sxx or AF claim promotion; only append to current bilingual Architecture Principles. Exact API and paper reads executed; git ls-remote failed DNS exit 128; full validator, theorem proof replay, benchmark and Agent runtime NOT_EXECUTED. Draft awaits Human Maintainer. W48 closed; November Monthly final not due.

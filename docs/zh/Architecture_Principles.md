@@ -1933,3 +1933,26 @@ Agent 等变性要求 `Π(D2, iota(A)) = iota(Π(D1,A))`：对不含特殊语义
 - UNKNOWN_RETAINED：实际 task owner 策略、store/replica 故障域、跨 worker 审批有效性、恢复行为与实测效果对账。
 - NEXT_RETEST_CONDITION：固定真实 task owner、worker 与权威效果端；在派发前后、提交后回执前注入 worker 崩溃，观察任务身份存续、状态恢复、审批作用域、独立效果读回与重放授权。
 - 已执行精确 API 读取和原文节级查阅；完整工作树、FOUNDATION/validate.py、跨领域语义去重及恢复实验 NOT_EXECUTED。W48 和 11 月未关闭；此前已闭合周未重新完整审核。仅对中英文 Architecture Principles append-only；登记表、Verified Core、历史内容与 Runtime 不变。Draft 等待 Human Maintainer。
+
+## 2026-11-30 GPT Native Daily Research — 以 invariant-confluence 作为协调准入门槛
+
+### 身份与来源保全
+- canonical task foundations/research/daily；逻辑日 2026-11-30 Asia/Shanghai；GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY；base main 0de2bb995f294e80452e2770861838b9fe6728f7；run foundations/research/daily/2026-11-30/0de2bb99/invariant-confluence。中英同一研究身份。
+- Peter Bailis、Alan Fekete、Michael J. Franklin、Ali Ghodsi、Joseph M. Hellerstein、Ion Stoica，*Coordination Avoidance in Database Systems (Extended Version)*，[arXiv:1402.2237v4](https://arxiv.org/abs/1402.2237v4)，首次提交 2014-02-10，v4 2014-10-30。11-30 实际查阅原始 arXiv 版本元数据和扩展正文第 3–4 节、Definition 6、Theorem 1。v1 的作者及标题元数据不同，保留 v4 身份；历史论文不是今日新发表。
+- 对 SOURCES、四份英文领域 owner 与中文 Architecture 的 arXiv ID/标题/作者/confluence 精确词法去重未命中；不是全历史语义新颖性或准入证明。
+
+### 机制与有限架构后果
+- 原文在具名事务模型、不变量 I 与 merge operator 下，要求具有共同祖先的任意两个符合 I 的可达状态合并后仍符合 I，称为 invariant confluence。原文定理把该条件与全局不变量有效、无协调、事务可用及收敛联系起来。模型假设不可省略，不能推导任意 Agent 都可免协调。
+- 候选架构准入：先确定操作族、可达状态、不变量、merge 语义和效果作用域，再选择协调方式。在简单模型中，只增不可变 evidence ID 集合的 union 保持成员单调性，但不保证真实性、来源认证、撤销或完整性。独占 assignment 则可能由两个 actor 各自合法地从共同空祖先把同一任务分给自己，合并两份 assignment 后违反唯一性。此为概念反例，NOT_EXECUTED。
+- 无协调 append 与受协调的独占权限迁移可以共存；不变量或可达操作未知时不推定可安全合并。状态合并与不可逆真实世界效果不同，fencing、授权、效果端读回、恢复各自需要证据。
+- 与 11-28 一致快照/不变量保持及 11-29 fate-sharing 有关；增加显式“不变量—操作—合并”准入谓词，不计为旧来源或作者 benchmark 的新复现。
+
+### 五轴与 Counterevidence Gate
+- CLAIM=SUPPORTED 仅限原文有条件结果；Agent 映射 CLAIM=PROPOSED。EVIDENCE=E4_PREPRINT（已查阅 arXiv v4 正文，出版版本等价未独立核验）；MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED。
+- NEW_EVIDENCE：具名来源定义与定理，以及候选 merge gate。
+- CORRECTED_INTERPRETATION：局部有效与收敛不推出全局不变量保持。
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION。
+- NEW_COUNTEREVIDENCE：两个独占分配各自有效但合并可能无效；不可变证据 union 本身无法强制 authority。
+- UNKNOWN_RETAINED：实际 Agent 不变量、合并合同、效果授权、实现及验证。
+- NEXT_RETEST_CONDITION：固定操作族与 merge function，枚举共同祖先的可达状态及正负合并对照，另行保留真实协调器/效果端/授权回执。
+- 不新增 Sxx 或 AF claim，仅追加既有中英文 Architecture Principles。已执行精确 API 读取和论文阅读；git ls-remote DNS 失败 exit 128；完整 validator、定理证明复演、benchmark 与 Agent runtime NOT_EXECUTED。Draft 等待 Human Maintainer。W48 已闭合，11 月 Monthly final 未到期。
