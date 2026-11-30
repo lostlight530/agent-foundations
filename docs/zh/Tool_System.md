@@ -1413,3 +1413,27 @@ $$
 - **UNKNOWN_RETAINED：** 权限状态与对象状态是否一致、真实 provider 回执、跨服务原子性、仓库本地实现、数学/实验复现与来源登记准入。
 - **NEXT_RETEST_CONDITION：** 固定用户授权、工具目标与版本及 provider sandbox；注入响应丢失和崩溃，执行合法/拒绝对照与幂等重试，保留 operation ID、权威 readback、授权裁决、stdout/stderr/exit 和人工目的谓词。
 - **交付边界：** 仅向既有 `docs/en/Tool_System.md` 与 `docs/zh/Tool_System.md` 追加对应 Weekly，旧 Jules/GPT 原文不动，不改 Sxx、Verified Core、其他 Daily/Monthly、运行时或治理。完整 checkout、`FOUNDATION/validate.py`、原论文复现、真实 permission/effect 端及回归检查均 **NOT_EXECUTED**。11 月 Monthly **NOT_DUE**；Human Maintainer 审查与合并待定。
+
+## 2026-W48 Weekly Research Cascade — 工具——远端效果与证明义务
+
+- Canonical task：foundations/research/weekly；已闭合 ISO W48，2026-11-23 至 2026-11-29 Asia/Shanghai；实际编织 2026-11-30。GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY。base main fb17f47dc6eb988162363434c35fe812f976d0a2；run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade；domain Tool_System。
+- 固定 base 实际读取八份中英文 owner，七个 Daily 科研身份按日期/领域中英匹配（Memory 2、Collaboration 3、Architecture 2、Tool 0）。完整来源身份矩阵见 Architecture W48。保留原证据等级，不晋级 Source Registry 或 Verified Core。权威 EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a、SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19、MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2。
+- 精确 base EN/ZH blob 对：5f83dd2f8e69f5a29b7b1ef8d4fea58145e56c75 / 2ff59dcf50cbbfaed63b78dc92abe20277f70a0e。11 月 30 日 W49 排除。继承 Daily 原始来源限制及 producer；本周未独立复演论文、证明、实验。
+
+### 有界跨容器编织
+- 两种语言都未发现 W48 新 Tool 自有 Daily chunk。属于合法研究分布，不虚构缺失 Daily。Weekly 只将七个现有单元中与效果边界相关的关系编织入 Tool。
+- 11-26 Waldo：同一客户端超时可对应未派发或已提交且回执丢失。11-25 Burrows：接收端 fencing 在其假设下可拒绝旧请求，不认证 payload 或保证去重。11-24 Gray–Lamport：决定共识不等于 sink 结算。保留各来源原等级（依次 E5、E2、E4）。
+- 11-29 Clark 提醒跨可替换 worker 保留 operation identity；11-27 终止检测不解决未结远端效果。11-23 切面及 11-28 写偏斜限制状态观察与并发决定不变量，而非 Tool 授权。
+- 候选效果收据链：(actor_grant, action_id, resolved_target/revision, payload_digest, owner_epoch, dispatch_id, provider_idempotency_scope, response, sink_effect_id, readback, reconciliation_cutoff)。另验证任务后置条件；无响应或 worker 完成均不能结算效果。
+- 反例：Schema 有效但授权过期、相同超时对应相反 sink 状态、合法 epoch 重用产生重复效果、恢复 checkpoint 后 operation 未结。正向对照：权威派发前拒绝或具作用域的幂等/读回合同可缩小不确定性。均为设计 fixture，本轮 NOT_EXECUTED。
+- 针对真实固定 sink/provider 复验：独立执行授权与 fencing，注入 commit 前后响应丢失，改变 operation identity 和幂等有效期，观测权威效果及用户后置条件。不确立 Tool runtime 能力或已部署防御。
+
+### 五轴与 EVIDENCE_DELTA
+- 跨领域 Agent 映射 CLAIM=PROPOSED；原论文有限命题保留原状态。EVIDENCE=INHERITED_ORIGINAL_SURFACES（原记录指定 E2/E4/E5）；MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED。不新增 Sxx 或 AF-*。
+- NEW_EVIDENCE：精确双语来源保全及明确的跨领域证明义务关系，不是新增外部实验。
+- CORRECTED_INTERPRETATION：局部、状态或协调观察不建立已授权外部完成。
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION；中英文同一科研身份。
+- NEW_COUNTEREVIDENCE：上述有界领域反例；原 Daily 对照保留独立执行身份。
+- UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
+- NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
+- 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
