@@ -11,6 +11,12 @@
 
 # Evidence Contract / 证据契约
 
+## Executable vocabulary boundary / 可执行词汇边界
+
+The documentary validator reads the five state vocabularies from `claim.schema.json` and requires exactly one backtick-delimited metadata value per axis in each canonical Claim block. A label's mere presence is not sufficient. This rejects unknown or duplicate state declarations, but does not independently verify a paper, theorem, translation or implementation claim.
+
+验证器按现有 schema 检查每条 Claim 五轴值的唯一性与合法词汇，不把标签存在当成状态有效，也不因此提供科学验真
+
 Effective: 2026-08-27  
 Current calibration: 2026-10-04  
 Machine-readable vocabulary: [claim.schema.json](./claim.schema.json)

@@ -147,6 +147,7 @@ def changed_paths(base_ref: str) -> set[str]:
 
 def validate(base_ref: str | None = None, allowed_protected: set[str] | None = None) -> list[str]:
     errors: list[str] = []
+    axis_enums: dict[str, list[str]] = {}
 
     for path in REQUIRED_FILES:
         if not path.is_file():
@@ -159,6 +160,13 @@ def validate(base_ref: str | None = None, allowed_protected: set[str] | None = N
         except json.JSONDecodeError as exc:
             errors.append(f"invalid claim schema JSON: {exc}")
         else:
+            properties = schema.get("properties", {})
+            for field in ("state", "evidence", "mapping", "implementation", "validation"):
+                values = properties.get(field, {}).get("enum")
+                if not isinstance(values, list) or not values or not all(isinstance(v, str) for v in values):
+                    errors.append(f"claim schema requires a non-empty vocabulary for {field}")
+                else:
+                    axis_enums[field] = values
             if schema.get("$schema") != "https://json-schema.org/draft/2020-12/schema":
                 errors.append("claim schema must declare Draft 2020-12")
             if schema.get("additionalProperties") is not False:
@@ -210,6 +218,10 @@ def validate(base_ref: str | None = None, allowed_protected: set[str] | None = N
             for label in REQUIRED_METADATA:
                 if label not in block:
                     errors.append(f"{claim_id} missing metadata: {label}")
+            for label, field in zip(REQUIRED_METADATA[:5], ("state", "evidence", "mapping", "implementation", "validation")):
+                matches = re.findall(r"^\s*-\s*\*\*" + re.escape(label) + r"\*\*\s*`([^`]+)`\s*$", block, re.MULTILINE)
+                if len(matches) != 1 or matches[0] not in axis_enums.get(field, []):
+                    errors.append(f"{claim_id} requires exactly one canonical {field} value")
             referenced = set(SOURCE_REF_RE.findall(block))
             missing = referenced - sources
             if missing:

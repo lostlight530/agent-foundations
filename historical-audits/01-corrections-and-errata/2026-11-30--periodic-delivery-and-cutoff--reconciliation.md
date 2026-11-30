@@ -32,3 +32,31 @@
 - Original historical files, paths, blobs and existing correction records are preserved; no new audit/event credit, no runtime replay, external source recertification, full semantic revalidation or independent Human Review claimed.
 - Actual checks: GitHub original PR merge metadata, final changed-file blob IDs, fresh main report body/blob readback, D7-to-D10-to-D14 predecessor identities and October D14 reconciliation state. Native checker and runner NOT_EXECUTED.
 - Overall: PARTIAL (documentary delivery/retention verified; original scientific, runtime and full-day acceptance not promoted).
+
+## Local semantic correction — 2026-11-30 — October D14 vocabulary observation
+
+The delivery/identity reconciliation above remains unchanged. The `Observed boundary vocabulary` column in `historical-audits/2026-10/2026-10-14-d14-pattern-formation.md` (blob `b5da2bdd572a3a5830109981ab089c814c6064c3`) reports `NONE_RECORDED` for all thirteen listed documents. At that report's own base, `994d5642e5a94cc2609a3e4b447eb36e7b15faa4`, all thirteen documents contain explicit implementation/validation boundary vocabulary. The absence column is therefore superseded for current interpretation, while the original D14 body is preserved.
+
+These are exact textual witnesses, not a new claim-by-claim semantic acceptance. The blobs match the original D14 table and the declared base; only two witnesses per source are listed here, not an exhaustive vocabulary or a single whole-document status.
+
+| Original source | Blob at original D14 base | Two retained vocabulary witnesses |
+|---|---|---|
+| `FOUNDATION/ARCHITECTURE.md` | `0c39c076da29d169aeaf141b2ebee94f7a836a3b` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/COLLABORATION.md` | `94bb8b85557d41124c794bf8c562df2d278593b3` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/EVIDENCE.md` | `9c7e0cd274081148b34eb0a6c9d0097cea085ff5` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/INDEX.md` | `289ad219a795090fd5c24e9528f207dcd95a43dc` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/MAINTENANCE.md` | `39740d184fa6170fc7012afa99eacfbf99a9bcd0` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/MEMORY.md` | `e5b20a3431ffe2a32a42c9574230fadd965cd9a1` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/PROVENANCE.md` | `40f0cdb0103d2fac8bc5a5ca5742a1a250160b96` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/REVIEW.md` | `cc72b0951bf2ce23bbf2274ede57a0d1cc83d301` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/SOURCES.md` | `9e5d0c6abb9f1841d8a8fd6ba202874ee65f65cb` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `FOUNDATION/TOOLS.md` | `7322e8ef3cea7b66499370d89cabb212a27a9b3e` | `NOT_IMPLEMENTED`, `NOT_TESTED` |
+| `docs/en/Memory_System.md` | `455900f76f2499dc22296936b74e5f7601ddb229` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `docs/zh/Memory_System.md` | `8243c7ec9d006a7e1c891b30b309a60d9eb741d0` | `REFERENCE_ONLY`, `NOT_TESTED` |
+| `docs/monthly/2026-09-strategic-blueprint.md` | `09bcc820bec30df2d34f4a2b6bde4b1ed98d1578` | `NOT_IMPLEMENTED`, `NOT_TESTED` |
+
+- This confirms the presence of boundary text, not consistency of every Claim block, correctness of a theorem, bilingual equivalence or admission of new verified-core claims
+- Domain claims retain their separate five axes; `STATIC_CHECKED`, `REFERENCE_ONLY` and `NOT_TESTED` do not collapse into either a whole-document failure or runtime success
+- Legacy-label occurrences in historical chunks, examples or mapping instructions are not automatically active canonical states and are not bulk-replaced by this correction
+- The original D14 source/version corrections and one-logical-audit identity remain intact; this review adds no Native research, theorem reproduction, original PR additions or periodic-task credit
+- Actual local checks: thirteen exact Git path/blob comparisons and literal witness verification against the original D14 base; validator, historical research and experiments NOT_EXECUTED for this vocabulary correction
