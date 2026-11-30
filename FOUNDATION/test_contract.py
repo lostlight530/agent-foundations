@@ -3,6 +3,7 @@ from __future__ import annotations
 import importlib.util
 import json
 import unittest
+import tempfile
 from pathlib import Path
 from unittest.mock import patch
 
@@ -17,6 +18,21 @@ README_TEXT = README_PATH.read_text(encoding="utf-8")
 
 
 class ParsingTests(unittest.TestCase):
+    def test_unknown_and_duplicate_axis_values_are_rejected(self):
+        text = validator.DOMAIN_FILES[0].read_text(encoding="utf-8")
+        variants = (
+            text.replace('`SUPPORTED`', '`UNKNOWN_STATE`', 1),
+            text.replace('- **State / 状态:** `SUPPORTED`',
+                         '- **State / 状态:** `SUPPORTED`\n- **State / 状态:** `SUPPORTED`', 1),
+        )
+        for variant in variants:
+            with self.subTest(variant=variant[:30]), tempfile.TemporaryDirectory() as directory:
+                file = Path(directory) / "domain.md"
+                file.write_text(variant, encoding="utf-8")
+                with patch.object(validator, "DOMAIN_FILES", (file,)):
+                    errors = validator.validate()
+                self.assertTrue(any("canonical state value" in error for error in errors), errors)
+
     def test_claim_blocks_preserve_boundaries(self) -> None:
         text = "# T\n## AF-MEM-001 — A\nbody\n## AF-MEM-002 — B\nnext\n"
         blocks = validator.claim_blocks(text)
