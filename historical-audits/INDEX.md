@@ -133,3 +133,60 @@ Dated documentary review at [inspected main](https://github.com/lostlight530/age
 Native evidence: Daily theory [#472](https://github.com/lostlight530/agent-foundations/pull/472) distinguishes lock ownership from effect-side fencing; a bilingual theory increment does not establish runtime implementation or validation.
 
 D7/D10/D14 retain their separate original identities; D14 is an as-of partial observation, not a full-day closure. D30 is not due at this observation. November remains open. Cloud delivery, numeric acceptance, dependency and retention are confirmed at the inspected revision; source-row custody does not by itself establish full semantic validity or a new runtime execution. Existing archive aliases are navigation only, not additional evidence or task credit.
+
+## 2026-11-30 Historical Audit vNext — forward navigation and acceptance correction
+
+Inspected [main 4922fccde0b2](https://github.com/lostlight530/agent-foundations/commit/4922fccde0b2f8259f2929ae09d5f1b1ecba9119) on November 30 Asia/Shanghai before natural-month close. Governance/navigation only; earlier snapshots remain historical.
+Authority: [FOUNDATION/independent-gpt/README.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/FOUNDATION/independent-gpt/README.md) @ `ceabdd651b1213766e0d39c1c430a535380ccc68`; [FOUNDATION/INDEX.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/FOUNDATION/INDEX.md) @ `5fd381ace1e3adffa782cca9babd400cf1b504ef`; [FOUNDATION/EVIDENCE.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/FOUNDATION/EVIDENCE.md) @ `405085ee8c3d61075cd09b1c558059a6b788786a`; [FOUNDATION/PROVENANCE.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/FOUNDATION/PROVENANCE.md) @ `7623df6a8f55635799ee955372a966eace957a27`. Current owning contracts determine task IDs, paths, cadence, producer and dependency.
+
+### Classification and identity
+| Primary archive class | Retained paths | Treatment |
+|---|---:|---|
+| `01-corrections-and-errata/` | 11 | existing class, retain bodies |
+| `02-document-audits/` | 2 | existing class, retain bodies |
+| `03-stage-and-period-audits/` | 5 | existing class, retain bodies |
+| `04-evidence-and-closure-ledgers/` | 3 | existing class, retain bodies |
+| `05-maintenance-and-reconciliation/` | 9 | existing class, retain bodies |
+| Dated original/forward lanes | 89 | keep canonical A/D identities |
+| Whole archive including INDEX | 120 paths / 119 distinct blobs | not independent evidence count |
+
+01 corrects a specific fact/claim/reference; 02 audits document/source quality; 03 assesses a stage/period; 04 accounts for evidence/coverage/closure. Existing 05 and dated owners remain as-is. No empty classes, duplicate bodies or synthetic dates. Native, independent A1/A2, D-window, successor and cleanup identities remain separate.
+
+### Alias and naming disposition
+| Preferred entry | Retained alias (not new evidence) | Same blob |
+|---|---|---|
+| [03-stage-and-period-audits/2026-10-28--sop-minimal-acceptance--audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/03-stage-and-period-audits/2026-10-28--sop-minimal-acceptance--audit.md) | [03-stage-and-period-audits/2026-10-28-sop-minimal-acceptance-audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/03-stage-and-period-audits/2026-10-28-sop-minimal-acceptance-audit.md) | `9c0a36e229ac80d6d262ddb2a83de8789061e046` |
+
+No complete cross-repository inbound-reference clearance; retain non-normalized paths and exact original blobs:
+- [03-stage-and-period-audits/2026-07--extra-monthly-strategic-blueprint-sidecar.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/03-stage-and-period-audits/2026-07--extra-monthly-strategic-blueprint-sidecar.md) @ `7ba3c07581ac94ce2414a9afc32491000d677207` — legacy/navigation; dependency clearance UNKNOWN; retain.
+- [03-stage-and-period-audits/2026-10-28-sop-minimal-acceptance-audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/03-stage-and-period-audits/2026-10-28-sop-minimal-acceptance-audit.md) @ `9c0a36e229ac80d6d262ddb2a83de8789061e046` — legacy/navigation; dependency clearance UNKNOWN; retain.
+- [05-maintenance-and-reconciliation/2026-10-31-a1-acceptance-successor-foundations.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/05-maintenance-and-reconciliation/2026-10-31-a1-acceptance-successor-foundations.md) @ `b7c026a2653113e60f35ff36318263d3fb09186c` — legacy/navigation; dependency clearance UNKNOWN; retain.
+- [05-maintenance-and-reconciliation/2026-11-08-a1a2-postmerge-quality-reconciliation.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/05-maintenance-and-reconciliation/2026-11-08-a1a2-postmerge-quality-reconciliation.md) @ `032257bfd38d01cb1ab364f4c31044b1224e2408` — current A2 path identity; retain.
+- [05-maintenance-and-reconciliation/2026-11-10-strict-nov08-nov09-foundations-a1a2-source-adjudication.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/05-maintenance-and-reconciliation/2026-11-10-strict-nov08-nov09-foundations-a1a2-source-adjudication.md) @ `f8aa2183724433d59caf5ead6c4bb2b41aa1d04a` — current A2 path identity; retain.
+
+Dated non-original-A1/A2 records remain at existing owner paths; locators, not new semantic audits:
+- [2026-10/2026-10-01-external-independent-gpt-review.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-10/2026-10-01-external-independent-gpt-review.md) @ `35e2bbc1b5fa023307a939ae2eb83c1d8caaf60d` — historical owner; no new execution inferred.
+- [2026-10/2026-10-02-september-d30-independent-gpt-audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-10/2026-10-02-september-d30-independent-gpt-audit.md) @ `1622665c17011e9ca328f057f3efc29a86e4ab3c` — historical owner; no new execution inferred.
+- [2026-10/2026-10-14-d14-pattern-formation-audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-10/2026-10-14-d14-pattern-formation-audit.md) @ `28ef0b3e5b8f873d12d238c73ef88667b52f1cd3` — historical owner; no new execution inferred.
+- [2026-10/2026-10-14-d14-pattern-formation.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-10/2026-10-14-d14-pattern-formation.md) @ `b5da2bdd572a3a5830109981ab089c814c6064c3` — historical owner; no new execution inferred.
+- [2026-11/2026-11-06-original-a1a2-semantic-forward-reconciliation.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-06-original-a1a2-semantic-forward-reconciliation.md) @ `91fb915f20482d5db3688796c80297c09339fffc` — current A2 ledger reference.
+- [2026-11/2026-11-08-d7-operational-continuity.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-08-d7-operational-continuity.md) @ `1754d4c93a19797ab62aff37352198b837e43729` — current A2 ledger reference.
+- [2026-11/2026-11-10-d10-drift-contract-reconciliation.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-10-d10-drift-contract-reconciliation.md) @ `3fe517e9a20096c992d3dbb15240857dfa06a0ce` — current A2 ledger reference.
+- [2026-11/2026-11-11-a1a2-effective-pr-acceptance-reconciliation.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-11-a1a2-effective-pr-acceptance-reconciliation.md) @ `ac723941a88dedb9173ca5ade7b8617e688cf541` — current A2 ledger reference.
+- [2026-11/2026-11-14-d14-pattern-formation-audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-14-d14-pattern-formation-audit.md) @ `0d1a322102f57b0755c325c0eebe1367996ffa78` — current A2 ledger reference.
+
+Independent operational review: [03-stage-and-period-audits/2026-11-28--operational-run--audit.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/03-stage-and-period-audits/2026-11-28--operational-run--audit.md) @ `c36aa6992b4b72bb40334cb17872402ab28274db`, class 03, not D30 or Native.
+
+### November 30 original acceptance
+| Identity | Final original PR / merge | Canonical body / bounded coverage |
+|---|---|---|
+| Independent A1 (Nov 1–29 cutoff) | [#491](https://github.com/lostlight530/agent-foundations/pull/491), +133/−0, head `5c50008aae2ba2f16a5bcae34c1ba9d93f3316d1`, merge `3524c9c0973ffe709defd0a2503531d2281948de` | [2026-11/2026-11-30-a1-foundations-source-custody.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-30-a1-foundations-source-custody.md) @ `f4a13270489bcf0ea5a0212f745349c77a40e588`; 93 path rows, 93 distinct blobs; numeric MET, merged, retained |
+| Independent A2 (Nov 1–30 as-of) | [#492](https://github.com/lostlight530/agent-foundations/pull/492), +122/−0, head `5ce87e98dd70c4274a0808a39616f0591c7792bc`, merge `4922fccde0b2f8259f2929ae09d5f1b1ecba9119` | [2026-11/2026-11-30-a2-foundations-month-relations.md](https://github.com/lostlight530/agent-foundations/blob/4922fccde0b2f8259f2929ae09d5f1b1ecba9119/historical-audits/2026-11/2026-11-30-a2-foundations-month-relations.md) @ `eaf785bacb6e39180f28358f8647820d2d502147`; 94 path rows, 94 distinct blobs; numeric MET, merged, retained |
+Actual final PR file-list blob and additions match retained bodies. A2 base equals A1 merge; created 2026-11-30T02:30:50Z after A1 merged 2026-11-30T02:19:59Z. A1 93/93 exact at cutoff `0de2bb995f294e80452e2770861838b9fe6728f7`; A2 94/94 exact at inspected main. Genuine custody/relations present, full semantic/scientific revalidation PARTIAL. Oct31 original NOT_MET, successor MET, cleanup and Nov1 reconciliation remain separate above; no retroactive credit.
+
+### Native / execution / period boundary
+Native #489 Daily invariant-confluence source review is a scoped paper result and proposed Agent mapping, not implementation; #490 W48 synthesis across eight bilingual owning files represents seven Daily research identities, not doubled research credit. Native Monthly blueprint not due at this cut. The July extra blueprint sidecar is retained historical text, not an authoritative monthly close or proof of immunity; Oct31 A1 acceptance successor is a separate qualifying follow-on, not original credit.
+Revision-matched main Actions in first 10 runs: [46342109693](https://github.com/lostlight530/agent-foundations/actions/runs/46342109693) Deploy Pages: completed/success. Native checker, paper reproduction and independent Human Review NOT_EXECUTED here.
+D7/D10/D14/D30 retain their own window, original receipt and path. D30 full-day and November FINAL NOT_DUE at Nov30 morning cut; W48 closed, W49 open. Missing receipt is not proof of non-execution. Preserve NOT_EXECUTED, NOT_COMPUTED, BLOCKED and UNKNOWN. Next trigger actual legal cutoff, fresh main and actual evidence. Overall PARTIAL; documentary delivery verified, not full runtime/inbound-reference proof.
+
+INDEX only; original bodies/paths unchanged; no A1/A2 additions or new audit credit. Draft delivery/retention pending maintainer review.
