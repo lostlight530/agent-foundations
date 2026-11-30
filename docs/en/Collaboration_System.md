@@ -3230,3 +3230,27 @@ No Sxx identifier was assigned, no verified-core promotion occurred, and no runt
 - UNKNOWN_RETAINED: actual agent delegation ledger, durable obligation recovery, channel semantics, effect state, implementation and independent proof.
 - NEXT_RETEST_CONDITION: pin a finite root task and epoch; inject delayed child acknowledgement, duplicate delivery, restart, and external-effect timeout; compare root idle, outstanding obligations, authoritative sink receipt and human postcondition independently.
 - Exact repository API and archival source reads executed; local git clone failed DNS (exit 128). Full Foundation validator, proof reproduction and delegation runtime experiments NOT_EXECUTED. W48 and November closure NOT_DUE. Only append to existing EN/ZH Collaboration owners; no historical rewrite, source registry, verified core or runtime change. Draft awaits Human Maintainer.
+
+## 2026-W48 Weekly Research Cascade — collaboration — decision, ownership, termination and settlement
+
+- Canonical task: foundations/research/weekly; closed ISO W48, 2026-11-23 through 2026-11-29 Asia/Shanghai; actual synthesis 2026-11-30. GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY. Base main fb17f47dc6eb988162363434c35fe812f976d0a2; run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade; domain Collaboration_System.
+- Exact eight current bilingual owning files read at the pinned base; seven Daily research identities matched by date/domain across EN/ZH (Memory 2, Collaboration 3, Architecture 2, Tool 0). Full source identity matrix in the Architecture W48 section. Original evidence grade retained; no new Source Registry or Verified Core promotion. Governing EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a, SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19 and MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2.
+- Exact base EN/ZH blob pair: cd6d3a99b92965d2af4093054b482744d3009512 / 103a645418dd5952e783a2c8bbb11abce3fa0e2d. W49 November 30 excluded from closed-week inputs. Daily source limitations and producer identities are inherited; original papers, proofs and experiments not independently replayed this week.
+
+### Bounded cross-domain weaving
+- Three direct Daily owners: Nov24 Gray–Lamport (E4 preprint abstract; journal metadata separate), Nov25 Burrows (E2 selected OSDI sections), Nov27 Dijkstra–Scholten (E5 archival manuscript; publication identity separate). Each source concerns a different fault model and proof subject, not three corroborations of a single completion guarantee.
+- Commit agreement can coexist with unknown external settlement; advisory ownership may require recipient checks and does not deduplicate commands; a root returning idle may still owe descendant acknowledgements. Detection of termination under closed-computation assumptions does not imply user task success.
+- Import Nov26 partial-failure ambiguity and Nov29 fate-sharing as separate candidate constraints on recovery. Nov23 consistent cut can help observe outstanding debt only if the causal/state scope matches. Nov28 write skew warns against independently valid votes that violate a joint application invariant.
+- Candidate collaboration contract: (root_task_id, logical_owner, epoch, delegation_id, parent_id, participant_vote, decision_id, outstanding_obligation, sink_fence, operation_id, authoritative_effect_state, reconciliation_cutoff). A terminal response is not a terminal obligation ledger.
+- Counterexamples: delayed descendant after parent callback; old request arrives before sink learns new epoch; COMMIT agreed but lost remote acknowledgement triggers replay. A converse closed finite read-only computation may terminate without external settlement obligations. Conceptual, NOT_EXECUTED in Weekly.
+- Retest: fixed finite root and explicit admission closure; inject participant/coordinator loss, duplicate callbacks, old epochs, restart and commit-before-response-loss. Observe vote, durable decision, descendant debts, independent authorization and effect readback separately. No claim of implemented multi-agent transport, consensus or fencing.
+
+### Five-axis boundary and EVIDENCE_DELTA
+- CLAIM=PROPOSED for the cross-domain Agent mapping; original bounded paper claims retain their stated levels. EVIDENCE=INHERITED_ORIGINAL_SURFACES (E2/E4/E5 as specified in source records); MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. No new Sxx or AF-* admission.
+- NEW_EVIDENCE: exact bilingual source custody and explicit cross-domain proof-obligation relations, not a new external experiment.
+- CORRECTED_INTERPRETATION: local/state/coordination observations do not establish authorized external completion.
+- UNCHANGED_BOUNDARY: PAPER != MAPPING != IMPLEMENTATION != VALIDATION; EN/ZH one research identity.
+- NEW_COUNTEREVIDENCE: bounded domain counterexamples above; original Daily controls retain their independent execution identity.
+- UNKNOWN_RETAINED: actual runtime, source/full-proof coverage, authorization, effect and validation.
+- NEXT_RETEST_CONDITION: named revision, exact state/operation identities, independent authority and outcome oracles, controlled positive and negative cases.
+- Actual pinned API/body/identity reads performed; full FOUNDATION/validate.py, paper reproduction, local runtime and independent external tests NOT_EXECUTED. Append-only existing owner pair, no historic rewrite, registry/core/host changes. W48 closed; November natural month OPEN. Draft awaits Human Maintainer.
