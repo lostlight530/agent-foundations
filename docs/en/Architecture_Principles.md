@@ -1940,3 +1940,40 @@ Delivery: append-only bilingual Daily research in the two existing Architecture 
 - UNKNOWN_RETAINED: actual Agent invariant, merge contract, effect authority, implementation and validation.
 - NEXT_RETEST_CONDITION: pin operation family and merge function; enumerate common-ancestor reachable states and positive/negative merges; measure actual coordinator/sink/authorization receipts separately.
 - No Sxx or AF claim promotion; only append to current bilingual Architecture Principles. Exact API and paper reads executed; git ls-remote failed DNS exit 128; full validator, theorem proof replay, benchmark and Agent runtime NOT_EXECUTED. Draft awaits Human Maintainer. W48 closed; November Monthly final not due.
+
+## 2026-W48 Weekly Research Cascade — architecture — separate proof obligations before composing guarantees
+
+- Canonical task: foundations/research/weekly; closed ISO W48, 2026-11-23 through 2026-11-29 Asia/Shanghai; actual synthesis 2026-11-30. GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY. Base main fb17f47dc6eb988162363434c35fe812f976d0a2; run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade; domain Architecture_Principles.
+- Exact eight current bilingual owning files read at the pinned base; seven Daily research identities matched by date/domain across EN/ZH (Memory 2, Collaboration 3, Architecture 2, Tool 0). Full source identity matrix in the Architecture W48 section. Original evidence grade retained; no new Source Registry or Verified Core promotion. Governing EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a, SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19 and MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2.
+- Exact base EN/ZH blob pair: 1711a623da0df36eb8905d91b7101d3b6f62e78e / ae729f7c6e273364b2723282f2139ccc18da222d. W49 November 30 excluded from closed-week inputs. Daily source limitations and producer identities are inherited; original papers, proofs and experiments not independently replayed this week.
+
+### Exact W48 research identities and admission boundaries
+| Logical date | Source / original owner | Original evidence surface retained |
+|---|---|---|
+| 11-23 | Chandy & Lamport, DOI 10.1145/214451.214456; Memory | E2; selected original pages; standalone two-process cut |
+| 11-24 | Gray & Lamport, cs/0408036 / DOI 10.1145/1132863.1132867; Collaboration | E4 preprint abstract; journal metadata only |
+| 11-25 | Burrows, Chubby, OSDI 2006 §§2.4/2.6; Collaboration | E2 selected original HTML sections |
+| 11-26 | Waldo et al., SMLI TR-94-29; Architecture | E5 technical report abstract; no full-text verification |
+| 11-27 | Dijkstra & Scholten, EWD687a / DOI 10.1016/0020-0190(80)90021-6; Collaboration | E5 inspected archival manuscript; journal identity separately checked |
+| 11-28 | Berenson et al., DOI 10.1145/223784.223785 / cs/0701157; Memory | E2 selected pages; standalone write-skew model; ADK #8415 separately sourced |
+| 11-29 | Clark, DOI 10.1145/52324.52336 §§3–4; Architecture | E2 selected original pages; conceptual counterexample |
+
+Seven scholarly identities, seven paired Daily chunks, 14 language occurrences, one separately reported contemporary proposal lead (ADK #8415) shared with GAS; not eight independent scholarly studies or fourteen experiments. Source version and original inspected surface remain in each Daily. The November 30 invariant-confluence Daily is W49 and excluded despite being in current main.
+
+### Architecture synthesis
+- State placement/lifetime (Clark) determines what must survive loss of a component; consistent distributed cuts (Chandy–Lamport) determine whether the state is a valid global observation. Neither establishes crash durability or valid actor authorization.
+- Partial failure (Waldo) separates caller observations from remote outcome; commit decision (Gray–Lamport) and recipient fencing (Burrows) constrain distinct obligations. A coordinator's decision cannot establish authoritative effect settlement, and a latest-seen epoch cannot universally certify current authorization.
+- Termination detection (Dijkstra–Scholten) concerns bounded work and outstanding causal obligations, not arbitrary recurring agents or external effects. Snapshot isolation (Berenson et al.) illustrates why individually valid observations/actions need not preserve a joint invariant.
+- Candidate design review sequence: identify logical owner and lifetime; define reachable state and observation cut; define authority and fencing at effect boundary; preserve invocation/effect identity and reconciliation oracle; require an explicit closure predicate for delegated work; separately validate invariant preservation. This is a relation analysis, not a theorem that composing the cited mechanisms suffices.
+- Counterexample: a valid cut records all workers quiescent after commit agreement; one remote effect is already applied with lost response, while an old queued request remains admissible at an unchecked sink. The cut, agreement and apparent termination do not imply authorized exactly-once completion. Conversely, a deliberately worker-scoped read-only task may not require durable recovery. Both examples are conceptual, NOT_EXECUTED.
+- Retest: pin actual runtime, task owner, snapshot identity, authority epoch, participant decision, delegation debts, and independently read effect outcomes under worker loss, stale request, lost response and concurrent writes; specify observable failure and stop criteria. No admission to verified core until original evidence and actual implementation/validation are independently evaluated.
+
+### Five-axis boundary and EVIDENCE_DELTA
+- CLAIM=PROPOSED for the cross-domain Agent mapping; original bounded paper claims retain their stated levels. EVIDENCE=INHERITED_ORIGINAL_SURFACES (E2/E4/E5 as specified in source records); MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. No new Sxx or AF-* admission.
+- NEW_EVIDENCE: exact bilingual source custody and explicit cross-domain proof-obligation relations, not a new external experiment.
+- CORRECTED_INTERPRETATION: local/state/coordination observations do not establish authorized external completion.
+- UNCHANGED_BOUNDARY: PAPER != MAPPING != IMPLEMENTATION != VALIDATION; EN/ZH one research identity.
+- NEW_COUNTEREVIDENCE: bounded domain counterexamples above; original Daily controls retain their independent execution identity.
+- UNKNOWN_RETAINED: actual runtime, source/full-proof coverage, authorization, effect and validation.
+- NEXT_RETEST_CONDITION: named revision, exact state/operation identities, independent authority and outcome oracles, controlled positive and negative cases.
+- Actual pinned API/body/identity reads performed; full FOUNDATION/validate.py, paper reproduction, local runtime and independent external tests NOT_EXECUTED. Append-only existing owner pair, no historic rewrite, registry/core/host changes. W48 closed; November natural month OPEN. Draft awaits Human Maintainer.
