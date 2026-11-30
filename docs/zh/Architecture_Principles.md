@@ -1956,3 +1956,40 @@ Agent 等变性要求 `Π(D2, iota(A)) = iota(Π(D1,A))`：对不含特殊语义
 - UNKNOWN_RETAINED：实际 Agent 不变量、合并合同、效果授权、实现及验证。
 - NEXT_RETEST_CONDITION：固定操作族与 merge function，枚举共同祖先的可达状态及正负合并对照，另行保留真实协调器/效果端/授权回执。
 - 不新增 Sxx 或 AF claim，仅追加既有中英文 Architecture Principles。已执行精确 API 读取和论文阅读；git ls-remote DNS 失败 exit 128；完整 validator、定理证明复演、benchmark 与 Agent runtime NOT_EXECUTED。Draft 等待 Human Maintainer。W48 已闭合，11 月 Monthly final 未到期。
+
+## 2026-W48 Weekly Research Cascade — 架构——组合保证前先分离证明义务
+
+- Canonical task：foundations/research/weekly；已闭合 ISO W48，2026-11-23 至 2026-11-29 Asia/Shanghai；实际编织 2026-11-30。GPT-6.2 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY。base main fb17f47dc6eb988162363434c35fe812f976d0a2；run foundations/research/weekly/2026-W48/fb17f47dc6eb/evidence-preserving-cascade；domain Architecture_Principles。
+- 固定 base 实际读取八份中英文 owner，七个 Daily 科研身份按日期/领域中英匹配（Memory 2、Collaboration 3、Architecture 2、Tool 0）。完整来源身份矩阵见 Architecture W48。保留原证据等级，不晋级 Source Registry 或 Verified Core。权威 EVIDENCE 405085ee8c3d61075cd09b1c558059a6b788786a、SOURCES 5c569375d640eaed7eb4eb787515ff4beb1ceb19、MAINTENANCE bcd17d7774ddda1113ff7273424f9f6eee909fa2。
+- 精确 base EN/ZH blob 对：1711a623da0df36eb8905d91b7101d3b6f62e78e / ae729f7c6e273364b2723282f2139ccc18da222d。11 月 30 日 W49 排除。继承 Daily 原始来源限制及 producer；本周未独立复演论文、证明、实验。
+
+### W48 精确科研身份与准入边界
+| 逻辑日 | 来源／原 owner | 保留原证据表面 |
+|---|---|---|
+| 11-23 | Chandy 与 Lamport，DOI 10.1145/214451.214456；Memory | E2，原文选定页；独立双进程切面对照 |
+| 11-24 | Gray 与 Lamport，cs/0408036／DOI 10.1145/1132863.1132867；Collaboration | E4 预印本摘要；期刊仅元数据 |
+| 11-25 | Burrows，Chubby，OSDI 2006 §§2.4/2.6；Collaboration | E2 原文 HTML 选定章节 |
+| 11-26 | Waldo 等，SMLI TR-94-29；Architecture | E5 技术报告摘要；未核验全文 |
+| 11-27 | Dijkstra 与 Scholten，EWD687a／DOI 10.1016/0020-0190(80)90021-6；Collaboration | E5 已查阅档案手稿；另核对期刊身份 |
+| 11-28 | Berenson 等，DOI 10.1145/223784.223785／cs/0701157；Memory | E2 选定页；独立写偏斜模型；ADK #8415 独立来源 |
+| 11-29 | Clark，DOI 10.1145/52324.52336 §§3–4；Architecture | E2 原文选定页；概念反例 |
+
+七个学术身份、七个双语 Daily 单元、十四处语言投影、一个与 GAS 共享的当代提案线索 ADK #8415；不是八个独立学术研究或十四次实验。版本和实际查阅表面仍以各 Daily 为准。11 月 30 日 invariant-confluence 属 W49，即使已在 main 也排除。
+
+### 架构编织
+- Clark 的状态放置/寿命决定组件丢失时哪些状态必须存活；Chandy–Lamport 的一致切面决定全局观察是否有效。两者都不证明跨崩溃持久性或 actor 授权。
+- Waldo 的部分失败区分调用方观察和远端结局；Gray–Lamport 的提交决定与 Burrows 的接收端 fencing 约束不同义务。协调者决定不能证明权威效果结算，latest-seen epoch 也不普遍证明当前授权。
+- Dijkstra–Scholten 的终止检测关注有界工作和未结因果义务，不涵盖任意周期 Agent 或外部效果。Berenson 等的快照隔离说明各自有效的观察/操作未必共同保持不变量。
+- 候选设计审查顺序：逻辑 owner/寿命 → 可达状态和观察切面 → 效果边界授权与 fencing → invocation/effect identity 和对账 oracle → 委派工作显式关闭谓词 → 独立验证不变量保持。这里是关系分析，不是这些机制组合后必然正确的定理。
+- 反例：合法切面记录所有 worker 静止并已有 commit 共识，但远端效果已发生而回执丢失，未受检查的 sink 仍可接收旧排队请求。切面、共识、表面终止都不能推出已授权 exactly-once 完成。反向对照：明确随 worker 终止的只读任务可能不需要持久恢复。均为概念反例，NOT_EXECUTED。
+- 复验：固定真实 runtime、任务 owner、快照身份、权限 epoch、参与者决定、委派债务和权威效果读回；注入 worker 丢失、旧请求、响应丢失、并发写入，规定可观察失败和停止条件。原始来源、实际实现及验证独立通过前不进入 Verified Core。
+
+### 五轴与 EVIDENCE_DELTA
+- 跨领域 Agent 映射 CLAIM=PROPOSED；原论文有限命题保留原状态。EVIDENCE=INHERITED_ORIGINAL_SURFACES（原记录指定 E2/E4/E5）；MAPPING=DESIGN_ANALOGY/COUNTEREVIDENCE；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED。不新增 Sxx 或 AF-*。
+- NEW_EVIDENCE：精确双语来源保全及明确的跨领域证明义务关系，不是新增外部实验。
+- CORRECTED_INTERPRETATION：局部、状态或协调观察不建立已授权外部完成。
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION；中英文同一科研身份。
+- NEW_COUNTEREVIDENCE：上述有界领域反例；原 Daily 对照保留独立执行身份。
+- UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
+- NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
+- 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
