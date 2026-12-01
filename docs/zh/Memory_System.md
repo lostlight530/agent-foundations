@@ -1828,3 +1828,37 @@ serial control: {'a': 0, 'b': 1} invariant: True
 - UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
 - NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
 - 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
+
+## 2026-12-01 GPT Native Daily Research — 恢复历史不等于安全重放外部效果
+
+- Canonical task: foundations/research/daily；Memory System；逻辑日期 2026-12-01 Asia/Shanghai
+- Producer: Codex / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY
+- Exact base main: 62ea52303eae9e4751c367ca13c73b420e73c081
+- Run identity: foundations/research/daily/20261201/aries-memory-boundary
+- 契约：FOUNDATION/EVIDENCE.md 与 FOUNDATION/MAINTENANCE.md；仅扩展现有中英文 Memory 容器，不进入来源注册表或 Verified Core
+
+### 来源身份与实际查阅范围
+- C. Mohan、Don Haderle、Bruce Lindsay、Hamid Pirahesh、Peter Schwarz，ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging，ACM TODS 17(1)，1992 年 3 月，第 94–162 页，DOI [10.1145/128765.128770](https://doi.org/10.1145/128765.128770)
+- [IBM 出版记录](https://research.ibm.com/publications/aries-a-transaction-recovery-method-supporting-fine-granularity-locking-and-partial-rollbacks-using-write-ahead-logging) 标记 1992-01-03，[论文影印本](https://cs.stanford.edu/people/chrismre/cs345/rl/aries.pdf) 页脚标记 1992 年 3 月；保留元数据分歧，不编造精确出版日
+- 实际仅查阅论文开头 94–97 页和 IBM 身份/摘要，不是全部 69 页或完整证明；DOI 重定向返回 403，保留访问失败
+- 所阅材料涉及缺失更新重做、未完成事务回滚、页面与日志的 LSN 对应、回滚日志及先日志持久化再页面落盘约束；这是数据库恢复机制，不是外部业务授权或恰好一次效果保证
+- IBM 记录和影印本属于同一学术来源身份，不计两个独立来源，不分配新 Sxx
+
+### 记忆映射候选与反证
+- Agent 检查点恢复可以恢复本地记忆，却不能因此确认此前远程效果的真实状态
+- 候选元组：(store_identity, log_or_snapshot_revision, recovery_cut, operation_id, authorization_epoch, external_effect_receipt, reconciliation_state)，仅 DESIGN_ANALOGY，不新增仓库 schema
+- 反例 A：远端效果已提交，本地回执未保存便中断；恢复后重复调用，即使本地恢复正确也可能产生重复外部动作
+- 反例 B：本地记录补偿意图，但外部补偿被拒或不可逆；本地恢复状态不能证明外部已还原
+- 反例 C：重放命令字节完全相同，但执行者授权已经过期；数据一致性不能替代当前授权
+- 与十一月 Memory 研究的关系：一致割处理共同观察范围，写偏斜处理联合应用不变量；本次区分可恢复历史与安全外部重放，不把共享术语算作独立验证
+- 再验证条件：单独授权的固定检查点、存储和效果端，在远端提交前后及本地回执前后中断，独立核对操作身份、当前授权和效果端权威回读
+
+### 五轴与证据增量
+- CLAIM=PROPOSED；EVIDENCE=E2_PEER_REVIEWED / SELECTED_OPENING_PAGES_ONLY；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED
+- NEW_EVIDENCE：查阅原始恢复机制选定页面并识别出版元数据分歧
+- CORRECTED_INTERPRETATION：恢复本地记忆不足以证明外部重放安全
+- UNCHANGED_BOUNDARY：PAPER != MAPPING != IMPLEMENTATION != VALIDATION
+- NEW_COUNTEREVIDENCE：提交/回执歧义、不可逆补偿与过期授权
+- UNKNOWN_RETAINED：完整算法/证明覆盖、生产存储、外部效果与实际有效性
+- 未运行论文算法、分布式运行时或 provider 实验；现有文档验证器属于单独结构检查，不是科研复现
+- 中英文属于同一研究身份，W49 OPEN，十一月自然月蓝图独立；Draft PR 等待维护者审阅
