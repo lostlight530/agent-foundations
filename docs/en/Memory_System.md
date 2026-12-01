@@ -1808,3 +1808,37 @@ Both local decisions pass, their disjoint writes produce no witness; one serial 
 - UNKNOWN_RETAINED: actual runtime, source/full-proof coverage, authorization, effect and validation.
 - NEXT_RETEST_CONDITION: named revision, exact state/operation identities, independent authority and outcome oracles, controlled positive and negative cases.
 - Actual pinned API/body/identity reads performed; full FOUNDATION/validate.py, paper reproduction, local runtime and independent external tests NOT_EXECUTED. Append-only existing owner pair, no historic rewrite, registry/core/host changes. W48 closed; November natural month OPEN. Draft awaits Human Maintainer.
+
+## 2026-12-01 GPT Native Daily Research — recovery history versus repeated external effects
+
+- Canonical task: foundations/research/daily; domain Memory System; logical date 2026-12-01 Asia/Shanghai.
+- Producer: Codex / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY.
+- Exact base main: 62ea52303eae9e4751c367ca13c73b420e73c081.
+- Run identity: foundations/research/daily/20261201/aries-memory-boundary.
+- Owning contract: FOUNDATION/EVIDENCE.md and FOUNDATION/MAINTENANCE.md. Existing EN/ZH Memory owners extended without source-registry or Verified Core admission.
+
+### Source identity and inspected surface
+- C. Mohan, Don Haderle, Bruce Lindsay, Hamid Pirahesh and Peter Schwarz, ARIES: A Transaction Recovery Method Supporting Fine-Granularity Locking and Partial Rollbacks Using Write-Ahead Logging, ACM TODS 17(1), March 1992, pp.94–162, DOI [10.1145/128765.128770](https://doi.org/10.1145/128765.128770).
+- [IBM publication record](https://research.ibm.com/publications/aries-a-transaction-recovery-method-supporting-fine-granularity-locking-and-partial-rollbacks-using-write-ahead-logging) lists 03 Jan 1992; the [paper facsimile](https://cs.stanford.edu/people/chrismre/cs345/rl/aries.pdf) prints March 1992. Preserve the metadata discrepancy, not an invented exact publication day.
+- Actually inspected the paper's opening pages 94–97 and IBM identity/abstract, not all 69 pages or a full proof. DOI redirect returned 403; that access failure remains explicit.
+- The inspected material describes redo of missing changes followed by loser-transaction rollback, page/log correlation with LSNs, logging of rollback work and a stable-storage-before-page-write requirement. These are scoped database recovery mechanisms, not authorization or exactly-once external business execution.
+- One scholarly source identity, not two independent sources because IBM and a facsimile both expose it. No new Sxx allocated.
+
+### Candidate memory mapping and counterevidence
+- A recovered agent checkpoint can restore local memory without establishing the state of a previously invoked remote effect.
+- Candidate tuple: (store_identity, log_or_snapshot_revision, recovery_cut, operation_id, authorization_epoch, external_effect_receipt, reconciliation_state). This is DESIGN_ANALOGY, not a new repository schema.
+- Counterexample A: remote side effect commits, local receipt is lost before checkpoint persistence, then replay repeats the call. A correctly recovered local memory may still cause a duplicate external action.
+- Counterexample B: a compensation intent is logged locally but the external compensating operation is rejected or non-invertible. Local recovery state is not proof of restored external state.
+- Counterexample C: a replayed old command is byte-identical yet its actor grant has expired. Data consistency cannot substitute for current authorization.
+- Relation to November Memory work: consistent cuts address what was observed together; write-skew analysis concerns joint application invariants; this increment separates recoverable local history from safe external replay. Shared vocabulary does not make them independent validations.
+- Retest condition: separately authorized fixture with pinned checkpoint/store and effect sink; interrupt before/after remote commit and local receipt; inspect duplicate operation identity, current grant and authoritative sink readback separately.
+
+### Five-axis and evidence delta
+- CLAIM=PROPOSED for Agent mapping; EVIDENCE=E2_PEER_REVIEWED with SELECTED_OPENING_PAGES_ONLY; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+- NEW_EVIDENCE: selected original recovery mechanism and bibliographic discrepancy examined.
+- CORRECTED_INTERPRETATION: restored local memory is not sufficient external replay evidence.
+- UNCHANGED_BOUNDARY: PAPER != MAPPING != IMPLEMENTATION != VALIDATION.
+- NEW_COUNTEREVIDENCE: commit/receipt ambiguity, non-invertible compensation and expired grants.
+- UNKNOWN_RETAINED: full algorithm/proof coverage, production stores, external effects and empirical effectiveness.
+- No paper algorithm, distributed runtime or provider experiment executed. Existing documentary validator is a separate structural check, not scientific reproduction.
+- EN/ZH express one research identity. W49 remains OPEN; November natural-month blueprint is separate. Draft PR awaits maintainer review.
