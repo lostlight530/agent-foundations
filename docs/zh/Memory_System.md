@@ -1862,3 +1862,19 @@ serial control: {'a': 0, 'b': 1} invariant: True
 - UNKNOWN_RETAINED：完整算法/证明覆盖、生产存储、外部效果与实际有效性
 - 未运行论文算法、分布式运行时或 provider 实验；现有文档验证器属于单独结构检查，不是科研复现
 - 中英文属于同一研究身份，W49 OPEN，十一月自然月蓝图独立；Draft PR 等待维护者审阅
+
+## 2026-12-02 — 精确决定与默认值属于不同恢复状态
+
+研究身份: MEM-20261202-EXACT-DEFAULT, 中英文为同一映射, Codex.
+来源: [Agents SDK PR6293](https://github.com/openai/openai-agents-python/pull/6293), merge f59a0893ecd23ce31efae9f258510031e7fea94d; [release0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2), 上海日期12/2发布.
+仅检查软件一手来源的选定diff, 不冒称新同行评审论文或独立SDK复现.
+
+候选模型: decision(call)优先使用已定义exact(call), 否则使用default(tool); 默认值更新应保留其他调用的精确决定.
+反例: 先deny(c1), 再经c2设allow-default; 若二者压成一个boolean, c1的授权历史可能丢失. 内存内正确也不能证明持久化和nested恢复正确.
+记忆需分别保留对象scope、精确决定、默认值与schema/reader兼容身份. 这是设计类比, 不新增Framework Schema或实现授权系统.
+来源writer条件为普通snapshot1.22、保存defaults或guarded后代1.26; 普通reader成功不证明guarded兼容.
+与12/1恢复研究的关系: checkpoint能加载不代表授权历史被正确保留; 本地恢复、授权保真、外部效果正确是三个义务.
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+不继承上游测试数, 不提升Verified Core, 不新增S编号, 不迁移宿主. W49及十二月OPEN.
+复验条件: 固定同一来源版本, 在新旧reader之间save/restore精确决定与default序列, 单列拒绝原因和external-effect边界.
+
