@@ -1842,3 +1842,19 @@ Both local decisions pass, their disjoint writes produce no witness; one serial 
 - UNKNOWN_RETAINED: full algorithm/proof coverage, production stores, external effects and empirical effectiveness.
 - No paper algorithm, distributed runtime or provider experiment executed. Existing documentary validator is a separate structural check, not scientific reproduction.
 - EN/ZH express one research identity. W49 remains OPEN; November natural-month blueprint is separate. Draft PR awaits maintainer review.
+
+## 2026-12-02 — exact decisions and defaults are different recovery state
+
+Research identity: MEM-20261202-EXACT-DEFAULT, one bilingual mapping, Codex.
+Source: [Agents SDK PR6293](https://github.com/openai/openai-agents-python/pull/6293), merge f59a0893ecd23ce31efae9f258510031e7fea94d; [release0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2), Shanghai12/2 publication.
+Bounded primary software-source inspection, not a new peer-reviewed paper or independent SDK reproduction.
+
+Candidate model: decision(call)=exact(call) when defined, otherwise default(tool). Updating the default should preserve exact decisions of other calls.
+Counterexample: exact deny(c1), then allow-default via c2; collapsing both into a single boolean can erase c1's authority history. In-memory correctness does not establish persisted/nested restore correctness.
+Memory must retain object scope, decision identity, default identity and schema/read compatibility separately. This is a design analogy, not a new framework Schema or implemented authorization system.
+Conditional source writer rule: ordinary snapshots1.22; stored defaults or guarded descendants1.26. A successful ordinary-reader example does not establish guarded compatibility.
+Relation to Dec01 recovery study: a recoverable checkpoint can lose or misinterpret authority even if its bytes load. Local data recovery, authority preservation and external effect correctness are separate obligations.
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+No upstream test totals inherited, no Verified Core promotion, no new S-number, no host migration. W49 and December OPEN.
+Next retest: same source revision and explicit exact/default sequence across save/restore with old/new readers, recording rejection reason and external-effect boundary separately.
+
