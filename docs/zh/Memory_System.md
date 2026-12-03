@@ -1889,7 +1889,9 @@ Inspected surface: selected implementation diff and regression-test source; no e
 
 反例: 创建资源 A 后更改 session_id 或 manifest，按描述清理可能指向 B，而原句柄仍标记 A. 替换后名称相同不证明同一 incarnation.
 
-架构映射: Keep recovery data, live handle identity, creator ownership and current permission distinct. Retaining a handle does not itself prove that deletion remains authorized.
+架构映射: 分别保留恢复数据、活动句柄身份、创建者所有权和当前权限. 持有句柄本身不能证明删除操作仍获授权.
+
+文档修正 — 2026-12-03: 补齐本单元架构映射的中文表达，研究身份、来源、五轴状态与英文对应单元的边界不变.
 
 CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
 This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
