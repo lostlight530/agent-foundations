@@ -1993,3 +1993,24 @@ Agent 等变性要求 `Π(D2, iota(A)) = iota(Π(D1,A))`：对不含特殊语义
 - UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
 - NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
 - 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
+
+## 2026-12-03 — 资源上限需要覆盖实际发生分配的阶段
+
+Research identity: ARCH-20261203-PRE-MATERIALIZATION; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR6365](https://github.com/openai/openai-agents-python/pull/6365), merge e272023f0953a9adb63085f1dde6c3d62eb966de.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+ZIP 完整索引构造之后检查 max_members，不能证明索引阶段内存受该上限约束. 选定补丁在保留每个可提取条目前检查计数.
+
+反例: 先接纳全部目录记录再因 N 超限拒绝提取，最终拒绝正确，但此前分配没有受到该阈值约束.
+
+架构映射: Attach a bound to the resource-consuming transition, not merely a later output validator. Member count does not by itself bound total bytes, parser work or every metadata field.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.

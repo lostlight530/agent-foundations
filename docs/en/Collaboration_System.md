@@ -3254,3 +3254,24 @@ No Sxx identifier was assigned, no verified-core promotion occurred, and no runt
 - UNKNOWN_RETAINED: actual runtime, source/full-proof coverage, authorization, effect and validation.
 - NEXT_RETEST_CONDITION: named revision, exact state/operation identities, independent authority and outcome oracles, controlled positive and negative cases.
 - Actual pinned API/body/identity reads performed; full FOUNDATION/validate.py, paper reproduction, local runtime and independent external tests NOT_EXECUTED. Append-only existing owner pair, no historic rewrite, registry/core/host changes. W48 closed; November natural month OPEN. Draft awaits Human Maintainer.
+
+## 2026-12-03 — Delegation requires completed predecessor results, not declared edges alone
+
+Research identity: COL-20261203-DEPENDENCY-CUT; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR1868](https://github.com/iflytek/astron-agent/pull/1868), merge 3bc91ccca64725f9a5cfbd02930bd9abbf2f6f09.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+Astron's selected router parser separates active, queued and completed task sets and checks final decision eligibility. Described dependency order is not evidence that delegated effects actually ran.
+
+Counterexample: A graph lists A→B but B starts with only A's planned identifier, not its completed result. The graph is structurally connected while the information dependency is unsatisfied.
+
+Architecture mapping: Treat a dependency cut as both task identity and available evidence identity. Parser rejection, executor outcome and final scientific answer quality remain separate.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.

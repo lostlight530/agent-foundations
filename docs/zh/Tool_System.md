@@ -1437,3 +1437,24 @@ $$
 - UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
 - NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
 - 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
+
+## 2026-12-03 — 长度定界不提供进程终态证据
+
+Research identity: TOOL-20261203-TERMINAL-EVIDENCE; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR6377](https://github.com/openai/openai-agents-python/pull/6377), merge f7603124ff4e4d4f1628265082131293946df7ec.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+已知字节长度允许输入定界而不破坏响应通道. 成功仍需完成态进程状态；缺失状态不能解释成退出零.
+
+反例: 发送端传完全部字节，但远端写入完成前失去返回通道，字节数相同而完成状态仍未知.
+
+架构映射: Separate request acceptance, transport progress, process exit and semantic postcondition. Exit zero is necessary in this source path, not universally sufficient for intended effects.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.

@@ -1878,3 +1878,23 @@ CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_A
 不继承上游测试数, 不提升Verified Core, 不新增S编号, 不迁移宿主. W49及十二月OPEN.
 复验条件: 固定同一来源版本, 在新旧reader之间save/restore精确决定与default序列, 单列拒绝原因和external-effect边界.
 
+## 2026-12-03 — 持久化描述不等于已保留的资源身份
+
+Research identity: MEM-20261203-RESOURCE-INCARNATION; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR6338](https://github.com/openai/openai-agents-python/pull/6338), merge b99ff4e6e9170fbfe838c99c8b2ab9e84ee69f1d.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+活动资源句柄与创建时记录的集合，比后来可变的会话描述更直接地定位清理对象. 恢复后的描述可辅助查找接管资源，但不能建立跨进程所有权.
+
+反例: 创建资源 A 后更改 session_id 或 manifest，按描述清理可能指向 B，而原句柄仍标记 A. 替换后名称相同不证明同一 incarnation.
+
+架构映射: Keep recovery data, live handle identity, creator ownership and current permission distinct. Retaining a handle does not itself prove that deletion remains authorized.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.

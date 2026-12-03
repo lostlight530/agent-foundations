@@ -1977,3 +1977,24 @@ Seven scholarly identities, seven paired Daily chunks, 14 language occurrences, 
 - UNKNOWN_RETAINED: actual runtime, source/full-proof coverage, authorization, effect and validation.
 - NEXT_RETEST_CONDITION: named revision, exact state/operation identities, independent authority and outcome oracles, controlled positive and negative cases.
 - Actual pinned API/body/identity reads performed; full FOUNDATION/validate.py, paper reproduction, local runtime and independent external tests NOT_EXECUTED. Append-only existing owner pair, no historic rewrite, registry/core/host changes. W48 closed; November natural month OPEN. Draft awaits Human Maintainer.
+
+## 2026-12-03 — Resource limits must cover the stage that incurs allocation
+
+Research identity: ARCH-20261203-PRE-MATERIALIZATION; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR6365](https://github.com/openai/openai-agents-python/pull/6365), merge e272023f0953a9adb63085f1dde6c3d62eb966de.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+A max_members check after eager ZIP index construction cannot establish bounded indexing memory. The selected patch checks extractable members before retaining each index entry.
+
+Counterexample: An index admits every directory record, then rejects extraction because N exceeds the threshold. The final rejection is correct while earlier allocation was not bounded by that threshold.
+
+Architecture mapping: Attach a bound to the resource-consuming transition, not merely a later output validator. Member count does not by itself bound total bytes, parser work or every metadata field.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.
