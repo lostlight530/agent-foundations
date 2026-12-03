@@ -171,3 +171,17 @@ No runtime, Actions, scheduler, dependency, permission, frontend, formal scienti
 Rollback: normal revert of this new review, preserving original Native/Independent history.
 After merge, verify final original head/additions/merge and retained blob on current main.
 Next daily cycle starts with fresh remote facts rather than yesterday's local working-tree assumptions.
+
+## Three-day reconciliation — corrected on 2026-12-03
+
+This is a later documentary alignment, not another Native execution, original A1/A2 delivery or periodic settlement. Original final-merged PR additions are counted separately; no correction lines backfill an earlier numerical gate.
+
+| Logical date | Original Independent A1 / final additions | Original Independent A2 / final additions | Legal review windows |
+| --- | --- | --- | --- |
+| Dec01 | [#500](https://github.com/lostlight530/agent-foundations/pull/500) / 168 | [#501](https://github.com/lostlight530/agent-foundations/pull/501) / 176 | A1: empty December window, authorized Nov30 exception kept separate; A2: Dec01 |
+| Dec02 | [#503](https://github.com/lostlight530/agent-foundations/pull/503) / 164 | [#504](https://github.com/lostlight530/agent-foundations/pull/504) / 168 | A1: Dec01; A2: Dec01–02 AS_OF |
+| Dec03 | [#506](https://github.com/lostlight530/agent-foundations/pull/506) / 155 | [#507](https://github.com/lostlight530/agent-foundations/pull/507) / 173 | A1: Dec01–02; A2: Dec01–03 AS_OF |
+
+Dec01/02 dated Memory increments and Dec03 four-domain bilingual increments have different coverage. Paper interpretation, selected software-source inspection, architecture mapping, implementation and validation remain separate axes; missing earlier domain increments are not retrospectively filled by Dec03.
+
+A merged original PR is delivery evidence only. Historical candidate wording, source dates, failed attempts, unknowns and same-producer limitations remain time-scoped; Dec04 onward and closed-week/month acceptance are not supplied by this correction.

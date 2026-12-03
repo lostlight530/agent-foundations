@@ -2005,7 +2005,9 @@ ZIP 完整索引构造之后检查 max_members，不能证明索引阶段内存�
 
 反例: 先接纳全部目录记录再因 N 超限拒绝提取，最终拒绝正确，但此前分配没有受到该阈值约束.
 
-架构映射: Attach a bound to the resource-consuming transition, not merely a later output validator. Member count does not by itself bound total bytes, parser work or every metadata field.
+架构映射: 将上限约束施加在实际消耗资源的状态转换上，而不只是后续的输出校验器上. 条目数量本身不能约束总字节数、解析工作量或所有元数据字段.
+
+文档修正 — 2026-12-03: 补齐本单元架构映射的中文表达，研究身份、来源、五轴状态与英文对应单元的边界不变.
 
 CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
 This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.

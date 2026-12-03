@@ -3113,7 +3113,9 @@ Astron 选定路由解析器区分 active、queued、completed 集合并检查�
 
 反例: 依赖图写出 A→B，但 B 只取得 A 的计划标识，未取得完成结果，结构连通而信息依赖不满足.
 
-架构映射: Treat a dependency cut as both task identity and available evidence identity. Parser rejection, executor outcome and final scientific answer quality remain separate.
+架构映射: 依赖切面需要同时明确任务身份与可用证据身份. 解析器拒绝、执行器结果与最终科研回答质量仍是不同的验收对象.
+
+文档修正 — 2026-12-03: 补齐本单元架构映射的中文表达，研究身份、来源、五轴状态与英文对应单元的边界不变.
 
 CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
 This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.

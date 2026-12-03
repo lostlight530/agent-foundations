@@ -1449,7 +1449,9 @@ Inspected surface: selected implementation diff and regression-test source; no e
 
 反例: 发送端传完全部字节，但远端写入完成前失去返回通道，字节数相同而完成状态仍未知.
 
-架构映射: Separate request acceptance, transport progress, process exit and semantic postcondition. Exit zero is necessary in this source path, not universally sufficient for intended effects.
+架构映射: 区分请求接纳、传输进度、进程退出与语义后置条件. 在选定源码路径中，退出零是必要条件，但并不普遍足以证明预期效果.
+
+文档修正 — 2026-12-03: 补齐本单元架构映射的中文表达，研究身份、来源、五轴状态与英文对应单元的边界不变.
 
 CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
 This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.

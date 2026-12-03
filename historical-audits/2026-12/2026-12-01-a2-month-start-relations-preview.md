@@ -1,5 +1,7 @@
 # Independent A2 preview — agent-foundations December month-to-date relations
 
+> Reader clarification — 2026-12-03: the preview/pending wording below describes original authoring time. The same original [A2 PR #501](https://github.com/lostlight530/agent-foundations/pull/501) subsequently merged at 2026-12-01T05:19:28Z, merge `210dd8ed023f29c87defe57c0a94367133313d8f`. Its retained post-A1 reconciliation governs the later dependency state; merge is not scientific reproduction or independent Human Review. Filename, original text and earlier execution limits are retained.
+
 - Repository: lostlight530/agent-foundations
 - Logical and actual review date: 2026-12-01 Asia/Shanghai
 - Author: Codex, maintainer-requested Independent review; not a Native producer replay
