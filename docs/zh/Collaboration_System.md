@@ -3101,3 +3101,24 @@ Theorem 4 给出普通拓扑下的不可能性结果：如果没有可信方位�
 - UNKNOWN_RETAINED：真实 runtime、原文/证明覆盖、授权、效果与验证。
 - NEXT_RETEST_CONDITION：具名 revision，精确状态/操作身份，独立授权与效果 oracle，受控正负对照。
 - 已实际执行固定 API、正文、身份读取；完整 FOUNDATION/validate.py、论文复现、原生 runtime、独立外部测试 NOT_EXECUTED。只追加既有 owner 对，历史、注册表、core 与 host 不变。W48 闭合，11 月自然月 OPEN。Draft 等待 Human Maintainer。
+
+## 2026-12-03 — 委派需要已完成前序结果，而非仅声明依赖边
+
+Research identity: COL-20261203-DEPENDENCY-CUT; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR1868](https://github.com/iflytek/astron-agent/pull/1868), merge 3bc91ccca64725f9a5cfbd02930bd9abbf2f6f09.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+Astron 选定路由解析器区分 active、queued、completed 集合并检查最终决定资格. 描述依赖顺序不证明委派效果实际执行.
+
+反例: 依赖图写出 A→B，但 B 只取得 A 的计划标识，未取得完成结果，结构连通而信息依赖不满足.
+
+架构映射: Treat a dependency cut as both task identity and available evidence identity. Parser rejection, executor outcome and final scientific answer quality remain separate.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.

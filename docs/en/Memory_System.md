@@ -1858,3 +1858,23 @@ CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_A
 No upstream test totals inherited, no Verified Core promotion, no new S-number, no host migration. W49 and December OPEN.
 Next retest: same source revision and explicit exact/default sequence across save/restore with old/new readers, recording rejection reason and external-effect boundary separately.
 
+## 2026-12-03 — Persisted descriptions are not retained resource identity
+
+Research identity: MEM-20261203-RESOURCE-INCARNATION; Codex / GPT Native; Asia/Shanghai.
+Base main: 762ca18c4e4adf1cbffc1d934801e198080ea58d.
+Source: [primary software patch PR6338](https://github.com/openai/openai-agents-python/pull/6338), merge b99ff4e6e9170fbfe838c99c8b2ab9e84ee69f1d.
+Inspected surface: selected implementation diff and regression-test source; no external project execution.
+
+The live resource handle and recorded creation set are stronger cleanup-target evidence than later mutable session metadata. Recovered descriptions can help locate an adopted resource but cannot establish cross-process ownership.
+
+Counterexample: Change session_id or manifest after creating resource A; description-derived cleanup can target B while the retained handle still identifies A. A matching logical name after replacement does not prove the same incarnation.
+
+Architecture mapping: Keep recovery data, live handle identity, creator ownership and current permission distinct. Retaining a handle does not itself prove that deletion remains authorized.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOFTWARE_SOURCE_SELECTED_DIFF; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+This is a dated non-canonical exploratory chunk, not admission of a schema Claim or a new source-registry S-number.
+Same publisher issue/PR/test pages are one source lineage. EN/ZH are one mapping, not independent corroboration.
+No Verified Core promotion, new theorem proof, runtime integration, dependency or scientific-data change.
+Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
+Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
+W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.
