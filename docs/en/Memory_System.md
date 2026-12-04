@@ -1878,3 +1878,20 @@ No Verified Core promotion, new theorem proof, runtime integration, dependency o
 Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
 Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
 W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.
+
+
+## 2026-12-04 — Authenticated principal is not a remembered agent label
+
+Research identity: MEM-20261204-PRINCIPAL-EFFECT; Codex / GPT Native; Asia/Shanghai.
+Base main: 53d93cd06c3c2970d23c48d28845c1aa4c6d7f44.
+Source: [first-party documentation PR6403](https://github.com/openai/openai-agents-python/pull/6403), ed34a51e2e57b80efa90161a9b7446a7de4919ac.
+Evidence type: PRIMARY_DOCUMENTATION_PATCH, not implementation/test execution.
+
+An unsigned agent label may persist across memory and handoff without changing the credential verified by the MCP server. Preserve claimed label, authenticated principal and resource scope as different fields. Counterexample: two labels share one fixed Authorization credential; different prose identity does not establish separate authority.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_DOCUMENTATION; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+EN/ZH are one mapping, not two sources. Both upstream changes share publisher lineage.
+No canonical Claim/Source Registry admission or Verified Core promotion.
+Compared with Dec03, this extends resource/terminal identity to authenticated principal and receiver-enforced effect identity; no existing runtime conclusion is upgraded.
+Retest: pinned controlled client/server with credential/resource/effect receipts and lost-response negative controls.
+W49 and December remain OPEN; documentary validation is not scientific verification.

@@ -1463,3 +1463,20 @@ No Verified Core promotion, new theorem proof, runtime integration, dependency o
 Relation to December1 ARIES and December2 exact/default work: recovered bytes, preserved decisions, retained resource identity and current authority are distinct proof obligations.
 Retest: pinned implementation plus independently scoped failure controls; preserve source revision, actual run, negative cases and effect boundaries separately.
 W49 and December remain OPEN. Bilingual documentary validation is not scientific validation.
+
+
+## 2026-12-04 — Retry identity is not effect non-occurrence
+
+Research identity: TOOL-20261204-PRINCIPAL-EFFECT; Codex / GPT Native; Asia/Shanghai.
+Base main: 53d93cd06c3c2970d23c48d28845c1aa4c6d7f44.
+Source: [first-party documentation PR6404](https://github.com/openai/openai-agents-python/pull/6404), 64a782fc1a22f5426959a085c0ed48d650208e42.
+Evidence type: PRIMARY_DOCUMENTATION_PATCH, not implementation/test execution.
+
+A lost reply leaves remote outcome unknown. A retry with a new effect key can duplicate a committed action; a reused key helps only when the receiver enforces a matching deduplication contract. Counterexample: two identical requests with no receiver-side key enforcement produce two effects. Backoff changes timing, not uniqueness.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_DOCUMENTATION; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+EN/ZH are one mapping, not two sources. Both upstream changes share publisher lineage.
+No canonical Claim/Source Registry admission or Verified Core promotion.
+Compared with Dec03, this extends resource/terminal identity to authenticated principal and receiver-enforced effect identity; no existing runtime conclusion is upgraded.
+Retest: pinned controlled client/server with credential/resource/effect receipts and lost-response negative controls.
+W49 and December remain OPEN; documentary validation is not scientific verification.
