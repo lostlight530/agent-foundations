@@ -158,11 +158,9 @@ Each entry records current main identity and its relation to today's A1 input cu
 
 ## Counterevidence and period decisions
 
-- Source publisher count is not the number of files, languages, tasks or repositories citing it.
-- New MCP documents concern verifiable principal and repeatable-effect contracts, not newly observed host adoption.
-- Repeated local controls add a dated observation, not a new independent mechanism or scientific reproduction.
-- A nonempty named memory selfcheck is scoped to that memory store; equal counts do not establish persistent continuity.
-- KL, topology, documentary validation, CodeQL and delivery check different predicates.
+- Dec03 bilingual mappings across Memory, Tools, Collaboration and Architecture retain PROPOSED / DESIGN_ANALOGY / NOT_IMPLEMENTED / NOT_TESTED. Language mirrors are one mapping lineage, not two independent validations.
+- Dec04 eight domain documents are owner updates; source acceptance or documentation analogy alone cannot promote a claim into Verified Core. A claim-state, evidence, mapping, implementation and validation review must use the owning FOUNDATION records.
+- Next evidence: proposition-specific counterexamples and a version-bound implementation/validation receipt before any promotion. Do not count a source patch or repeated bilingual text as a new independently verified architecture result.
 - W49 Nov30–Dec06 remains OPEN; current closed-week settlement is NOT_DUE.
 - December natural month and Dec01–15 semimonthly FINAL are NOT_DUE.
 - December D7/D10/D14/D30 windows have not reached their cutoffs; no manufactured audit credit.
@@ -171,12 +169,12 @@ Each entry records current main identity and its relation to today's A1 input cu
 
 ## Seven-axis acceptance at authoring
 
-- TASK_COMPLETENESS: refreshed declared December corpus and accepted today's owner outputs; scientific coverage remains explicitly scoped.
-- NUMERIC_GATE: this original A2 independently requires final GitHub additions >=100; no cross-PR aggregation.
+- TASK_COMPLETENESS: refreshed declared December corpus and accepted today's owner outputs; exact-blob custody does not independently prove an exhaustive source denominator or semantic correctness. Scientific coverage remains explicitly scoped.
+- NUMERIC_GATE: at authoring, final additions were pending; original [#511](https://github.com/lostlight530/agent-foundations/pull/511) later merged with 187 GitHub additions (MET). Later revisions do not contribute to the original gate.
 - SEMANTIC_QUALITY: source custody, concrete accepted-output links and evidence boundaries; no invented claims or experiments.
 - DEPENDENCY: MET, actual original A1 merge and current-main full-content fresh read.
-- DELIVERY: candidate at authoring; final head, actual merge and additions retained separately after delivery.
-- MAIN_RETENTION: inputs refreshed; this new A2 requires post-merge verification.
+- DELIVERY: candidate at authoring; original [#511](https://github.com/lostlight530/agent-foundations/pull/511) subsequently merged. Original accepted snapshot: [merge version](https://github.com/lostlight530/agent-foundations/blob/261d2f3e49663cf0f9a4f851484ab41d02ede578/historical-audits/2026-12/2026-12-04-a2-month-content-review.md). This Dec04 in-place documentary refinement preserves that historical version and creates no new task credit.
+- MAIN_RETENTION: inputs refreshed at authoring; the original A2 was subsequently read in main. This proposed revision requires its own post-merge readback.
 - EXECUTION_VALIDATION: actual source/custody/native records only; absent CI is not CI PASS.
 
 ## Risk, rollback and next trigger
