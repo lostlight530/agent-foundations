@@ -1914,3 +1914,11 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### Same-day cloud continuation — five-day memory identity
+
+ChatGPT cloud reviewer, 2026-12-05; supplement to MEM-20261205-CONTEXT-POLICY, not another Native mapping. The Dec01 recovery-history entry and Dec02 exact-denial/default control are the earlier memory-specific owners; Dec03 adds resource incarnation, Dec04 authenticated principal, Dec05 invocation and branch membership. Prior #508 repaired Chinese mapping text and #512 preserved the noncanonical five-axis scope.
+
+Proposed restore record distinguishes raw content, causal/event identity, resource incarnation, exact decision and default provenance, authenticated scope, invocation and branch. A counterexample can preserve bytes and a previous denial yet point to a new resource or different invocation. Conversely, missing identity must remain unresolved rather than being silently attributed to the active call. Restore eligibility does not imply permission to create an effect; a current denial must not be overwritten by a default.
+
+Test plan (not executed): vary each identity field separately, keep text equal, and observe restore eligibility, preserved exact decision and actual effect permission as separate outputs. No host runtime or persistence proof. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED; EN/ZH one mapping.
