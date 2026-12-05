@@ -3311,3 +3311,11 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### Same-day cloud continuation — delegation and replay cut
+
+ChatGPT cloud reviewer, 2026-12-05; supplement to COL-20261205-CONTEXT-POLICY. Dec03's dependency-cut proposal distinguishes declared edges from available completed evidence. Dec04 adds server-verifiable delegation and Dec05 adds explicit per-item replay policy. Earlier Dec01/02 memory and scoped-decision observations inform the dependency, not retrospective Collaboration outputs.
+
+A candidate handoff includes predecessor result revision/digest, accepted evidence cut, authenticated delegate scope and explicit/default item policy. A graph may have a completed predecessor while its result belongs to an obsolete generation or another invocation; a wrapper can rerun coordination without permission to rerun that completed item. Neither graph connectivity nor wrapper completion alone establishes correct delegation.
+
+Proposed negative controls: replace predecessor result under the same task ID; preserve task graph while changing delegate principal; rerun outer coordinator with mixed completed/pending items and explicit overrides. Observe actual item traces and receiver-side authorization, not just status. NOT_EXECUTED. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED; EN/ZH one mapping.
