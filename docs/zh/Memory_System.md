@@ -1936,3 +1936,11 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### 同日云端补强 — 五日记忆身份约束
+
+ChatGPT cloud reviewer，2026-12-05；MEM-20261205-CONTEXT-POLICY 的补充，不是另一 Native 映射。Dec01 恢复历史、Dec02 精确拒绝/默认值是早期 Memory owning 内容；Dec03 加入资源 incarnation，Dec04 加入认证主体，Dec05 加入 invocation 和分支归属。此前 #508 修补中文映射表达，#512 保留非 canonical 五轴边界。
+
+候选恢复记录分别保持原始内容、因果/事件身份、资源世代、精确决定与默认来源、认证作用域、invocation 与分支。反例可以保持 bytes 及历史拒绝，却指向新资源或另一调用；缺失身份应保持未决，不静默归属当前调用。恢复资格不等于新效果许可；当前拒绝不得被默认值覆盖。
+
+待执行控制：逐项改变身份字段且保持文本相同，分别观察恢复资格、精确决定是否保留及实际效果许可。没有宿主运行或持久化证明。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。

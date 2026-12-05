@@ -3160,3 +3160,11 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### 同日云端补强 — 委派与重放切面
+
+ChatGPT cloud reviewer，2026-12-05；COL-20261205-CONTEXT-POLICY 的补充。Dec03 依赖切面区分声明依赖边与可用的完成证据；Dec04 增加服务端可验证委派，Dec05 增加显式逐项重放策略。Dec01/02 Memory 与作用域决定观察提供解释依赖，不补造 Collaboration 历史产物。
+
+候选交接记录包括前序结果 revision/digest、已接受证据切面、认证委派范围及显式/默认逐项策略。依赖图中前序虽完成，其结果可能属于过期世代或另一调用；外层协调器可重跑而不自动拥有重跑已完成项目的许可。依赖连通或包装器完成均不足以建立正确委派。
+
+待执行负控制：同 task ID 替换前序结果；保持依赖图而更换委派主体；重跑外层协调器，混合完成/待办项目与显式覆盖。应观察真实逐项轨迹与接收端授权，不只读状态。NOT_EXECUTED。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。

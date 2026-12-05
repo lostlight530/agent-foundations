@@ -1499,3 +1499,11 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### Same-day cloud continuation — evidence at the effect boundary
+
+ChatGPT cloud reviewer, 2026-12-05; supplement to TOOL-20261205-CONTEXT-POLICY. The Dec03 framing/terminal-status mapping, Dec04 retry identity and Dec05 diagnostic mapping constrain different transitions; Dec01/02 memory recovery and decision studies are dependencies in the interpretation, not additional Tool-domain outputs.
+
+Proposed effect record distinguishes request identity/digest, scoped authorization, target incarnation, attempt identity, receiver commitment, caller response and semantic postcondition. Negative control: caller sends all bytes and loses the response after a receiver commit; a retry with a new request identity can create a second effect unless the receiver independently binds deduplication to request semantics. Another control varies payload under the same request identity; a historical receipt must not be accepted as fresh execution permission.
+
+Retest requires an authorized controlled receiver, exact version, effect-time decision and authoritative readback for both lost-response and duplicate/mismatched-request cases. NOT_EXECUTED; no implementation or Verified Core promotion. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED; EN/ZH one mapping.
