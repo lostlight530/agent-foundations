@@ -2052,3 +2052,7 @@ Proposed observation vector: (invocation, branch, scope, item policy, explicit/d
 | Lost response after an effect | Compare authoritative effect history independently of local status |
 
 This is a proposed observation relation, not a proven refinement theorem or implemented validation. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. EN/ZH express one supplement, not independent corroboration; no canonical admission or Verified Core change.
+
+### Five-day relationship refinement
+
+The Dec03 pre-allocation bound, Dec04 authority/effect separation and Dec05 observation-vector proposal constrain different transitions. Dec01 recovery-history and Dec02 exact-decision/default records originate in Memory, not in invented earlier Architecture runs. A proposed refinement relation should therefore include resource consumption before rejection and current effect authorization in addition to the copied state observation vector. Counterexample: an implementation preserves serialized context and final rejection yet allocates all resources before rejecting; another preserves local diagnostics but duplicates a remote effect. These are distinct failure classes. No universal equivalence or composition theorem follows from the five-day literature/source sequence; no new implementation or validation claim.
