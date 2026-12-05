@@ -1496,3 +1496,11 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### 同日云端补强 — 效果边界处的证据
+
+ChatGPT cloud reviewer，2026-12-05；TOOL-20261205-CONTEXT-POLICY 的补充。Dec03 定界/终态、Dec04 重试身份、Dec05 局部诊断分别约束不同状态转换；Dec01/02 Memory 恢复及决定研究是解释依赖，不计算 Tool 的额外产物。
+
+候选效果记录区分请求身份/digest、作用域授权、目标世代、尝试身份、接收端提交、调用方响应和语义后置条件。负控制：发送完全部 bytes 后接收端已提交而响应丢失；若接收端未将去重绑定请求语义，使用新请求身份重试可产生第二效果。另一个控制保持请求 ID 而改变 payload；历史回执不得被接受为新的执行许可。
+
+复验需要经授权的受控接收端、精确版本、效果时点决定，以及丢失响应和重复/不匹配请求的权威读回。NOT_EXECUTED；无实现或 Verified Core 晋升。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。
