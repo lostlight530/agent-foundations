@@ -2034,3 +2034,21 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### Same-day cloud refinement — observable-history counterexamples
+
+Supplement to ARCH-20261205-CONTEXT-POLICY; ChatGPT cloud reviewer, 2026-12-05. The original research identity and five-axis status remain unchanged.
+
+The [pinned ADK copy patch](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241) separates the effective item policy from the resolved outer policy and explicit field membership. A preservation relation must therefore specify what is held fixed; an intentional override is not a failed identity-preserving copy. The [resume patch](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6) treats missing invocation IDs permissively in a duplicate-input guard while later filtering anchor candidates by invocation when present. Compatibility handling cannot be substituted for a proof of provenance or universal causal identity.
+
+Proposed observation vector: (invocation, branch, scope, item policy, explicit/default provenance, authorized effect identity, externally observable operation history). Equal serialized bytes or digests alone do not establish equivalence under this observation vector.
+
+| Distinguishing control | Candidate obligation |
+| --- | --- |
+| Same outer flag, distinct item policies | Preserve permitted item traces |
+| Same text, distinct invocation/branch | Do not infer causal membership |
+| Absent invocation ID | Expose legacy uncertainty rather than certify ownership |
+| Intentional policy override | Record the changed contract, not equivalence |
+| Lost response after an effect | Compare authoritative effect history independently of local status |
+
+This is a proposed observation relation, not a proven refinement theorem or implemented validation. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. EN/ZH express one supplement, not independent corroboration; no canonical admission or Verified Core change.
