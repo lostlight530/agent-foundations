@@ -2052,3 +2052,21 @@ December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarn
 Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
 Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
 W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
+
+### 同日云端补强 — 可观察历史的区分性反例
+
+ARCH-20261205-CONTEXT-POLICY 的补充，ChatGPT cloud reviewer，2026-12-05；保留原始研究身份及五轴状态。
+
+[固定 ADK 复制补丁](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241) 分离实际逐项策略、外层解析策略和显式字段归属。因此保持关系必须明确哪些量保持不变；有意覆盖策略不属于身份保持复制失败。[恢复补丁](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6) 在重复输入判断中兼容缺失 invocation ID，而后续锚点候选在当前 ID 存在时按 invocation 过滤。兼容处理不能代替来源证明或普遍因果身份保证。
+
+候选观测向量：(invocation, branch, scope, item policy, explicit/default provenance, authorized effect identity, externally observable operation history)。相同序列化 bytes 或摘要不足以证明在该观测向量下等价。
+
+| 区分性控制 | 候选义务 |
+| --- | --- |
+| 外层 flag 相同、逐项策略不同 | 保持允许的逐项执行轨迹 |
+| 文本相同、invocation/branch 不同 | 不推断因果归属 |
+| invocation ID 缺失 | 显式保留兼容性不确定，不认证所有权 |
+| 有意策略覆盖 | 记录合同改变，而不是等价 |
+| 效果发生后响应丢失 | 独立于本地状态比较权威效果历史 |
+
+这是候选观测关系，不是已证明的精化定理或已实现验证。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED。中英同一补充，不构成独立佐证；不晋升 canonical Claim 或 Verified Core。
