@@ -2070,3 +2070,7 @@ ARCH-20261205-CONTEXT-POLICY 的补充，ChatGPT cloud reviewer，2026-12-05；�
 | 效果发生后响应丢失 | 独立于本地状态比较权威效果历史 |
 
 这是候选观测关系，不是已证明的精化定理或已实现验证。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED。中英同一补充，不构成独立佐证；不晋升 canonical Claim 或 Verified Core。
+
+### 五日关系补强
+
+Dec03 预分配约束、Dec04 权限/效果分离与 Dec05 观测向量分别约束不同转换；Dec01 恢复历史、Dec02 精确决定/默认值源于 Memory，不补造早期 Architecture 执行。候选精化关系除复制状态的观测向量外，还应明确拒绝前资源消耗及当前效果授权。反例：保持序列化上下文及最终拒绝，却在拒绝前分配全部资源；另一实现保持本地诊断，却重复远端效果。这是不同失效类。五日文献/源码序列不证明普遍等价或组合定理，不新增实现或验证声明。
