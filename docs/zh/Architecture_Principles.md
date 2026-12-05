@@ -2033,3 +2033,22 @@ No canonical Claim/Source Registry admission or Verified Core promotion.
 Compared with Dec03, this extends resource/terminal identity to authenticated principal and receiver-enforced effect identity; no existing runtime conclusion is upgraded.
 Retest: pinned controlled client/server with credential/resource/effect receipts and lost-response negative controls.
 W49 and December remain OPEN; documentary validation is not scientific verification.
+
+## 2026-12-05 — 区分状态复制身份与可观察历史保持
+
+Research identity: ARCH-20261205-CONTEXT-POLICY; Codex / GPT Native / Asia/Shanghai.
+Base main: c84c2e5c5b7ef8e26eb24d470df385fd92b2e98b.
+Paper anchors: [Lamport 1978, causal clocks](https://lamport.azurewebsites.net/pubs/time-clocks.pdf); [Herlihy and Wing 1990, linearizability](https://www.cs.columbia.edu/~wing/publications/HerlihyWing90.pdf).
+Software comparison: [fixed primary implementation and regression-test source](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241).
+These are historical theory anchors and a current software comparison, not newly published papers or a formal application proof.
+
+把恢复和复制视为候选精化义务，而不是能力标签. 先规定需要保持的观察，包括调用归属、逐项重放策略和效果历史，再检查显式覆盖与旧上下文反例. 相同摘要或上游回归结果不能单独证明完整行为精化.
+
+Paper boundary: causal clock order is not a converse causal proof; linearizability concerns an object's concurrent operation history, not arbitrary textual restoration.
+Mapping boundary: the proposed architecture predicates require a specified observation set and an authoritative effect history; no source proves this host already satisfies them.
+Claim axes: CLAIM=PROPOSED; EVIDENCE=PRIMARY_PAPER_AND_VERSIONED_SOURCE; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED.
+Same bilingual identity, not two independent corroborations. No canonical Claim, source-registry S-number or Verified Core promotion.
+December relation: Dec01 recovery, Dec02 scoped decisions, Dec03 resource incarnation and Dec04 principal/effect identity gain an invocation/policy-preservation obligation, not retrospective validation.
+Retest: pinned implementation, same/different invocation and branch, explicit/default policy, and lost-response effect receipts; preserve negative outcomes separately.
+Selected paper definitions and source cases reviewed; full proof coverage and external SDK execution NOT_EXECUTED.
+W49 and December remain OPEN. Documentary checks do not establish scientific correctness.
