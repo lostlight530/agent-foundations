@@ -1944,3 +1944,19 @@ ChatGPT cloud reviewer，2026-12-05；MEM-20261205-CONTEXT-POLICY 的补充，�
 候选恢复记录分别保持原始内容、因果/事件身份、资源世代、精确决定与默认来源、认证作用域、invocation 与分支。反例可以保持 bytes 及历史拒绝，却指向新资源或另一调用；缺失身份应保持未决，不静默归属当前调用。恢复资格不等于新效果许可；当前拒绝不得被默认值覆盖。
 
 待执行控制：逐项改变身份字段且保持文本相同，分别观察恢复资格、精确决定是否保留及实际效果许可。没有宿主运行或持久化证明。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。
+
+## Dec06 探索映射 — 历史存储需要区分 null、假值与耗尽
+
+生产者: Codex；实际来源审阅为2026-12-06 Asia/Shanghai；不是新论文或 Verified Core 准入.
+Claim ID: AF-DEC06-MEMORY-SYSTEM.
+CLAIM: 解码成功不证明应用历史中存在可继续的有效消息.
+EVIDENCE: 固定提交的实现与测试代码片段，不是外部SDK运行.
+MAPPING: EXPLORATORY / 文档约束.
+IMPLEMENTATION: NOT_IMPLEMENTED，本段未实施.
+VALIDATION: NOT_TESTED，来源审阅不等于独立复现.
+[SQLite null处理](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158)、[stdio诊断](https://github.com/openai/openai-agents-python/commit/c2c518f991c0abe0df97289a05f2f6cf0d11a1e3)、[cwd顺序](https://github.com/openai/openai-agents-python/commit/1fe17dafefd1e72bc99410cb6171d1c6e4cb97e0).
+三项同属一个发布者链，提交时间不是部署日期.
+反例: false、0、[]与空字符串可被存储保留，但未必满足另一消息schema；正确诊断可与未知外部效果并存.
+Dec01–05连续性: 身份、显式决定、资源世代、权限、策略仍需与今日带类型状态和观察边界共同满足，不被替代.
+复验: 固定runtime、带类型哨兵／顺序控制、异常与效果见证及平台cwd轨迹.
+不变更来源注册、Verified Core状态、依赖或runtime.

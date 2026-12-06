@@ -3319,3 +3319,19 @@ ChatGPT cloud reviewer, 2026-12-05; supplement to COL-20261205-CONTEXT-POLICY. D
 A candidate handoff includes predecessor result revision/digest, accepted evidence cut, authenticated delegate scope and explicit/default item policy. A graph may have a completed predecessor while its result belongs to an obsolete generation or another invocation; a wrapper can rerun coordination without permission to rerun that completed item. Neither graph connectivity nor wrapper completion alone establishes correct delegation.
 
 Proposed negative controls: replace predecessor result under the same task ID; preserve task graph while changing delegate principal; rerun outer coordinator with mixed completed/pending items and explicit overrides. Observe actual item traces and receiver-side authorization, not just status. NOT_EXECUTED. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED; EN/ZH one mapping.
+
+## Dec06 exploratory mapping — Storage sentinel policy is not a shared-agent agreement
+
+Producer: Codex; actual source review 2026-12-06 Asia/Shanghai; not a new paper or Verified Core admission.
+Claim ID: AF-DEC06-COLLABORATION-SYSTEM.
+CLAIM: A producer and consumer must share typed item/sentinel and ordering contracts; agreement on truthiness can erase distinct states.
+EVIDENCE: selected pinned implementation/test patches, not an external SDK run.
+MAPPING: EXPLORATORY / documentary constraint.
+IMPLEMENTATION: NOT_IMPLEMENTED by this entry.
+VALIDATION: NOT_TESTED in the host; source review is not independent reproduction.
+[SQLite null-tail](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158), [stdio diagnostics](https://github.com/openai/openai-agents-python/commit/c2c518f991c0abe0df97289a05f2f6cf0d11a1e3), [cwd sequencing](https://github.com/openai/openai-agents-python/commit/1fe17dafefd1e72bc99410cb6171d1c6e4cb97e0).
+All are one publisher lineage; commit times are not deployment dates.
+Counterexample: false, 0, [] and empty string can be intentionally preserved by storage while not satisfying a different message schema; correct diagnostics can coexist with an unknown effect.
+Dec01–05 continuity: identity, explicit decisions, resource incarnation, authority and policy must be conjoined with today's typed-state/observation boundary, not replaced by it.
+Retest: pinned runtime, typed sentinel/order controls, exact exception/effect witness and platform-specific cwd traces.
+No source registry, Verified Core state, dependency or runtime change.
