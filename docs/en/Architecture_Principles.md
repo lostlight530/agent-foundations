@@ -2056,3 +2056,19 @@ This is a proposed observation relation, not a proven refinement theorem or impl
 ### Five-day relationship refinement
 
 The Dec03 pre-allocation bound, Dec04 authority/effect separation and Dec05 observation-vector proposal constrain different transitions. Dec01 recovery-history and Dec02 exact-decision/default records originate in Memory, not in invented earlier Architecture runs. A proposed refinement relation should therefore include resource consumption before rejection and current effect authorization in addition to the copied state observation vector. Counterexample: an implementation preserves serialized context and final rejection yet allocates all resources before rejecting; another preserves local diagnostics but duplicates a remote effect. These are distinct failure classes. No universal equivalence or composition theorem follows from the five-day literature/source sequence; no new implementation or validation claim.
+
+## Dec06 exploratory mapping — Working directory, containment and authority remain separate
+
+Producer: Codex; actual source review 2026-12-06 Asia/Shanghai; not a new paper or Verified Core admission.
+Claim ID: AF-DEC06-ARCHITECTURE-PRINCIPLES.
+CLAIM: Entering a workspace before a background shell list repairs cwd sequencing, not universal containment or an authorization check.
+EVIDENCE: selected pinned implementation/test patches, not an external SDK run.
+MAPPING: EXPLORATORY / documentary constraint.
+IMPLEMENTATION: NOT_IMPLEMENTED by this entry.
+VALIDATION: NOT_TESTED in the host; source review is not independent reproduction.
+[SQLite null-tail](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158), [stdio diagnostics](https://github.com/openai/openai-agents-python/commit/c2c518f991c0abe0df97289a05f2f6cf0d11a1e3), [cwd sequencing](https://github.com/openai/openai-agents-python/commit/1fe17dafefd1e72bc99410cb6171d1c6e4cb97e0).
+All are one publisher lineage; commit times are not deployment dates.
+Counterexample: false, 0, [] and empty string can be intentionally preserved by storage while not satisfying a different message schema; correct diagnostics can coexist with an unknown effect.
+Dec01–05 continuity: identity, explicit decisions, resource incarnation, authority and policy must be conjoined with today's typed-state/observation boundary, not replaced by it.
+Retest: pinned runtime, typed sentinel/order controls, exact exception/effect witness and platform-specific cwd traces.
+No source registry, Verified Core state, dependency or runtime change.

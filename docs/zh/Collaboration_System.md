@@ -3168,3 +3168,19 @@ ChatGPT cloud reviewer，2026-12-05；COL-20261205-CONTEXT-POLICY 的补充。De
 候选交接记录包括前序结果 revision/digest、已接受证据切面、认证委派范围及显式/默认逐项策略。依赖图中前序虽完成，其结果可能属于过期世代或另一调用；外层协调器可重跑而不自动拥有重跑已完成项目的许可。依赖连通或包装器完成均不足以建立正确委派。
 
 待执行负控制：同 task ID 替换前序结果；保持依赖图而更换委派主体；重跑外层协调器，混合完成/待办项目与显式覆盖。应观察真实逐项轨迹与接收端授权，不只读状态。NOT_EXECUTED。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。
+
+## Dec06 探索映射 — 存储哨兵策略不等于多代理共同认可
+
+生产者: Codex；实际来源审阅为2026-12-06 Asia/Shanghai；不是新论文或 Verified Core 准入.
+Claim ID: AF-DEC06-COLLABORATION-SYSTEM.
+CLAIM: 生产者与消费者必须共享带类型的 item／sentinel 与顺序合同，只按真假值达成一致可能抹去不同状态.
+EVIDENCE: 固定提交的实现与测试代码片段，不是外部SDK运行.
+MAPPING: EXPLORATORY / 文档约束.
+IMPLEMENTATION: NOT_IMPLEMENTED，本段未实施.
+VALIDATION: NOT_TESTED，来源审阅不等于独立复现.
+[SQLite null处理](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158)、[stdio诊断](https://github.com/openai/openai-agents-python/commit/c2c518f991c0abe0df97289a05f2f6cf0d11a1e3)、[cwd顺序](https://github.com/openai/openai-agents-python/commit/1fe17dafefd1e72bc99410cb6171d1c6e4cb97e0).
+三项同属一个发布者链，提交时间不是部署日期.
+反例: false、0、[]与空字符串可被存储保留，但未必满足另一消息schema；正确诊断可与未知外部效果并存.
+Dec01–05连续性: 身份、显式决定、资源世代、权限、策略仍需与今日带类型状态和观察边界共同满足，不被替代.
+复验: 固定runtime、带类型哨兵／顺序控制、异常与效果见证及平台cwd轨迹.
+不变更来源注册、Verified Core状态、依赖或runtime.

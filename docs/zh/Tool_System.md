@@ -1504,3 +1504,19 @@ ChatGPT cloud reviewer，2026-12-05；TOOL-20261205-CONTEXT-POLICY 的补充。D
 候选效果记录区分请求身份/digest、作用域授权、目标世代、尝试身份、接收端提交、调用方响应和语义后置条件。负控制：发送完全部 bytes 后接收端已提交而响应丢失；若接收端未将去重绑定请求语义，使用新请求身份重试可产生第二效果。另一个控制保持请求 ID 而改变 payload；历史回执不得被接受为新的执行许可。
 
 复验需要经授权的受控接收端、精确版本、效果时点决定，以及丢失响应和重复/不匹配请求的权威读回。NOT_EXECUTED；无实现或 Verified Core 晋升。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。
+
+## Dec06 探索映射 — 诊断注释不能代替效果结算
+
+生产者: Codex；实际来源审阅为2026-12-06 Asia/Shanghai；不是新论文或 Verified Core 准入.
+Claim ID: AF-DEC06-TOOL-SYSTEM.
+CLAIM: 保留异常身份与 cause 改善诊断，但不证明远端未发生效果，也不授予重放权限.
+EVIDENCE: 固定提交的实现与测试代码片段，不是外部SDK运行.
+MAPPING: EXPLORATORY / 文档约束.
+IMPLEMENTATION: NOT_IMPLEMENTED，本段未实施.
+VALIDATION: NOT_TESTED，来源审阅不等于独立复现.
+[SQLite null处理](https://github.com/openai/openai-agents-python/commit/f5b9a6e8a1efd5d8fe8f3407ac1bce84775ae158)、[stdio诊断](https://github.com/openai/openai-agents-python/commit/c2c518f991c0abe0df97289a05f2f6cf0d11a1e3)、[cwd顺序](https://github.com/openai/openai-agents-python/commit/1fe17dafefd1e72bc99410cb6171d1c6e4cb97e0).
+三项同属一个发布者链，提交时间不是部署日期.
+反例: false、0、[]与空字符串可被存储保留，但未必满足另一消息schema；正确诊断可与未知外部效果并存.
+Dec01–05连续性: 身份、显式决定、资源世代、权限、策略仍需与今日带类型状态和观察边界共同满足，不被替代.
+复验: 固定runtime、带类型哨兵／顺序控制、异常与效果见证及平台cwd轨迹.
+不变更来源注册、Verified Core状态、依赖或runtime.
