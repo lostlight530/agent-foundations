@@ -3335,3 +3335,35 @@ Counterexample: false, 0, [] and empty string can be intentionally preserved by 
 Dec01–05 continuity: identity, explicit decisions, resource incarnation, authority and policy must be conjoined with today's typed-state/observation boundary, not replaced by it.
 Retest: pinned runtime, typed sentinel/order controls, exact exception/effect witness and platform-specific cwd traces.
 No source registry, Verified Core state, dependency or runtime change.
+
+## 2026-12-07 — Guarded projections and separate effect history
+Research identity: AF-DEC07-COLLAB; Codex / GPT Native; Asia/Shanghai
+Authoring base: 0560972a8a6b2e9356c20fe7e7a9ac0e37c9fe85
+CLAIM: Local correlation IDs require a principal/agent namespace before different producers' records can be joined.
+EVIDENCE: pinned implementation, test source and documentation read below; no external SDK execution
+MAPPING: DESIGN_ANALOGY / proposed documentary constraint
+IMPLEMENTATION: NOT_IMPLEMENTED by this entry
+VALIDATION: NOT_TESTED in an agent runtime; source review is not reproduction
+
+- [fix: skip empty AnyLLM reasoning blocks (#6482)](https://github.com/openai/openai-agents-python/commit/892d4ae5a57f785f18c8ada1bfd930bdc0387a29), commit 2026-12-06T22:48:46Z; one OpenAI publisher lineage.
+- [Avoid quadratic searches when saving function tool batches to sessions (#6249)](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92), commit 2026-12-06T08:14:35Z; one OpenAI publisher lineage.
+- [docs(mcp): explain when to refresh tools after reconnecting (#6471)](https://github.com/openai/openai-agents-python/commit/b5814b418b6fbd806b68ee9dd1e1c966b949bebf), commit 2026-12-06T06:06:26Z; one OpenAI publisher lineage.
+
+Counterexample: Two producers each emit call_id=1; equality of their ID strings does not make them one action or an independently corroborated result.
+Proposed architecture consequence: Bind producer, invocation and semantic role to joins; forwarding a result is not a second authority.
+The source domain includes exact classes, one exact Agent instance and distinct native IDs; those conditions cannot be discarded while retaining the fast-path conclusion
+Dec01–06 continuity: transaction/copy, exact decision, incarnation, principal, invocation and typed observation remain separate obligations
+This adds a guarded-projection obligation, not proof that earlier mappings were implemented
+One publisher; three commits and two translations do not create independent replication
+No source-registry ID, canonical Claim admission or Verified Core promotion
+
+### W49 weekly weaving — actual Dec07, closed Nov30–Dec06
+This weekly disposition is separate from today's Daily mapping
+The four bilingual domain streams were read with their original dates and states
+Retain Dec01 recovery/transaction, Dec02 exact decision/default, Dec03 resource incarnation, Dec04 principal/effect identity, Dec05 invocation/policy and Dec06 typed null/diagnostic boundaries
+Conflict resolved: byte/text equality cannot replace causal, authority, resource or execution membership
+Translation pairs preserve one mapping identity; no extra source or experiment credit
+Canonical core remains governed by FOUNDATION/EVIDENCE, SOURCES and PROVENANCE; exploratory chunks are not silently admitted
+Outcome: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
+Retest: pinned implementation plus scoped IDs, multiplicity, custom comparison, persisted prefix and authoritative effect traces
+December remains OPEN; November retrospective state is unchanged
