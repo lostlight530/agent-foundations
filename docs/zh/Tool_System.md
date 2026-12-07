@@ -1552,3 +1552,15 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 结论: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 复验条件: 固定实现，分别控制范围 ID、重数、自定义比较、已持久化前缀和效果方轨迹
 12 月保持 OPEN，11 月回顾结果不变
+
+### Dec07 follow-up: persistence and effect receipts
+
+这是 AF-DEC07-TOOLS 的补记，不改变原观察截点。[固定版本的上游测试](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)同时有跨工具批次的有序保存断言，以及工具先执行、自定义比较后报错的反例。后一对照的会话中只有原用户输入，而上游断言记录四次调用。本轮只阅读测试源码，没有运行上游测试
+
+| 效果侧回执 | 会话侧回执 | 有界判断 |
+| --- | --- | --- |
+| 同一次尝试有权威结果 | 保存失败或只剩前缀 | 单独保留结果并对账，不计作第二次动作 |
+| 未取得 | 保存失败或只剩前缀 | 效果未知，同一会话视图兼容未发送与已完成 |
+| 未取得 | 调用及输出已落盘 | 证明记录存在，外部效果仍需独立取证 |
+
+构造两条轨迹核对了同一落盘前缀无法区分 `not-sent` 与 `completed`。这只是推断边界的反例，不是操作回放、授权或本地实现证据。归属与顺序参见[记忆系统补记](Memory_System.md#dec07-follow-up-scoped-membership-and-history-order)

@@ -1555,3 +1555,15 @@ Canonical core remains governed by FOUNDATION/EVIDENCE, SOURCES and PROVENANCE; 
 Outcome: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 Retest: pinned implementation plus scoped IDs, multiplicity, custom comparison, persisted prefix and authoritative effect traces
 December remains OPEN; November retrospective state is unchanged
+
+### Dec07 follow-up: persistence and effect receipts
+
+This supplements AF-DEC07-TOOLS without changing its observation cutoff. The [pinned upstream tests](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92) contain both an ordered persistence check across tool batches and a counterexample in which tools run before custom comparison raises. In the second fixture the session records only the original user input, even though the upstream test asserts four invocations. The upstream test source was read, not executed in this review
+
+| Effect-side receipt | Session-side receipt | Bounded conclusion |
+| --- | --- | --- |
+| Authoritative result for the exact attempt | Save failed or only the prefix is present | Preserve the result separately and reconcile session state; do not count a second action |
+| None available | Save failed or only the prefix is present | Effect remains unknown; the same session view is compatible with no send or a completed effect |
+| None available | Persisted call/output records | Historical records exist; external effect still requires its own evidence |
+
+A constructed two-trace model confirmed that identical persisted prefixes do not distinguish `not-sent` from `completed`. This is a counterexample about inference, not an operational replay test, authority grant or proof of any local implementation. For scope and ordering see the [Memory System follow-up](Memory_System.md#dec07-follow-up-scoped-membership-and-history-order)
