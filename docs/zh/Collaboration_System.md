@@ -3184,3 +3184,35 @@ VALIDATION: NOT_TESTED，来源审阅不等于独立复现.
 Dec01–05连续性: 身份、显式决定、资源世代、权限、策略仍需与今日带类型状态和观察边界共同满足，不被替代.
 复验: 固定runtime、带类型哨兵／顺序控制、异常与效果见证及平台cwd轨迹.
 不变更来源注册、Verified Core状态、依赖或runtime.
+
+## 2026-12-07 — 有条件投影与独立效果历史
+研究身份: AF-DEC07-COLLAB，Codex / GPT Native，Asia/Shanghai
+撰写基线: 0560972a8a6b2e9356c20fe7e7a9ac0e37c9fe85
+CLAIM: PROPOSED，不同生产者记录连接前，局部关联 ID 必须带有主体或 Agent 命名空间
+EVIDENCE: 已读取固定实现、测试源码与文档，未执行外部 SDK
+MAPPING: DESIGN_ANALOGY，文档层候选约束
+IMPLEMENTATION: NOT_IMPLEMENTED，本段未增加运行时
+VALIDATION: NOT_TESTED，源码审查不等于实验复现
+
+- [fix: skip empty AnyLLM reasoning blocks (#6482)](https://github.com/openai/openai-agents-python/commit/892d4ae5a57f785f18c8ada1bfd930bdc0387a29), commit 2026-12-06T22:48:46Z; one OpenAI publisher lineage.
+- [Avoid quadratic searches when saving function tool batches to sessions (#6249)](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92), commit 2026-12-06T08:14:35Z; one OpenAI publisher lineage.
+- [docs(mcp): explain when to refresh tools after reconnecting (#6471)](https://github.com/openai/openai-agents-python/commit/b5814b418b6fbd806b68ee9dd1e1c966b949bebf), commit 2026-12-06T06:06:26Z; one OpenAI publisher lineage.
+
+反例: 两个生产者都输出 call_id=1，字符串相同不能证明同一动作或独立佐证
+候选架构含义: 连接记录须绑定生产者、调用与语义角色，转发结果不会产生第二个独立权威
+源代码快速路径限定精确类、同一 Agent 实例和不同原生 ID，不能去掉条件仍保留原结论
+12-01 至 12-06 的事务复制、精确决定、资源代际、主体、调用和带类型观测义务保持独立
+今日新增的是有条件投影义务，不证明既有映射已经实现
+三个提交共享一个发布方，双语两份文本不是两次独立复现
+不新增来源登记 ID、规范 Claim 或 Verified Core 准入
+
+### W49 周度编织 — 实际 12-07，逻辑期 11-30 至 12-06
+本节周度处置与今日 Daily 映射分别记账
+已读四领域双语研究流，保留各段原始日期与状态
+保留 12-01 恢复与事务、12-02 精确决定与默认、12-03 资源代际、12-04 主体与效果、12-05 调用与策略、12-06 null 与诊断边界
+冲突处置: 字节或文本相同不能替代因果、权限、资源或执行成员关系
+翻译对保留同一映射身份，不增加独立来源或实验计数
+当前核心仍由 FOUNDATION 的 EVIDENCE、SOURCES、PROVENANCE 约束，不把探索段落静默纳入
+结论: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
+复验条件: 固定实现，分别控制范围 ID、重数、自定义比较、已持久化前缀和效果方轨迹
+12 月保持 OPEN，11 月回顾结果不变
