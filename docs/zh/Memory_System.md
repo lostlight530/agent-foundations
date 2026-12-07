@@ -1992,3 +1992,18 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 结论: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 复验条件: 固定实现，分别控制范围 ID、重数、自定义比较、已持久化前缀和效果方轨迹
 12 月保持 OPEN，11 月回顾结果不变
+
+### Dec07 follow-up: scoped membership and history order
+
+这是 AF-DEC07-MEMORY 与 W49 交接的后续文档澄清，不新增日报身份、来源登记或 SDK 运行
+
+[固定版本的会话持久化变更](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)在比较调用与输出 ID 集合前，核对同一个精确 Agent、原生条目精确类型、原始字段以及各角色内非空且唯一的 ID，已有非零持久化前缀时保留原比较路径。这些只是成员资格优化的前提，不证明时间顺序、跨次运行身份或存储持久性
+
+| 构造对照 | 区别 | 所需检查 |
+| --- | --- | --- |
+| 调用 `[a,b]`，输出 `[a,a,b]` | 集合相同却多了一条输出 | 先排除重复 ID，并保留各角色的重数 |
+| 调用 `[a,b]`，输出 `[b,a]` | 成员相同，顺序不同 | 顺序有意义时另比较有序记录 |
+| `(agent-1,a)` 与 `(agent-2,a)` | 局部 ID 相同，归属不同 | 关联前绑定作用域，不能用字符串相等合并主体 |
+| 完整四条记录与切出两条的后缀 | 后缀不等于完整批次 | 保留已持久化前缀的边界，不套用完整批次捷径 |
+
+用确定性 Python 构造输入，核对了以上区别；没有运行 SDK 或存储，原实现和运行时验证状态不变。效果侧回执参见[工具系统补记](Tool_System.md#dec07-follow-up-persistence-and-effect-receipts)

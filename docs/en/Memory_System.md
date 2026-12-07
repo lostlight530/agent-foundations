@@ -1970,3 +1970,18 @@ Canonical core remains governed by FOUNDATION/EVIDENCE, SOURCES and PROVENANCE; 
 Outcome: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 Retest: pinned implementation plus scoped IDs, multiplicity, custom comparison, persisted prefix and authoritative effect traces
 December remains OPEN; November retrospective state is unchanged
+
+### Dec07 follow-up: scoped membership and history order
+
+This is a later documentary clarification of AF-DEC07-MEMORY and the W49 handoff, not a new Daily identity, source admission or SDK run
+
+The [pinned session-persistence change](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92) checks one exact Agent, the exact native item types, primitive fields, and nonempty IDs unique **within each role** before comparing call and output ID sets. A nonzero persisted prefix retains the original comparison path. These are preconditions for a membership optimization, not a proof of temporal order, identity across runs, or storage durability
+
+| Constructed control | What changes | Required check |
+| --- | --- | --- |
+| Calls `[a,b]`, outputs `[a,a,b]` | Raw sets agree despite an extra output | Reject duplicate IDs before set comparison; retain role multiplicity |
+| Calls `[a,b]`, outputs `[b,a]` | Membership is equal, sequence is different | Compare an ordered record projection separately when order matters |
+| `(agent-1,a)` versus `(agent-2,a)` | Local ID agrees, owner does not | Bind scope before joining; do not merge principals by string equality |
+| Complete four-record batch versus a two-record suffix | Suffix is not the full consumed batch | Mark and preserve the persisted-prefix boundary; do not reapply the full-batch shortcut |
+
+A separate deterministic Python check on constructed inputs produced these distinctions. It did not run the SDK or exercise storage; implementation and runtime validation remain unchanged. For effect-side evidence see the [Tool System follow-up](Tool_System.md#dec07-follow-up-persistence-and-effect-receipts)
