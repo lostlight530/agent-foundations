@@ -1564,3 +1564,42 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 | 未取得 | 调用及输出已落盘 | 证明记录存在，外部效果仍需独立取证 |
 
 构造两条轨迹核对了同一落盘前缀无法区分 `not-sent` 与 `completed`。这只是推断边界的反例，不是操作回放、授权或本地实现证据。归属与顺序参见[记忆系统补记](Memory_System.md#dec07-follow-up-scoped-membership-and-history-order)
+
+### Daily Research Chunk — 2026-12-08 — AF-DEC08-TOOLS / 执行证明与效果时序
+
+- System Container: Tool System
+- Producer: Codex / GPT_NATIVE / HUMAN_REQUESTED
+- 观察日期: 2026-12-08 AS_OF；W50 与十二月 OPEN
+- 来源: [Proof-of-Guardrail, v1](https://arxiv.org/html/2603.05786v1)
+- 作者与版本: Xisen Jin 等七人；v1 为 3/6，摘要另列 v2 为 6/26，本次读取 v1，不当作今日发表
+- 状态: PAPER_ONLY / CONCEPTUAL_MAPPING，不加入 Verified Core
+
+论文用程序测量值和输入输出承诺绑定执行证明，同时保留护栏误判、越狱及包装程序漏洞等风险，执行完整性不是语义安全
+
+#### 架构后果与非蕴含关系
+以下是本轮审查记号，不是新定理
+`attested_execution(g,x,r) != semantic_safety(r)`
+`callback(call_id,span) != effect_committed(attempt)`
+分别保留执行、策略、时间及效果见证，不使用一个 success 位替代
+
+#### 当前源码反例
+- [OpenAI delegated input-guardrail change](https://github.com/openai/openai-agents-python/commit/3803b782ef9be56c9b1d68f42e340b0e8fbb3f7a), 2026-12-07T20:28:59Z / Dec08 Shanghai; pinned implementation and test source, tests inspected not executed here.
+- [OpenAI opt-in tool-call tracing](https://github.com/openai/openai-agents-python/commit/82a58166a54666fd5c9db9b0667d82bd40371ef2), 2026-12-07T23:10:57Z / Dec08 Shanghai; same publisher, not independent corroboration.
+流式测试允许普通工具先发生一次效果，再得到拒绝；委托子 Agent 的模型／工具则等待父级护栏
+调用 ID 回调也可能先于阻断，恢复后的不同 span 可复用同一调用 ID
+本轮读了测试源码，没有执行上游 SDK 测试
+
+#### 假设、适用与限制
+平台信任、包装程序完整中介、准确版本、调用、策略、决策时间及接收端效果身份均需单独核实
+顺序约束不证明授权新鲜度，也不能撤销已发生效果
+本地事件模型只作解释，不是 TEE、SDK 或独立验证
+Memory 的历史存储、Collaboration 的交接及 Architecture 的停止边界不能混成同一个状态
+
+#### 初学者类比
+有签名的检验单说明执行了哪项检查，不保证检查规则足够
+工单编号也不证明工作已经完成
+
+#### 复验与实现状态
+固定运行版本、护栏模式和接收端，比较允许／拒绝、普通／委托路径及实际 attempt／span 身份
+没有修改宿主实现、调用付费 API、部署证明服务或执行外部提供方
+中英文是一项映射，不增加信源或独立实验
