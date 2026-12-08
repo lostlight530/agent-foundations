@@ -1571,7 +1571,8 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 - Producer: Codex / GPT_NATIVE / HUMAN_REQUESTED
 - 观察日期: 2026-12-08 AS_OF；W50 与十二月 OPEN
 - 来源: [Proof-of-Guardrail, v1](https://arxiv.org/html/2603.05786v1)
-- 作者与版本: Xisen Jin 等七人；v1 为 3/6，摘要另列 v2 为 6/26，本次读取 v1，不当作今日发表
+- 作者: Xisen Jin、Michael Duan、Qin Lin、Aaron Chan、Zhenglun Chen、Junyi Du、Xiang Ren
+- 版本与阅读范围: v1 发布于 2026-03-06，摘要另列 v2 为 2026-06-26；本次阅读 v1 第 2.2、3.2 节及 Limitations
 - 状态: PAPER_ONLY / CONCEPTUAL_MAPPING，不加入 Verified Core
 
 论文用程序测量值和输入输出承诺绑定执行证明，同时保留护栏误判、越狱及包装程序漏洞等风险，执行完整性不是语义安全
@@ -1590,7 +1591,7 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 本轮读了测试源码，没有执行上游 SDK 测试
 
 #### 假设、适用与限制
-平台信任、包装程序完整中介、准确版本、调用、策略、决策时间及接收端效果身份均需单独核实
+平台密钥可信、包装程序完整中介是前提；准确版本、调用、策略、决策时间及接收端效果身份仍需分别核实
 顺序约束不证明授权新鲜度，也不能撤销已发生效果
 本地事件模型只作解释，不是 TEE、SDK 或独立验证
 Memory 的历史存储、Collaboration 的交接及 Architecture 的停止边界不能混成同一个状态
