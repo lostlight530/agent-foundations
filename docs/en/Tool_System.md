@@ -1567,3 +1567,42 @@ This supplements AF-DEC07-TOOLS without changing its observation cutoff. The [pi
 | None available | Persisted call/output records | Historical records exist; external effect still requires its own evidence |
 
 A constructed two-trace model confirmed that identical persisted prefixes do not distinguish `not-sent` from `completed`. This is a counterexample about inference, not an operational replay test, authority grant or proof of any local implementation. For scope and ordering see the [Memory System follow-up](Memory_System.md#dec07-follow-up-scoped-membership-and-history-order)
+
+### Daily Research Chunk — 2026-12-08 — AF-DEC08-TOOLS / Execution attestation and effect ordering
+
+- System Container: Tool System
+- Producer: Codex / GPT_NATIVE / HUMAN_REQUESTED
+- Observation: 2026-12-08 AS_OF; W50 and December OPEN
+- Source: [Proof-of-Guardrail in AI Agents and What (Not) to Trust from It, v1](https://arxiv.org/html/2603.05786v1)
+- Authors: Xisen Jin, Michael Duan, Qin Lin, Aaron Chan, Zhenglun Chen, Junyi Du, Xiang Ren
+- Source dates: v1 March 6; current abstract also records v2 June 26, 2026; this reading uses v1 sections 2.2, 3.2 and Limitations, not an asserted new publication
+- Evidence status: PAPER_ONLY / CONCEPTUAL_MAPPING; no Verified Core admission
+
+The paper binds program measurement and input/output commitment to an attestation. Its stated residual risks include guardrail mistakes, jailbreaks and vulnerabilities in the measured wrapper. Execution integrity does not establish semantic safety. Trust in platform keys and wrapper mediation remains an assumption.
+
+#### Architecture consequence and explicit non-implication
+Our review notation, not a new theorem:
+`attested_execution(g,x,r) != semantic_safety(r)`
+`callback(call_id,span) != effect_committed(attempt)`
+These predicates must have separate witnesses rather than a single success bit.
+
+#### Current source counterexample
+- [OpenAI delegated input-guardrail change](https://github.com/openai/openai-agents-python/commit/3803b782ef9be56c9b1d68f42e340b0e8fbb3f7a), 2026-12-07T20:28:59Z / Dec08 Shanghai; pinned implementation and test source, tests inspected not executed here.
+- [OpenAI opt-in tool-call tracing](https://github.com/openai/openai-agents-python/commit/82a58166a54666fd5c9db9b0667d82bd40371ef2), 2026-12-07T23:10:57Z / Dec08 Shanghai; same publisher, not independent corroboration.
+The streamed source test permits a first ordinary effect before the reject verdict, while delegated child model/tool turns wait for the parent gate. A callback can describe a subsequently blocked call; resumed spans can reuse its ID.
+This is source inspection, not execution of those upstream tests.
+
+#### Assumptions, scope and limitations
+The proposed mapping needs exact program/version, invocation, policy, decision time and authoritative effect identity.
+An event-order predicate alone does not prove authority freshness or undo prior effects.
+The local event controls are authored illustrations, not TEE deployment, SDK execution or independent validation.
+Memory history, collaboration handoff and architecture stopping rules must retain their separate stores and decision boundaries.
+
+#### Beginner analogy
+A signed inspection receipt proves which inspection was performed; it does not guarantee that the inspection rules were sufficient.
+A numbered work ticket likewise does not prove that the work happened.
+
+#### Retest and implementation status
+Pin the runtime, gate mode and tool effect sink, then compare accept/reject and ordinary/delegated paths with actual attempt/span identities.
+No host implementation, provider call, attestation service, paid API or deployment was changed.
+Translation carries the same claim boundary, not a second source.
