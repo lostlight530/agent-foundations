@@ -3216,3 +3216,25 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 结论: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 复验条件: 固定实现，分别控制范围 ID、重数、自定义比较、已持久化前缀和效果方轨迹
 12 月保持 OPEN，11 月回顾结果不变
+
+## 2026-12-09 — 协作结果需要独立的暴露与终点模型
+
+任务: foundations/research/daily；Claim ID: CL-20261209-ADOPTION-OUTPUT
+生产者: Codex / GPT_NATIVE / HUMAN_REQUESTED；观察时点 2026-12-09T01:26:59.191916+00:00
+基准 main: 5c6230354d0add2726f8cbd4819c5702e9d6b494；W50 与十二月 OPEN
+
+### 来源身份与有界观察
+Thomas Lyttelton、Maxim Massenkoff、Nathan Wilmers，*Coding agents in the social sciences*，2026 年 12 月，Anthropic Institute Working Paper 2026-03
+[工作论文](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf) 与 [12/7 发布者文章](https://www.anthropic.com/research/social-science-rct) 于 12/9 复核，实际阅读摘要和发布者解释，不宣称完整重验 69 页方法或独立重分析数据，两者属于一条研究来源链
+作者将自愿早期采用与随机提供账号分开：前者观察到的产出优势不能直接当作后者的因果效果，随机提供权限提高了采用，但对应完成论文与评分终点未报告同样的改善
+
+### 本轮定义的估计对象与架构映射
+仅为本轮映射定义分配 Z、实际使用 U、完成产出 Y，按 U 分组的 Y 差异不自动识别 Z 的效果，选择、实际暴露、终点时窗必须分开
+E[Y(1)-Y(0)] 是本轮自定义的分配效应记号，不是从原文恢复的公式或本仓复算的数值
+可证伪问题：工作流干预是否改变完成且经明确评定的产物，而不只增加调用或订阅
+分别记录分配／暴露、使用、工作流与 harness 版本、终点定义、随访窗口、缺失结果及评定者身份
+
+### 反证与五轴状态
+某个终点未发现改善，不等于任何场景的效应都严格为零，延长随访、改变非编码流程或样本人群会改变估计对象
+Claim: SOURCE_BOUNDED_AUTHOR_RESULT；Evidence: WORKING_PAPER_NOT_INDEPENDENTLY_REANALYZED；Mapping: DESIGN_ANALOGY；Implementation: NOT_ADOPTED；Validation: NOT_TESTED
+不晋升 Verified Core，不声称本仓生产率提升、同行评审或外部模型运行，后续需要固定研究数据与协议及另行声明的工作流干预，双语不是独立复验
