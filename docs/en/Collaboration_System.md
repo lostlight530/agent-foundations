@@ -3367,3 +3367,27 @@ Canonical core remains governed by FOUNDATION/EVIDENCE, SOURCES and PROVENANCE; 
 Outcome: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 Retest: pinned implementation plus scoped IDs, multiplicity, custom comparison, persisted prefix and authoritative effect traces
 December remains OPEN; November retrospective state is unchanged
+
+## 2026-12-09 — Collaboration outcomes require an exposure and endpoint model
+
+Task: foundations/research/daily; Claim ID: CL-20261209-ADOPTION-OUTPUT
+Producer: Codex / GPT_NATIVE / HUMAN_REQUESTED; observed 2026-12-09T01:26:59.191916+00:00
+Base main: 5c6230354d0add2726f8cbd4819c5702e9d6b494; W50 and December OPEN
+
+### Source identity and bounded observation
+Lyttelton, Massenkoff and Wilmers, *Coding agents in the social sciences*, December 2026, Anthropic Institute Working Paper 2026-03.
+[Working paper](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf); [issuer article](https://www.anthropic.com/research/social-science-rct), published Dec07, observed Dec09.
+Abstract and issuer article inspected, not a full 69-page methods recertification or independent data reanalysis. One study lineage.
+The authors distinguish voluntary early adopters from randomized account access: higher observed output in the former does not establish a comparable causal effect in the latter. Randomized access increased adoption, but completed-paper and graded-quality endpoints did not show the same reported improvement at this horizon.
+
+### Authored estimand and architecture mapping
+Define, for this mapping only, assignment Z, actual tool use U and completed-output endpoint Y. Differences in Y conditional on U need not identify the effect of Z: selection, compliance and endpoint time are distinct coordinates.
+Candidate estimand E[Y(1)-Y(0)] is an authored notation for assignment effect, not a recovered formula or reproduced estimate from this paper.
+Testable mapping question: does a workflow intervention alter completed, adjudicated outputs rather than merely increase tool calls or subscriptions?
+Log assignment/exposure, actual use, workflow/harness version, endpoint definition, follow-up window, missing outcomes and adjudicator identity separately.
+
+### Counterevidence and five-axis state
+No detected endpoint improvement does not prove a universally zero effect. Longer follow-up, different non-coding workflows or a different participant population can change the estimand.
+Claim: SOURCE_BOUNDED_AUTHOR_RESULT; evidence: WORKING_PAPER_NOT_INDEPENDENTLY_REANALYZED; mapping: DESIGN_ANALOGY; implementation: NOT_ADOPTED; validation: NOT_TESTED.
+No Verified Core admission, host productivity claim, peer-review claim or external model execution follows from this addition.
+Retest with the fixed study/data/protocol and separately declared workflow intervention; translation is not independent corroboration.
