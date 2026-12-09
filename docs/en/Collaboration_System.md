@@ -3378,10 +3378,10 @@ Base main: 5c6230354d0add2726f8cbd4819c5702e9d6b494; W50 and December OPEN
 Lyttelton, Massenkoff and Wilmers, *Coding agents in the social sciences*, December 2026, Anthropic Institute Working Paper 2026-03.
 [Working paper](https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf); [issuer article](https://www.anthropic.com/research/social-science-rct), published Dec07, observed Dec09.
 Abstract and issuer article inspected, not a full 69-page methods recertification or independent data reanalysis. One study lineage.
-The authors distinguish voluntary early adopters from randomized account access: higher observed output in the former does not establish a comparable causal effect in the latter. Randomized access increased adoption, but completed-paper and graded-quality endpoints did not show the same reported improvement at this horizon.
+The authors distinguish voluntary early adopters from randomized account access: higher observed output in the former does not establish a comparable causal effect in the latter. Randomized access increased adoption, but at the six-month follow-up the treatment group did not report a statistically significant increase in papers submitted, resubmitted or posted, and the automated LLM grader scored its submitted evaluation materials on par with the control group. These endpoints do not count all completed manuscripts or establish peer-reviewed quality.
 
 ### Authored estimand and architecture mapping
-Define, for this mapping only, assignment Z, actual tool use U and completed-output endpoint Y. Differences in Y conditional on U need not identify the effect of Z: selection, compliance and endpoint time are distinct coordinates.
+Define, for this mapping only, assignment Z, actual tool use U and an output endpoint Y defined by the evaluation, not inferred from usage or a generic completion label. Differences in Y conditional on U need not identify the effect of Z: selection, compliance and endpoint time are distinct coordinates.
 Candidate estimand E[Y(1)-Y(0)] is an authored notation for assignment effect, not a recovered formula or reproduced estimate from this paper.
 Testable mapping question: does a workflow intervention alter completed, adjudicated outputs rather than merely increase tool calls or subscriptions?
 Log assignment/exposure, actual use, workflow/harness version, endpoint definition, follow-up window, missing outcomes and adjudicator identity separately.
