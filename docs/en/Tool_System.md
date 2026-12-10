@@ -1628,3 +1628,16 @@ This is an authored counterexample argument, not an original formula attributed 
 Keep observer, approval authority, invocation executor and receiver reconciliation as separate interfaces. Resolve owner scope before acting; return stale/ambiguous state as a distinct error. A parcel marked “processing” is neither a delivery signature nor permission to send another parcel.
 Mapping: CONCEPTUAL_MAPPING. Implementation: NOT_ADOPTED. Validation: LOCAL_COUNTERCONTROL_ONLY; vendor SDK and production authority NOT_TESTED. Evidence: OFFICIAL_PROJECT_SOURCE, one publisher lineage. No Verified Core promotion, peer-review or universal recovery theorem.
 Retest on a pinned SDK with nested approvals, interrupted hooks and an authoritative receiver. W50/December OPEN; bilingual wording is not independent corroboration.
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 Documented research maintenance — Trace linkage is not effect acceptance
+
+**Research identity and scope.** On-demand documentary update as of 2026-12-10 Asia/Shanghai; [pinned prior main](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb); [upstream release notes](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) (versioned publisher documentation); [owning claim map](../../FOUNDATION/TOOLS.md#2026-12-10-evidence-boundary). This English/Chinese pair is one evidence interpretation, not a periodic delivery or separate replication.
+
+**Observation.** The 0.27.0 notes document call IDs on Realtime tool start/end events and opt-in delivery to a tracing processor. They distinguish that processor delivery from inclusion in the shared span export. Join availability therefore depends on which authorized projection is actually retained, not merely the presence of tracing.
+
+**Comparison method.** Keep execution owner/run scope alongside call ID, preserve the unjoined case when a projection omits it, and keep start/end linkage distinct from acceptance. For a mutating operation require a destination-side receipt tied to the target incarnation and intended effect, or report an unknown outcome without assuming a retry is safe.
+
+**Counterexample and retest.** Two traces can pair successfully while an external receiver commits only one effect. Conversely a missing exported ID need not imply that no invocation occurred. This extends the existing Dec10 marker analysis with a source-projection distinction, not a new experiment or receipt.
+
+**Evidence state.** Claim: SOURCE_BOUNDED; Evidence: PUBLISHER_RELEASE_NOTES; Mapping: COMPARATOR_ONLY; Implementation: NOT_ADOPTED; Validation: DOCUMENTARY_REVIEW_ONLY. No vendor execution or Verified Core admission

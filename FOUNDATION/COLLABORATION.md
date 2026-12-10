@@ -134,3 +134,16 @@ PAPER_RESULT
 No one proposition logically follows from another without additional premises. Counterexample: agents share the same inaccurate upstream source and all repeat it; agreement can increase while correctness remains poor. Likewise removing a central coordinator can increase failure exposure through network partitions, authentication failures and conflict-resolution costs.
 
 **Versioned collaborative trace design:** record actors, incoming source IDs, message/event IDs, roles, tool permissions, delivery/order, retry/timeout, dispute state and external evaluation. The repository stores the research argument and Claim IDs; it does not implement message transport, a consensus engine, an evaluator or a multi-agent runtime. The paper-backed S57 example remains scoped to its own population and method; this section adds no new source certification.
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 documentary comparator / 文献对照
+
+**Measure received handoff context separately / 单独核对接收方获得的交接上下文** · Existing claim context: AF-COLLAB-003, AF-COLLAB-004, AF-COLLAB-006
+
+Specify the send projection, delivered projection, receiver binding, authority scope, and task/oracle separately. Compare whether a decision cites an included source, whether the receiver is authorized, and whether the externally scored outcome is correct as independent outcomes, not as a single collaboration success score.
+
+分别记录发送投影、实际投递投影、接收方绑定、权限范围与任务／评估基准。决定是否引用实际收到的来源、接收者是否有权行动、外部评定的结果是否正确，这三项独立判定，不压成一个协作成功分数
+
+[Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Collaboration_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Collaboration_System.md#2026-12-10-evidence-boundary)
+
+Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态

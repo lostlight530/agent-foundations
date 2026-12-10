@@ -2104,3 +2104,16 @@ Canonical core remains governed by FOUNDATION/EVIDENCE, SOURCES and PROVENANCE; 
 Outcome: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 Retest: pinned implementation plus scoped IDs, multiplicity, custom comparison, persisted prefix and authoritative effect traces
 December remains OPEN; November retrospective state is unchanged
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 Documented research maintenance — Compare configured systems, not model names
+
+**Research identity and scope.** On-demand documentary update as of 2026-12-10 Asia/Shanghai; [pinned prior main](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb); [upstream release notes](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) (pre-release publisher documentation); [owning claim map](../../FOUNDATION/ARCHITECTURE.md#2026-12-10-evidence-boundary). This English/Chinese pair is one evidence interpretation, not a periodic delivery or separate replication.
+
+**Observation.** The alpha.6 release notes state that the new harness no longer defaults to ten model calls; the Classic path retains its ten-call default. The release also makes provider selection configurable per agent. These are vendor-documented configuration changes, not measurements of capability, cost, or convergence.
+
+**Comparison method.** Under a model-constant comparison, pin the SDK/harness and entry path, resolved provider and model, explicit budget and counter semantics, stop condition, task inputs, tool policies, and evaluator revision. Report budget exhaustion separately from task failure. If the harness paths account for calls or handoffs differently, retain separate cohorts rather than pooling their scores.
+
+**Counterexample and retest.** A run terminated at ten calls and a successful run finishing at eleven can rank differently even with the same model. This is a constructed comparison, not an observed run. To isolate a harness effect, rerun with matched budgets, a fixed evaluator and no tool-policy drift; do not infer a theorem for untested runs.
+
+**Evidence state.** Claim: SOURCE_BOUNDED; Evidence: PUBLISHER_RELEASE_NOTES; Mapping: COMPARATOR_ONLY; Implementation: NOT_ADOPTED; Validation: DOCUMENTARY_REVIEW_ONLY. No vendor execution or Verified Core admission

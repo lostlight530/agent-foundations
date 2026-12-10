@@ -2122,3 +2122,16 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 结论: BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS
 复验条件: 固定实现，分别控制范围 ID、重数、自定义比较、已持久化前缀和效果方轨迹
 12 月保持 OPEN，11 月回顾结果不变
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 非定时研究维护｜比较已配置系统，而不是模型名
+
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/ARCHITECTURE.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+
+**观察**：alpha.6 发布说明记录，新 harness 不再默认限制十次模型调用，Classic 路径仍保留十次默认值；发布还支持按智能体指定提供方。这是上游记录的配置变化，不是能力、成本或收敛性的测量
+
+**对照方法**：固定模型比较时，也要固定 SDK／harness 与入口、解析后的提供方与模型、实际预算和计数规则、终止条件、任务输入、工具策略及评估器版本；预算耗尽单独记录，不并入任务失败。不同入口若以不同方式统计调用或交接，就分组报告，不合并分数
+
+**反例与复验**：即使用同一模型，十次调用时终止的运行与第十一次才完成的运行也可能得到不同评价。这是构造的对照，不是实跑结果。若要归因于 harness，需以相同预算与固定评估器复跑，并排除工具策略变化；不能推成未测运行的定理
+
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core

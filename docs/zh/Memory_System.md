@@ -2007,3 +2007,16 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 | 完整四条记录与切出两条的后缀 | 后缀不等于完整批次 | 保留已持久化前缀的边界，不套用完整批次捷径 |
 
 用确定性 Python 构造输入，核对了以上区别；没有运行 SDK 或存储，原实现和运行时验证状态不变。效果侧回执参见[工具系统补记](Tool_System.md#dec07-follow-up-persistence-and-effect-receipts)
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 非定时研究维护｜可见文本导入不等于状态恢复
+
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/MEMORY.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+
+**观察**：alpha.6 文档分别描述了从 Classic SQLite 导入可见文本，以及恢复会话时重新绑定提供方与相关策略。迁移文本、恢复有类型的状态、确认当前授权、保留外部效果历史是四种不同的恢复对象
+
+**对照方法**：记录来源会话及版本、实际导入的投影、未纳入的记录类别。先按身份和顺序对比可见记录，再独立核对状态绑定与现有授权；外部效果按权威接收侧核对，不从导入对话里推断，缺回执就保留未知
+
+**反例与复验**：两份相同的迁入文本可能分别对应仍有效或已经撤销的操作，只有新的权限判断才能区分。后续复验须固定 SDK，分别核对导入、重新绑定与效果回读，不重放结果未知的副作用
+
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core

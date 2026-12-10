@@ -1985,3 +1985,16 @@ The [pinned session-persistence change](https://github.com/openai/openai-agents-
 | Complete four-record batch versus a two-record suffix | Suffix is not the full consumed batch | Mark and preserve the persisted-prefix boundary; do not reapply the full-batch shortcut |
 
 A separate deterministic Python check on constructed inputs produced these distinctions. It did not run the SDK or exercise storage; implementation and runtime validation remain unchanged. For effect-side evidence see the [Tool System follow-up](Tool_System.md#dec07-follow-up-persistence-and-effect-receipts)
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 Documented research maintenance — Text import is not state recovery
+
+**Research identity and scope.** On-demand documentary update as of 2026-12-10 Asia/Shanghai; [pinned prior main](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb); [upstream release notes](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) (pre-release publisher documentation); [owning claim map](../../FOUNDATION/MEMORY.md#2026-12-10-evidence-boundary). This English/Chinese pair is one evidence interpretation, not a periodic delivery or separate replication.
+
+**Observation.** Alpha.6 documents importing visible text from Classic SQLite and separately documents rebinding provider and policy-related settings on session resume. Treat text migration, typed state, authorization freshness, and external effect history as different recovery objects.
+
+**Comparison method.** Keep a receipt for source session and revision, admitted projection, and omitted record classes. Compare visible records by identity and order, then independently check state bindings and present authority. For effects check the authoritative destination, not the imported conversation; a missing receipt stays unknown.
+
+**Counterexample and retest.** Identical migrated messages can describe both a granted and a since-revoked operation. Only a fresh authority decision can distinguish them. A future replay must compare imported text, rebinding and effect read-back separately under a fixed SDK, without replaying an unknown effect.
+
+**Evidence state.** Claim: SOURCE_BOUNDED; Evidence: PUBLISHER_RELEASE_NOTES; Mapping: COMPARATOR_ONLY; Implementation: NOT_ADOPTED; Validation: DOCUMENTARY_REVIEW_ONLY. No vendor execution or Verified Core admission
