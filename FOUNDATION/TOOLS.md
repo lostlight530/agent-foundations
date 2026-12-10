@@ -120,3 +120,16 @@ A tool appearing in a model's menu means capability **availability**, not a gran
 **Failure model / 失败模型：** if a mutating call times out after reaching the server, blindly retrying may repeat an effect; if authorization expires before retry, preserving the old approval is insufficient; if the tool result contains attacker-written instructions, data provenance must not become higher-priority control instructions. A design must separately specify idempotency-key retention, freshness of permission, receipt identity, reconciliation of unknown outcomes, and human approval for material effects.
 
 **Evidence boundary:** this is an explicit design decomposition of existing claims, with no local executor, policy engine, effect sink, sandbox, approval service, replay engine or observed decision traces. `FOUNDATION/validate.py` checks documentary claim structure, not these operational properties. No five-axis claim status changes are made by this prose.
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 documentary comparator / 文献对照
+
+**Trace linkage is not effect acceptance / 追踪关联不等于效果验收** · Existing claim context: AF-TOOL-001, AF-TOOL-006
+
+Keep execution owner/run scope alongside call ID, preserve the unjoined case when a projection omits it, and keep start/end linkage distinct from acceptance. For a mutating operation require a destination-side receipt tied to the target incarnation and intended effect, or report an unknown outcome without assuming a retry is safe.
+
+调用 ID 与执行归属及运行作用域绑定；投影省略它时保留未关联状态，并把起止事件关联和效果验收分开。变更操作需关联目标代际与预期效果的接收侧回执，否则报告结果未知，不默认安全重试
+
+[Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) · [English analysis](../docs/en/Tool_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Tool_System.md#2026-12-10-evidence-boundary)
+
+Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态

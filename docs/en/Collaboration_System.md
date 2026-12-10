@@ -3391,3 +3391,16 @@ No detected endpoint improvement does not prove a universally zero effect. Longe
 Claim: SOURCE_BOUNDED_AUTHOR_RESULT; evidence: WORKING_PAPER_NOT_INDEPENDENTLY_REANALYZED; mapping: DESIGN_ANALOGY; implementation: NOT_ADOPTED; validation: NOT_TESTED.
 No Verified Core admission, host productivity claim, peer-review claim or external model execution follows from this addition.
 Retest with the fixed study/data/protocol and separately declared workflow intervention; translation is not independent corroboration.
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 Documented research maintenance — Measure received handoff context separately
+
+**Research identity and scope.** On-demand documentary update as of 2026-12-10 Asia/Shanghai; [pinned prior main](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb); [upstream release notes](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) (pre-release publisher documentation); [owning claim map](../../FOUNDATION/COLLABORATION.md#2026-12-10-evidence-boundary). This English/Chinese pair is one evidence interpretation, not a periodic delivery or separate replication.
+
+**Observation.** Alpha.6 documents a handoff mode that can pass visible conversation messages and trusted runtime guidance. This supports a comparison of sender and receiver projections, not an assertion that their prompts, policies, or outcomes are identical. Retain the December 9 study's separate criteria for exposure, adoption and graded artifacts.
+
+**Comparison method.** Specify the send projection, delivered projection, receiver binding, authority scope, and task/oracle separately. Compare whether a decision cites an included source, whether the receiver is authorized, and whether the externally scored outcome is correct as independent outcomes, not as a single collaboration success score.
+
+**Counterexample and retest.** Two receivers can receive the same messages and agree on a shared false premise. A future controlled test must pin mode, provider, transport and evaluator, vary the delivered projection alone, and retain failed and ungraded outcomes. No organizational productivity or factual-consensus claim follows.
+
+**Evidence state.** Claim: SOURCE_BOUNDED; Evidence: PUBLISHER_RELEASE_NOTES; Mapping: COMPARATOR_ONLY; Implementation: NOT_ADOPTED; Validation: DOCUMENTARY_REVIEW_ONLY. No vendor execution or Verified Core admission

@@ -136,3 +136,16 @@ A single missing component can invalidate a cross-run attribution claim: equal m
 **Falsification questions / 反证问题：** Can a model/version-constant system with different authority or memory produce a different result? Does a proposed invariant still hold under timeout, tool error, stale authorization or evaluator drift? What is the controlled variable, counterexample and observability surface? Record failures as potential disconfirming evidence rather than rewriting the intended theorem.
 
 **Repository realization:** `FOUNDATION/claim.schema.json`, `validate.py`, the domain documents and `SOURCES.md` offer documentary representation/structural checking. They do not implement any of these agent-system transitions or mathematically certify convergence. This section does not create new `AF-ARCH-*` claims or change their five-axis statuses.
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 documentary comparator / 文献对照
+
+**Compare configured systems, not model names / 比较已配置系统，而不是模型名** · Existing claim context: AF-ARCH-001, AF-ARCH-004
+
+Under a model-constant comparison, pin the SDK/harness and entry path, resolved provider and model, explicit budget and counter semantics, stop condition, task inputs, tool policies, and evaluator revision. Report budget exhaustion separately from task failure. If the harness paths account for calls or handoffs differently, retain separate cohorts rather than pooling their scores.
+
+固定模型比较时，也要固定 SDK／harness 与入口、解析后的提供方与模型、实际预算和计数规则、终止条件、任务输入、工具策略及评估器版本；预算耗尽单独记录，不并入任务失败。不同入口若以不同方式统计调用或交接，就分组报告，不合并分数
+
+[Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Architecture_Principles.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Architecture_Principles.md#2026-12-10-evidence-boundary)
+
+Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态

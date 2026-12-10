@@ -176,3 +176,15 @@ The existing domain Claim IDs and source registry remain authoritative. Current 
 - **Collaboration:** agreement between participants, replicated-state convergence and independently established factual correctness are different propositions.
 
 The broader bilingual `docs/en/**` and `docs/zh/**` contain historical research formulations and illustrative pseudo-code. For present five-axis interpretation, read these sections against their corresponding canonical `FOUNDATION/{ARCHITECTURE,MEMORY,TOOLS,COLLABORATION}.md` claim maps, `SOURCES.md`, `EVIDENCE.md` and `PROVENANCE.md`. This is a domain research clarification, not a new autonomous runtime, new source identity, or validation execution.
+
+<a id="2026-12-10-on-demand"></a>
+## 2026-12-10 on-demand domain comparisons / 四域非定时对照
+
+| Domain / 领域 | Question / 对照问题 | Reading / 正文 |
+| --- | --- | --- |
+| [Architecture / 架构](ARCHITECTURE.md#2026-12-10-evidence-boundary) | Compare configured systems, not model names / 比较已配置系统，而不是模型名 | [EN](../docs/en/Architecture_Principles.md#2026-12-10-evidence-boundary) · [中文](../docs/zh/Architecture_Principles.md#2026-12-10-evidence-boundary) |
+| [Memory / 记忆](MEMORY.md#2026-12-10-evidence-boundary) | Text import is not state recovery / 可见文本导入不等于状态恢复 | [EN](../docs/en/Memory_System.md#2026-12-10-evidence-boundary) · [中文](../docs/zh/Memory_System.md#2026-12-10-evidence-boundary) |
+| [Tools / 工具](TOOLS.md#2026-12-10-evidence-boundary) | Trace linkage is not effect acceptance / 追踪关联不等于效果验收 | [EN](../docs/en/Tool_System.md#2026-12-10-evidence-boundary) · [中文](../docs/zh/Tool_System.md#2026-12-10-evidence-boundary) |
+| [Collaboration / 协作](COLLABORATION.md#2026-12-10-evidence-boundary) | Measure received handoff context separately / 单独核对接收方获得的交接上下文 | [EN](../docs/en/Collaboration_System.md#2026-12-10-evidence-boundary) · [中文](../docs/zh/Collaboration_System.md#2026-12-10-evidence-boundary) |
+
+These are documentary comparators, not new Verified Core items. Alpha.6 is prerelease; it and 0.27.0 share one publisher, and bilingual text is not independent corroboration / 仅作文献对照，不新增已验证核心条目；alpha.6 是预发布，与 0.27.0 同源，双语不算独立佐证

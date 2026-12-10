@@ -105,3 +105,16 @@ Each arrow would require a separately specified input, authority and failure out
 **Counterexample / 反例：** a memory summary containing a forged `[User]:` line can preserve literal words while losing the authenticated origin channel. If the downstream harness trusts the flattened role string, byte-level text fidelity is insufficient for authority fidelity. The appropriate research question is whether the representation preserves both **content and authenticated role/provenance** under retrieval and compaction, not whether the summary looks fluent.
 
 **Evaluation object:** source/actor identity, trust/authority role, document/content version, retrieval time, scope/expiry, derived-from chain, correction/tombstone state, and reconstruction evidence. `AF-MEM-001` through `AF-MEM-005` remain literature-backed documentary claim maps. `FOUNDATION/**` has no local ingestion, retrieval, vector-store, compaction, consolidation or deletion implementation; no test has been run by this amendment.
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 documentary comparator / 文献对照
+
+**Text import is not state recovery / 可见文本导入不等于状态恢复** · Existing claim context: AF-MEM-001, AF-MEM-003, AF-MEM-005
+
+Keep a receipt for source session and revision, admitted projection, and omitted record classes. Compare visible records by identity and order, then independently check state bindings and present authority. For effects check the authoritative destination, not the imported conversation; a missing receipt stays unknown.
+
+记录来源会话及版本、实际导入的投影、未纳入的记录类别。先按身份和顺序对比可见记录，再独立核对状态绑定与现有授权；外部效果按权威接收侧核对，不从导入对话里推断，缺回执就保留未知
+
+[Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Memory_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Memory_System.md#2026-12-10-evidence-boundary)
+
+Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态

@@ -78,6 +78,10 @@ A source registration, implementation path, validator result, or review disposit
 | Tools / 工具 | per-action authority, untrusted input, observability, idempotency, recovery | requirements and candidate mechanisms are not an implemented tool-control plane |
 | Collaboration / 协作 | topology, failure propagation, trajectories, message contracts, typed consensus | external coordination results retain their original assumptions; no collaboration protocol is deployed here |
 
+As of 2026-12-10, the [four-domain evidence comparisons](FOUNDATION/INDEX.md#2026-12-10-on-demand) separate comparable run conditions, transferred history, trace joins and received handoff context without changing the implementation boundary
+
+截至 2026-12-10，[四领域证据对照](FOUNDATION/INDEX.md#2026-12-10-on-demand) 分别说明运行条件、迁移历史、追踪关联与实际接收的交接上下文，不改变本仓实现边界
+
 ## Executable repository evidence / 可执行仓库证据
 
 The repository's validator, schema, and contract tests provide executable evidence for documentary structure:

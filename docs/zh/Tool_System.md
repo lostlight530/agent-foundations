@@ -1629,3 +1629,16 @@ System Container: Tool System；生产者 Codex / GPT_NATIVE / HUMAN_REQUESTED
 类比：包裹显示“处理中”，既不是收件签名，也不是再发一件的许可
 Mapping: CONCEPTUAL_MAPPING；Implementation: NOT_ADOPTED；Validation: LOCAL_COUNTERCONTROL_ONLY，vendor SDK 和生产 authority NOT_TESTED；Evidence: OFFICIAL_PROJECT_SOURCE，一条发布者来源链
 不晋升 Verified Core，不宣称同行评审或普遍恢复定理；后续固定 SDK、嵌套审批、被中断 hooks 与权威 receiver，W50 和十二月 OPEN，双语不是独立复验
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 非定时研究维护｜追踪关联不等于效果验收
+
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)（版本化的一手发布）；[归属声明图谱](../../FOUNDATION/TOOLS.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+
+**观察**：0.27.0 发布说明记录了 Realtime 工具起止事件的调用 ID，以及追踪处理器主动订阅才获得的 ID；处理器收到不等于共享 span 导出含有该字段。能否关联取决于实际留存且有权限使用的投影，不能只看有没有追踪
+
+**对照方法**：调用 ID 与执行归属及运行作用域绑定；投影省略它时保留未关联状态，并把起止事件关联和效果验收分开。变更操作需关联目标代际与预期效果的接收侧回执，否则报告结果未知，不默认安全重试
+
+**反例与复验**：两条追踪都能配对而接收端只落地一次效果；反过来，共享导出缺少 ID 也不能证明没有调用。这是对已有 12 月 10 日执行标记分析的来源投影补充，不是新的实验或回执
+
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core

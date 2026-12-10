@@ -3238,3 +3238,16 @@ E[Y(1)-Y(0)] 是本轮自定义的分配效应记号，不是从原文恢复的�
 某个终点未发现改善，不等于任何场景的效应都严格为零，延长随访、改变非编码流程或样本人群会改变估计对象
 Claim: SOURCE_BOUNDED_AUTHOR_RESULT；Evidence: WORKING_PAPER_NOT_INDEPENDENTLY_REANALYZED；Mapping: DESIGN_ANALOGY；Implementation: NOT_ADOPTED；Validation: NOT_TESTED
 不晋升 Verified Core，不声称本仓生产率提升、同行评审或外部模型运行，后续需要固定研究数据与协议及另行声明的工作流干预，双语不是独立复验
+
+<a id="2026-12-10-evidence-boundary"></a>
+## 2026-12-10 非定时研究维护｜单独核对接收方获得的交接上下文
+
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/COLLABORATION.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+
+**观察**：alpha.6 发布说明记录了一种只传递可见会话消息和可信运行时指引的交接模式，可用于比较发送侧和接收侧的投影，不能断言两端的提示、策略或结果相同。保留 12 月 9 日研究对暴露、采用及已评定产物的独立口径
+
+**对照方法**：分别记录发送投影、实际投递投影、接收方绑定、权限范围与任务／评估基准。决定是否引用实际收到的来源、接收者是否有权行动、外部评定的结果是否正确，这三项独立判定，不压成一个协作成功分数
+
+**反例与复验**：两个接收方收到同样的消息也可能就同一个错误前提达成一致。后续对照须固定模式、提供方、传输与评估器，仅改变交接投影，并保留失败及未评定结果，不能推导组织生产率或事实共识
+
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
