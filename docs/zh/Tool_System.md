@@ -1604,3 +1604,28 @@ Memory 的历史存储、Collaboration 的交接及 Architecture 的停止边界
 固定运行版本、护栏模式和接收端，比较允许／拒绝、普通／委托路径及实际 attempt／span 身份
 没有修改宿主实现、调用付费 API、部署证明服务或执行外部提供方
 中英文是一项映射，不增加信源或独立实验
+
+
+## 2026-12-10 — 执行标记的投影不能代替效果证据
+
+任务: foundations/research/daily；Claim ID: TL-20261210-SCOPED-MARKER
+System Container: Tool System；生产者 Codex / GPT_NATIVE / HUMAN_REQUESTED
+基准 main: 64fd137946172bb96629d53268fad81593bfd549；观察时点 2026-12-10T02:33:42.870032+00:00
+
+### 来源与实际提取
+- [Pending-approval inspection](https://github.com/openai/openai-agents-python/commit/2cfb142f25edf88acab0ed29d6d08ec1b102cff7), OpenAI, committed 2026-12-09T22:21:14Z = Dec10 06:21:14 Asia/Shanghai
+- [Conflicting invocation trace errors](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e), OpenAI, committed 2026-12-09T22:28:34Z = Dec10 06:28:34 Asia/Shanghai
+Both were read on Dec10 at fixed commit identities. Source/test inspection only; upstream tests and installed SDK NOT_EXECUTED. One publisher lineage, not independent corroboration.
+来源是 OpenAI 官方项目提交 “Let apps identify pending tool approvals that cannot run again”，作者身份沿用固定 Git 提交，不将源码提交冒充新论文或定理；实现快照为 2cfb142f
+实际提取机制是先验证当前待审批对象的归属与调用指纹，再观察 executed 且未 completed 的记录；过期／歧义归属不是普通 None 返回；冲突追踪来源还保留已有错误并重新抛出校验异常
+
+### 本轮自定义不变量与行为边界
+定义 O=(run, owner-scope, call-id, fingerprint, executed-marker, committed-output)，E=(receiver, operation, target-incarnation, effect-receipt)
+实际四行本地控制中，存在相同 marker=true、output=false，但接收端行数分别为 0 与 1 的两个状态，因此在所声明控制中，这个弱投影不是单射；只读这两个位的全判定规则不能同时正确还原两种效果
+这是本轮自定义反例论证，不是归于论文作者的公式；本地 SQLite 回执只对其本地表有权威，外部效果仍需各自 authority 和 freshness
+
+### 架构映射、局限与初学者类比
+将观察器、审批 authority、调用执行器和接收端对账保留为独立接口，行动前解析 owner scope，过期和歧义状态作为独立错误处理
+类比：包裹显示“处理中”，既不是收件签名，也不是再发一件的许可
+Mapping: CONCEPTUAL_MAPPING；Implementation: NOT_ADOPTED；Validation: LOCAL_COUNTERCONTROL_ONLY，vendor SDK 和生产 authority NOT_TESTED；Evidence: OFFICIAL_PROJECT_SOURCE，一条发布者来源链
+不晋升 Verified Core，不宣称同行评审或普遍恢复定理；后续固定 SDK、嵌套审批、被中断 hooks 与权威 receiver，W50 和十二月 OPEN，双语不是独立复验

@@ -1606,3 +1606,25 @@ A numbered work ticket likewise does not prove that the work happened.
 Pin the runtime, gate mode and tool effect sink, then compare accept/reject and ordinary/delegated paths with actual attempt/span identities.
 No host implementation, provider call, attestation service, paid API or deployment was changed.
 Translation carries the same claim boundary, not a second source.
+
+
+## 2026-12-10 — Execution-marker projection is not effect evidence
+
+Task: foundations/research/daily; Claim ID: TL-20261210-SCOPED-MARKER
+System Container: Tool System; producer Codex / GPT_NATIVE / HUMAN_REQUESTED
+Base main: 64fd137946172bb96629d53268fad81593bfd549; observation 2026-12-10T02:33:42.870032+00:00
+
+### Frontier source and actual extraction
+- [Pending-approval inspection](https://github.com/openai/openai-agents-python/commit/2cfb142f25edf88acab0ed29d6d08ec1b102cff7), OpenAI, committed 2026-12-09T22:21:14Z = Dec10 06:21:14 Asia/Shanghai
+- [Conflicting invocation trace errors](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e), OpenAI, committed 2026-12-09T22:28:34Z = Dec10 06:28:34 Asia/Shanghai
+Both were read on Dec10 at fixed commit identities. Source/test inspection only; upstream tests and installed SDK NOT_EXECUTED. One publisher lineage, not independent corroboration.
+OpenAI project commit “Let apps identify pending tool approvals that cannot run again”, author attribution remains the fixed Git commit; implementation snapshot 2cfb142f, not a newly reviewed paper or theorem. Actual extracted mechanism: validate current pending ownership and invocation fingerprint, then observe executed and not completed; ambiguous/stale owners are not ordinary None results. Counter-source: conflict tracing preserves prior errors and re-raises validation errors.
+
+### Authored invariant and behavioral boundary
+Define O=(run, owner-scope, call-id, fingerprint, executed-marker, committed-output), and E=(receiver, operation, target-incarnation, effect-receipt). The four actual local control rows include equal (marker=true, output=false) with receiver counts 0 and 1. Therefore this weak projection is non-injective for the declared control; no total decision rule on those two bits can reconstruct both effect outcomes correctly.
+This is an authored counterexample argument, not an original formula attributed to an academic paper. A local SQLite receipt is authoritative only for its local table; an external effect requires its own authority and freshness.
+
+### Architecture mapping, limitations and beginner analogy
+Keep observer, approval authority, invocation executor and receiver reconciliation as separate interfaces. Resolve owner scope before acting; return stale/ambiguous state as a distinct error. A parcel marked “processing” is neither a delivery signature nor permission to send another parcel.
+Mapping: CONCEPTUAL_MAPPING. Implementation: NOT_ADOPTED. Validation: LOCAL_COUNTERCONTROL_ONLY; vendor SDK and production authority NOT_TESTED. Evidence: OFFICIAL_PROJECT_SOURCE, one publisher lineage. No Verified Core promotion, peer-review or universal recovery theorem.
+Retest on a pinned SDK with nested approvals, interrupted hooks and an authoritative receiver. W50/December OPEN; bilingual wording is not independent corroboration.
