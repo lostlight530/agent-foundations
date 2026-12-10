@@ -1615,7 +1615,7 @@ System Container: Tool System；生产者 Codex / GPT_NATIVE / HUMAN_REQUESTED
 ### 来源与实际提取
 - [Pending-approval inspection](https://github.com/openai/openai-agents-python/commit/2cfb142f25edf88acab0ed29d6d08ec1b102cff7), OpenAI, committed 2026-12-09T22:21:14Z = Dec10 06:21:14 Asia/Shanghai
 - [Conflicting invocation trace errors](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e), OpenAI, committed 2026-12-09T22:28:34Z = Dec10 06:28:34 Asia/Shanghai
-Both were read on Dec10 at fixed commit identities. Source/test inspection only; upstream tests and installed SDK NOT_EXECUTED. One publisher lineage, not independent corroboration.
+两项来源均于 12 月 10 日按固定提交读取；只检查源码和测试定义，上游测试及已安装 SDK 均未运行（`NOT_EXECUTED`）。两个提交来自同一发布方，不构成独立佐证
 来源是 OpenAI 官方项目提交 “Let apps identify pending tool approvals that cannot run again”，作者身份沿用固定 Git 提交，不将源码提交冒充新论文或定理；实现快照为 2cfb142f
 实际提取机制是先验证当前待审批对象的归属与调用指纹，再观察 executed 且未 completed 的记录；过期／歧义归属不是普通 None 返回；冲突追踪来源还保留已有错误并重新抛出校验异常
 
