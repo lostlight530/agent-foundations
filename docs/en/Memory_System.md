@@ -1998,3 +1998,15 @@ A separate deterministic Python check on constructed inputs produced these disti
 **Counterexample and retest.** Identical migrated messages can describe both a granted and a since-revoked operation. Only a fresh authority decision can distinguish them. A future replay must compare imported text, rebinding and effect read-back separately under a fixed SDK, without replaying an unknown effect.
 
 **Evidence state.** Claim: SOURCE_BOUNDED; Evidence: PUBLISHER_RELEASE_NOTES; Mapping: COMPARATOR_ONLY; Implementation: NOT_ADOPTED; Validation: DOCUMENTARY_REVIEW_ONLY. No vendor execution or Verified Core admission
+
+
+## 2026-12-12 — Coverage requires a generation assumption
+
+Research identity: MEM-20261212-COVERAGE; GPT Native; Memory System.
+Source: Hongyao Tang, *Towards a Formal Definition of Agent Memory: Basis, Span, Optimality, and the Sequential Memory Problem*, arXiv:2608.11654v1, 2026-08-12; [selected full text](https://arxiv.org/html/2608.11654v1), sections 2.2, 3.3, 4.1, checked 2026-12-12. Older paper newly reviewed, not a new publication.
+
+The paper models stored events and generated knowledge separately. Query coverage assumes one generated item suffices; composition occurs in generation. Its greedy approximation requires a decomposable generator; interacting events invalidate that transfer. Coverage and correct answers remain distinct.
+
+Design mapping: keep storage, generated support and answer correctness as different receipts. Counterexample: two events jointly answer a query although neither alone does; singleton coverage misses this synergy. Tool execution, collaboration and architecture adoption do not follow.
+
+Claim: PROPOSED; Evidence: E4_PREPRINT; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED. PAPER_ONLY, not Verified Core admission. Retest requires explicit generator, query distribution and independent correctness evaluator. No paper/runtime reproduction executed.

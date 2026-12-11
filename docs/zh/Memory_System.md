@@ -2020,3 +2020,15 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 **反例与复验**：两份相同的迁入文本可能分别对应仍有效或已经撤销的操作，只有新的权限判断才能区分。后续复验须固定 SDK，分别核对导入、重新绑定与效果回读，不重放结果未知的副作用
 
 **证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
+
+
+## 2026-12-12 — 覆盖结论需要生成算子的前提
+
+研究身份：MEM-20261212-COVERAGE；GPT Native；Memory System
+来源：Hongyao Tang，*Towards a Formal Definition of Agent Memory: Basis, Span, Optimality, and the Sequential Memory Problem*，arXiv:2608.11654v1，2026-08-12；[选读正文](https://arxiv.org/html/2608.11654v1)，2.2、3.3、4.1 节，2026-12-12 核对，旧论文新阅读而非新发表
+
+论文区分存储事件与生成知识，覆盖假设单条生成知识足以回答，组合推理放在生成阶段；贪心近似依赖生成算子可分解，事件协同不能直接继承该保证，覆盖不等于回答正确
+
+设计类比：分别保留存储、生成支持与答案正确性的回执；反例是两条事件必须共同回答、任何单条都不够，单例覆盖会漏掉协同，不由此推出工具执行、协作或架构已采用
+
+Claim: PROPOSED；Evidence: E4_PREPRINT；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: NOT_TESTED；PAPER_ONLY，不纳入 Verified Core，复验需明确生成算子、查询分布与独立正确性评估，没有执行论文或运行时复现
