@@ -1641,3 +1641,15 @@ Retest on a pinned SDK with nested approvals, interrupted hooks and an authorita
 **Counterexample and retest.** Two traces can pair successfully while an external receiver commits only one effect. Conversely a missing exported ID need not imply that no invocation occurred. This extends the existing Dec10 marker analysis with a source-projection distinction, not a new experiment or receipt.
 
 **Evidence state.** Claim: SOURCE_BOUNDED; Evidence: PUBLISHER_RELEASE_NOTES; Mapping: COMPARATOR_ONLY; Implementation: NOT_ADOPTED; Validation: DOCUMENTARY_REVIEW_ONLY. No vendor execution or Verified Core admission
+
+
+## 2026-12-11 Native Daily — History-sensitive privilege ceilings
+
+System Container: Tool System. Producer: Codex. Checked: 2026-12-11 00:45:13 UTC.
+Source: Simon Parkinson, Zhipeng Wang, Mustafa Mustafa, [Towards Elastic Least Privilege for Agent Planning](https://arxiv.org/html/2610.40981v1), arXiv:2610.40981v1, 2026-10-29. Sections 3.2, 3.8 inspected; this is older research newly reviewed here, not today's publication.
+
+Problem: reducing current authority does not remove information already read. The proposed session property set retains previously acquired properties. Its exposure bound is integral(e_t dt) <= b_start + refill_rate * duration + topups. Assumptions include complete credential coverage, correct labels and bounded revocation. This bounds priced exposure, not harm; illustrative simulation is not deployment validation.
+
+Architecture mapping: DESIGN_CANDIDATE. Separate active grants from retained information labels; expiry must not reset the latter. A released private-read grant can leave private content in context. A library-card analogy: returning the card does not erase what was read.
+
+Cross-container question: Memory retention and Collaboration forwarding can violate session disposal assumptions; no combined theorem is established. Evidence: PAPER_ONLY. Implementation and tests: NOT_EXECUTED. Formula is a source rule, not repository code. No registry admission or Verified Core promotion.

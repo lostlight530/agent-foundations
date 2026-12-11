@@ -1642,3 +1642,15 @@ Mapping: CONCEPTUAL_MAPPING；Implementation: NOT_ADOPTED；Validation: LOCAL_CO
 **反例与复验**：两条追踪都能配对而接收端只落地一次效果；反过来，共享导出缺少 ID 也不能证明没有调用。这是对已有 12 月 10 日执行标记分析的来源投影补充，不是新的实验或回执
 
 **证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
+
+
+## 2026-12-11 Native Daily — 历史敏感的权限上限
+
+System Container: Tool System. Producer: Codex. Checked: 2026-12-11 00:45:13 UTC.
+来源：Simon Parkinson、Zhipeng Wang、Mustafa Mustafa，[Towards Elastic Least Privilege for Agent Planning](https://arxiv.org/html/2610.40981v1)，arXiv:2610.40981v1，2026-10-29，已读 3.2、3.8 节，旧论文的新阅读，不冒充今日发表.
+
+问题：当前权限回落不等于已读信息消失，方案保留会话历史属性，约束 integral(e_t dt) <= b_start + refill_rate * duration + topups，依赖完整凭据覆盖、正确标签与有界撤销，约束定价暴露而非损害，示意模拟不是部署验证.
+
+架构映射 DESIGN_CANDIDATE：活动授权与信息标签分开，过期不重置后者，私有读取权限收回后内容仍可能留在上下文，如归还借书证不抹去已读知识.
+
+跨容器问题：Memory 保留与 Collaboration 转发可能破坏会话销毁假设，尚无组合定理，证据 PAPER_ONLY，实现和测试 NOT_EXECUTED，公式不是仓库源码，不进入 Registry 或 Verified Core.
