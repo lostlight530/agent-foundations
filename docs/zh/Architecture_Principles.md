@@ -2135,3 +2135,17 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 **反例与复验**：即使用同一模型，十次调用时终止的运行与第十一次才完成的运行也可能得到不同评价。这是构造的对照，不是实跑结果。若要归因于 harness，需以相同预算与固定评估器复跑，并排除工具策略变化；不能推成未测运行的定理
 
 **证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
+
+## 2026-12-13 — Agent 成本评估要保留完整任务分母
+
+**研究身份**：AF-ARCH-20261213-COST-DENOMINATOR；Relay / GPT Native；逻辑日期采用 Asia/Shanghai；2026-12-13 查阅，非当日新发表论文；撰写基线为 `80b9fc6c49cf105fa62d2396199a2d92447c084c`
+
+**一手来源**：Sayash Kapoor、Benedikt Stroebl、Zachary S. Siegel、Nitya Nadgir 与 Arvind Narayanan，*AI Agents That Matter*，arXiv:2407.01502v1，2024-07-01 17:48:14 UTC 提交（[版本及作者](https://arxiv.org/abs/2407.01502v1)、[全文第 2、3、5 节](https://arxiv.org/html/2407.01502v1)）。作者采用纳入成本的比较，区分固定优化支出与推理支出，并提出留出集应与泛化声明匹配；这些是论文的建议和报告的研究，不是本次复现结果
+
+**设计映射**：对一套固定留出任务，分别保留准入任务 ID 与预算上限、实际尝试成本（包括重试和失败）、每项任务的最终判定。正确率 = 正确任务数 / 准入任务数；每任务平均实际成本 = 全部尝试总成本 / 准入任务数。只算成功任务的成本可用于诊断，不能替代全分母。比较采用同一版本的预算与价格规则；若看过结果才筛选任务，不应称为固定任务集比较；预算耗尽也不同于任务失败
+
+**已执行的合成反例**：两套策略各纳入四项任务，同为五单位上限，前三项均以一个成本单位答对。第四项中，有界策略耗费一单位后失败停止，重试策略耗尽五单位。确定性 Python 算术核验的 `(正确任务数, 总成本单位, 成功任务平均成本, 预算耗尽任务数)` 分别为 `(3, 4, 1, 0)` 和 `(3, 8, 1, 1)`。同为 3/4 正确、成功任务均耗一单位，仍会掩盖全分母平均成本的两倍差异（每个准入任务 1 对 2 单位）。这是构造反例，不是真实 Agent 成本估计或排名
+
+**夹具身份**： `b3ab10754541f0cc3ae51d7212c918e9b0d02b4f4badeb577a6c0fc351fd9a1b`，对以 `bounded`、`retry` 为键的排序紧凑 JSON 计算 SHA-256；每个策略保留有序的 [是否正确, 成本, 终止状态] 三元组，状态为 `complete`、`task_failure`、`budget_exhausted`
+
+**五轴边界**：Claim: PROPOSED；Evidence: E4_PREPRINT 加本地合成算术；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提 Agent 系统 NOT_TESTED。下一步预先固定任务成员、预算记账、终止分类和评估器版本，再进行配对运行，报告完整分母、终止状态和尝试账本。不计为基准或运行时复现、不新增来源登记 ID、不晋升 Verified Core
