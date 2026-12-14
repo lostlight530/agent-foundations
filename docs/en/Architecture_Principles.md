@@ -2131,3 +2131,17 @@ December remains OPEN; November retrospective state is unchanged
 **Fixture identity.** `b3ab10754541f0cc3ae51d7212c918e9b0d02b4f4badeb577a6c0fc351fd9a1b` is the SHA-256 of sorted compact JSON with policy keys `bounded` and `retry`, each holding ordered [correct, cost, terminal-state] triples. The terminal labels were `complete`, `task_failure` and `budget_exhausted`.
 
 **Five-axis boundary.** Claim: PROPOSED; Evidence: E4_PREPRINT plus local synthetic arithmetic only; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED for the proposed agent system. Next test: predeclare task membership, budget accounting, termination taxonomy and evaluator revision; then run paired comparisons and report the full task denominator, terminal states and attempt ledger. No benchmark/runtime reproduction, new source-registry ID or Verified Core promotion.
+
+## 2026-12-14 — Selection identity precedes an evaluation ratio
+
+**Identity.** AF-ARCH-20261214-SELECTION; Codex / human-requested Native research, Asia/Shanghai. This continues the December13 denominator analysis without reusing its experiment as today's execution.
+
+**Source boundary.** Kapoor et al., [AI Agents That Matter, arXiv:2407.01502v1](https://arxiv.org/html/2407.01502v1), sections2 and6, re-read December14. The source motivates cost control and standardized comparisons. It does not report the constructed argument below. Source publication/version is not this observation date.
+
+**New formal mapping.** Let the admitted task identity set be T. Define score(T) = sum of correctness indicators on T divided by |T|. Membership must be chosen independently of observed correctness if the score is to describe the original opportunity set. A numerical denominator alone does not identify membership: |T| = |U| need not imply T = U. Budget and evaluator identity remain additional necessary comparison coordinates, not conclusions from this algebra.
+
+**Counterexample, not empirical execution.** Fix four outcomes [1,1,0,0]. The complete-set score is 2/4. Selecting IDs [1,2] yields 2/2; selecting [3,4] yields 0/2. The selected denominators are equal, yet opposite scores refer to different tasks. This elementary construction does not rank real systems. Even keeping total count equal cannot repair post-outcome membership selection. Retain ordered or canonicalized task IDs, an admission-rule version and selection timing, alongside costs and terminal states.
+
+**Non-inheritance and retest.** A task-list hash can establish chosen-byte identity, not independence of selection, representative sampling, evaluator validity or external generality. A common source document is not a second independent replication. Retest with predeclared complete task identities and held-out data; record exclusions before outcomes and evaluate sensitivity without relabeling selected-set accuracy as full-roster accuracy.
+
+**Five-axis state.** Claim: PROPOSED; Evidence: E4_PREPRINT plus explicit mathematical counterexample; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED for an agent evaluation system. No runtime benchmark, source registry promotion or Verified Core admission.
