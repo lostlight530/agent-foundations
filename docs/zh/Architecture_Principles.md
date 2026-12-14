@@ -2149,3 +2149,17 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 **夹具身份**： `b3ab10754541f0cc3ae51d7212c918e9b0d02b4f4badeb577a6c0fc351fd9a1b`，对以 `bounded`、`retry` 为键的排序紧凑 JSON 计算 SHA-256；每个策略保留有序的 [是否正确, 成本, 终止状态] 三元组，状态为 `complete`、`task_failure`、`budget_exhausted`
 
 **五轴边界**：Claim: PROPOSED；Evidence: E4_PREPRINT 加本地合成算术；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提 Agent 系统 NOT_TESTED。下一步预先固定任务成员、预算记账、终止分类和评估器版本，再进行配对运行，报告完整分母、终止状态和尝试账本。不计为基准或运行时复现、不新增来源登记 ID、不晋升 Verified Core
+
+## 2026-12-14 — 评价比率之前先固定选择身份
+
+**身份**：AF-ARCH-20261214-SELECTION；Codex / 用户请求的原生研究，Asia/Shanghai. 延续12月13日的分母讨论，不将昨日实验算作今日执行
+
+**来源边界**：Kapoor 等，[AI Agents That Matter，arXiv:2407.01502v1](https://arxiv.org/html/2407.01502v1)，第2和6节，12月14日重读. 来源支持成本控制与标准化比较的研究动机，不包含下述构造论证；发表版本日期不等于本次观察日期
+
+**新增形式映射**：设准入任务身份集合为T，score(T)=T上正确指示量之和除以|T|. 若要描述原始任务机会集合，成员选择须独立于已观察的正确结果. 只有数值分母不能标识成员：|T|=|U|不代表T=U. 预算与评估器身份仍是其他必要比较坐标，不能从该代数式自动推出
+
+**反例，非实证运行**：固定四项结果[1,1,0,0]，完整集合得分2/4. 选身份[1,2]得2/2，选[3,4]得0/2. 两个筛选分母相同，分数相反且任务不同. 这是初等构造，不对真实系统排名；保持总数量相同也不能补救看过结果再选成员的问题. 需连同成本和终止状态，保留有序或规范化任务ID、准入规则版本与选择时点
+
+**不继承与复验**：任务清单哈希只能证明所选字节身份，不能证明选择独立、抽样代表性、评估器有效性或外部泛化. 同一来源文档不算第二次独立复现. 后续应预先固定完整任务身份和留出数据，在结果出现前登记排除项，并做敏感性分析，不将筛选集合正确率改称全任务正确率
+
+**五轴状态**：Claim: PROPOSED；Evidence: E4_PREPRINT 加明确数学反例；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提Agent评价系统 NOT_TESTED. 不计运行基准、不晋升来源登记或Verified Core
