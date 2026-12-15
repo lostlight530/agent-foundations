@@ -2163,3 +2163,17 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 **不继承与复验**：任务清单哈希只能证明所选字节身份，不能证明选择独立、抽样代表性、评估器有效性或外部泛化. 同一来源文档不算第二次独立复现. 后续应预先固定完整任务身份和留出数据，在结果出现前登记排除项，并做敏感性分析，不将筛选集合正确率改称全任务正确率
 
 **五轴状态**：Claim: PROPOSED；Evidence: E4_PREPRINT 加明确数学反例；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提Agent评价系统 NOT_TESTED. 不计运行基准、不晋升来源登记或Verified Core
+
+## 2026-12-15 — 预算单调性需要耦合尝试
+
+**身份与来源**：AF-ARCH-20261215-COUPLED-BUDGET；Architecture Principles；Codex / 用户请求的原生研究. 12月15日重读 Kapoor、Stroebl、Siegel、Nadgir 与 Narayanan，[AI Agents That Matter，arXiv:2407.01502v1](https://arxiv.org/html/2407.01502v1)第2节. 论文提供成本受控比较及重试基线的研究动机，不包含下面的初等耦合论证. 这是同源重访，不是新论文或来源登记
+
+**问题与假设**：仅增加调用预算，不保证某次实际运行一定保留小预算运行的成功. 固定任务、评估器以及取值为0或1的有序尝试结果 x1,x2,...，假设增加预算完整保留此前尝试且成功为吸收态. 对整数 b>=1，定义 S(b)=max(x1,...,xb). 因为在超集上取最大值不会变小，故 S(b+1)>=S(b). 这一逐路径结论不要求各尝试独立或同分布
+
+**反例与局限**：若预算改变策略、尝试序列或最终答案选择，集合不再嵌套：单次调用策略可给出正确答案，两次调用策略却可能用错误答案替换它. 即便同一随机策略独立重跑，也不必逐样本有序. 该不等式因此不证明实测正确率增长、安全、收敛、可负担成本或无偏总体估计；12月14日纠正的筛选任务集合与原任务总体边界继续保留
+
+**架构映射**：比较预算前保留有序尝试账本、策略与评估器版本、成功吸收规则及耦合依据. 这是评价契约的 DESIGN_ANALOGY，不是已实现的执行控制. 有限最大值是数学机制，不称为源码或算法实现
+
+**初学者类比与复验**：在同一组已保留彩票中增加票，不会移走原中奖票；整组换掉则是另一个实验. 后续固定配对任务并回放共享尝试前缀，再单独测量改变策略的运行、总成本与终态. 本轮没有运行该 Agent 基准
+
+**五轴状态**：Claim: PROPOSED；Evidence: E4_PREPRINT 加明确初等推导；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提 Agent 评价系统 NOT_TESTED. 不晋升 Verified Core、不新增来源ID、不记运行复现或普遍性能保证

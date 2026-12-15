@@ -2145,3 +2145,17 @@ December remains OPEN; November retrospective state is unchanged
 **Non-inheritance and retest.** A task-list hash can establish chosen-byte identity, not independence of selection, representative sampling, evaluator validity or external generality. A common source document is not a second independent replication. Retest with predeclared complete task identities and held-out data; record exclusions before outcomes and evaluate sensitivity without relabeling selected-set accuracy as full-roster accuracy.
 
 **Five-axis state.** Claim: PROPOSED; Evidence: E4_PREPRINT plus explicit mathematical counterexample; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED for an agent evaluation system. No runtime benchmark, source registry promotion or Verified Core admission.
+
+## 2026-12-15 — Budget monotonicity needs coupled attempts
+
+**Identity and source.** AF-ARCH-20261215-COUPLED-BUDGET; Architecture Principles; Codex / human-requested Native research. Re-read Kapoor, Stroebl, Siegel, Nadgir and Narayanan, [AI Agents That Matter, arXiv:2407.01502v1](https://arxiv.org/html/2407.01502v1), section2, on December15. The paper motivates cost-controlled comparisons and retry baselines; it does not establish the elementary coupling statement below. This is a revisit, not a new paper or registry identity.
+
+**Question and assumptions.** A larger call budget alone does not imply a particular realized run must succeed whenever a smaller one does. Fix the task, evaluator and ordered attempt outcomes x1,x2,... in {0,1}. Assume extra budget preserves every earlier attempt and success is absorbing. Define S(b)=max(x1,...,xb), for integer b>=1. Then S(b+1)>=S(b) because a maximum over a superset cannot decrease. No independence or identical-distribution assumption is needed for this pathwise statement.
+
+**Counterexample and limits.** If the budget changes the policy, attempt sequence or final-answer selection, the sets are not nested: a one-call policy can return a correct answer while a two-call policy replaces it with an incorrect answer. Even independent reruns of the same stochastic policy need not be ordered sample by sample. The inequality therefore does not prove actual accuracy gains, safety, convergence, affordable cost or unbiased population estimates. The selected-task versus full-roster limitation from the dated December14 correction still applies.
+
+**Architecture mapping.** Retain the ordered attempt ledger, policy/evaluator revisions, absorbing-success rule and the coupling argument before comparing budgets. This is a DESIGN_ANALOGY for evaluation contracts, not implemented execution control. Pseudocode is unnecessary: the finite maximum is a mathematical mechanism, not source code.
+
+**Beginner analogy and retest.** Adding tickets to the same retained winning-ticket set cannot remove its winner; replacing the whole set is a different experiment. Retest with fixed paired tasks and a shared attempt-prefix replay, then separately measure policy-changing runs, total cost and terminal states. No such agent benchmark was run here.
+
+**Five-axis state.** Claim: PROPOSED; Evidence: E4_PREPRINT plus explicit elementary derivation; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED for an agent evaluation system. No Verified Core admission, source-ID addition, runtime reproduction or universal performance claim.
