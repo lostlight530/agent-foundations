@@ -2159,3 +2159,12 @@ December remains OPEN; November retrospective state is unchanged
 **Beginner analogy and retest.** Adding tickets to the same retained winning-ticket set cannot remove its winner; replacing the whole set is a different experiment. Retest with fixed paired tasks and a shared attempt-prefix replay, then separately measure policy-changing runs, total cost and terminal states. No such agent benchmark was run here.
 
 **Five-axis state.** Claim: PROPOSED; Evidence: E4_PREPRINT plus explicit elementary derivation; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED for an agent evaluation system. No Verified Core admission, source-ID addition, runtime reproduction or universal performance claim.
+
+
+## 2026-12-15 — W50 weekly weaving, closed Dec07–Dec13
+
+The Dec07 guarded projection, Dec10 configured-system comparison and Dec13 full cost denominator require a joint comparison identity: admitted task members, harness/configuration, permitted projection domain, budget and terminal classifier. Counterexample: equal model names and success-only mean cost conceal different opportunities and failure costs. These are compatible obligations, not a proved composition theorem.
+
+Actual documentary review: Dec15; logical W50 is Dec07–13 inclusive. Dec14–15 sections remain intact as later context, excluded from W50 production credit. Existing owning-container sections were reviewed in place; zero detached wrappers migrated or deleted. Four bilingual pairs are four mappings, not eight independent sources. Source publication, local review, upstream tests and local contract tests remain distinct. No new source registration, canonical Claim or Verified Core admission.
+
+CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.

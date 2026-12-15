@@ -1653,3 +1653,12 @@ Problem: reducing current authority does not remove information already read. Th
 Architecture mapping: DESIGN_CANDIDATE. Separate active grants from retained information labels; expiry must not reset the latter. A released private-read grant can leave private content in context. A library-card analogy: returning the card does not erase what was read.
 
 Cross-container question: Memory retention and Collaboration forwarding can violate session disposal assumptions; no combined theorem is established. Evidence: PAPER_ONLY. Implementation and tests: NOT_EXECUTED. Formula is a source rule, not repository code. No registry admission or Verified Core promotion.
+
+
+## 2026-12-15 — W50 weekly weaving, closed Dec07–Dec13
+
+The Dec07 persistence/effect distinction, Dec08 execution attestation, Dec10 marker projection and Dec11 history-sensitive privilege ceiling jointly require separate invocation membership, current grants and receiver-side effect receipts. None implies another. Counterexample: a retained execution marker survives revocation while a historical effect receipt remains true; neither authorizes a fresh effect.
+
+Actual documentary review: Dec15; logical W50 is Dec07–13 inclusive. Dec14–15 sections remain intact as later context, excluded from W50 production credit. Existing owning-container sections were reviewed in place; zero detached wrappers migrated or deleted. Four bilingual pairs are four mappings, not eight independent sources. Source publication, local review, upstream tests and local contract tests remain distinct. No new source registration, canonical Claim or Verified Core admission.
+
+CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.

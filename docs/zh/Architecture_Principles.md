@@ -2177,3 +2177,12 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 **初学者类比与复验**：在同一组已保留彩票中增加票，不会移走原中奖票；整组换掉则是另一个实验. 后续固定配对任务并回放共享尝试前缀，再单独测量改变策略的运行、总成本与终态. 本轮没有运行该 Agent 基准
 
 **五轴状态**：Claim: PROPOSED；Evidence: E4_PREPRINT 加明确初等推导；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提 Agent 评价系统 NOT_TESTED. 不晋升 Verified Core、不新增来源ID、不记运行复现或普遍性能保证
+
+
+## 2026-12-15 — W50 周度编织，闭合归属期12-07至12-13
+
+12-07 的有条件投影、12-10 的已配置系统比较、12-13 的完整成本分母要求联合比较身份：准入任务成员、harness与配置、允许投影域、预算及终态分类. 反例：相同模型名与仅成功任务平均成本会掩盖机会集合和失败成本差异. 这是兼容的义务，不是已证明的组合定理.
+
+实际文档复核为12-15，逻辑W50为12-07至12-13. 保留12-14与12-15后续段落，但不计入W50产出. 既有归属容器段落原位复核，未迁移或删除独立包装文件. 四组双语是四个映射，不是八个独立来源. 来源发表、本地审阅、上游测试与本地合同测试分别记账；不新增来源登记、规范Claim或Verified Core准入.
+
+CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.

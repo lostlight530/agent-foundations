@@ -1654,3 +1654,12 @@ System Container: Tool System. Producer: Codex. Checked: 2026-12-11 00:45:13 UTC
 架构映射 DESIGN_CANDIDATE：活动授权与信息标签分开，过期不重置后者，私有读取权限收回后内容仍可能留在上下文，如归还借书证不抹去已读知识.
 
 跨容器问题：Memory 保留与 Collaboration 转发可能破坏会话销毁假设，尚无组合定理，证据 PAPER_ONLY，实现和测试 NOT_EXECUTED，公式不是仓库源码，不进入 Registry 或 Verified Core.
+
+
+## 2026-12-15 — W50 周度编织，闭合归属期12-07至12-13
+
+12-07 的持久化与效果区分、12-08 的执行见证、12-10 的标记投影、12-11 的历史敏感权限上限共同要求分别保留调用成员、当前授权与接收方效果回执. 三者不能互相推出. 反例：撤权后执行标记和历史效果回执仍存在，但均不授权新效果.
+
+实际文档复核为12-15，逻辑W50为12-07至12-13. 保留12-14与12-15后续段落，但不计入W50产出. 既有归属容器段落原位复核，未迁移或删除独立包装文件. 四组双语是四个映射，不是八个独立来源. 来源发表、本地审阅、上游测试与本地合同测试分别记账；不新增来源登记、规范Claim或Verified Core准入.
+
+CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.
