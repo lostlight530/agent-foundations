@@ -2010,3 +2010,12 @@ The paper models stored events and generated knowledge separately. Query coverag
 Design mapping: keep storage, generated support and answer correctness as different receipts. Counterexample: two events jointly answer a query although neither alone does; singleton coverage misses this synergy. Tool execution, collaboration and architecture adoption do not follow.
 
 Claim: PROPOSED; Evidence: E4_PREPRINT; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED. PAPER_ONLY, not Verified Core admission. Retest requires explicit generator, query distribution and independent correctness evaluator. No paper/runtime reproduction executed.
+
+
+## 2026-12-15 — W50 weekly weaving, closed Dec07–Dec13
+
+The Dec07 guarded-membership discussion, Dec10 import/recovery distinction and Dec12 generation-assumption discussion constrain different relations: projected membership, restored operational state and population coverage. Preserve all three; a readable imported transcript cannot certify either a recovered session or representative task coverage. Counterexample: identical text with a different generation process and absent operation history.
+
+Actual documentary review: Dec15; logical W50 is Dec07–13 inclusive. Dec14–15 sections remain intact as later context, excluded from W50 production credit. Existing owning-container sections were reviewed in place; zero detached wrappers migrated or deleted. Four bilingual pairs are four mappings, not eight independent sources. Source publication, local review, upstream tests and local contract tests remain distinct. No new source registration, canonical Claim or Verified Core admission.
+
+CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.
