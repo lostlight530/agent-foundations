@@ -26,6 +26,14 @@ Current containers may mix old and new dated chunks; their current blob is not a
 No external actor independence, hidden scheduler completion or independent Human Review is inferred
 No new Special/Stage is claimed without its own trigger and execution evidence
 
+## 2026-12-15 maintenance readback: register delta
+
+At maintenance baseline `d22ee7f21a004cd10e48ff61b10f63600d6037fd`, joined the numbered A1 and A2 entries on repository-relative path and re-read each linked Git object. A1: 50 paths; A2: 51 paths. Shared: 50, all equal by blob; removed: 0; changed shared blobs: 0. Of 1 A2-only paths, one is the accepted A1 review dependency (PR #558); 0 are December 15 production records admitted by the wider window.
+
+There is no additional December 15 production object in this A1 → A2 register difference. Only the accepted A1 dependency is added to the register. The native documentation woven into existing bilingual containers is not a second A2 addition, an implementation mapping, or Verified Core admission.
+
+This is a later structural readback of the two registers, not a replay of the original review. It does not change the original cutoff, scientific disposition, run status, or corpus denominator.
+
 ## Unified per-file source/evidence/relationship register
 ### 1. FOUNDATION/EVIDENCE.md
 - Fixed source: https://github.com/lostlight530/agent-foundations/blob/c5ddb5ef7c1764543707522ba200ae80570bb705/FOUNDATION/EVIDENCE.md
