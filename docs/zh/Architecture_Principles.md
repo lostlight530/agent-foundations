@@ -2186,3 +2186,13 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 实际文档复核为12-15，逻辑W50为12-07至12-13. 保留12-14与12-15后续段落，但不计入W50产出. 既有归属容器段落原位复核，未迁移或删除独立包装文件. 四组双语是四个映射，不是八个独立来源. 来源发表、本地审阅、上游测试与本地合同测试分别记账；不新增来源登记、规范Claim或Verified Core准入.
 
 CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.
+
+## 2026-12-16 — 未决结果约束固定任务总体的评分
+
+**身份与来源**：AF-ARCH-20261216-PENDING-BOUNDS；Architecture Principles；维护者授权的原生研究替代执行，Asia/Shanghai。重读 [Kapoor 等，arXiv:2407.01502v1 §2](https://arxiv.org/html/2407.01502v1)。成本受控评估提供动机，不包含下述推导；同源重读不新增来源身份
+
+**形式增量**：在具名截止时点冻结 N>0 个任务，已核验成功 s 个、已核验非成功 f 个、未决 u 个，N=s+f+u。固定已知标签并假设每项未决最终是二元结果；若未决中最终成功 k 个，总体评分为 (s+k)/N，落在 [s/N,(s+u)/N]。无额外假设时两端均可达到。例：N=10、s=4、f=1、u=5，只看已解决任务为 4/5，总体终局范围为 [4/10,9/10]。把五项未决都视为失败得到的是下界，不是已观测的终局分数
+
+**核验与范围**：本地穷举 N=1..12、s、u 与 k=0..u 的 1,819 组组合，两端分别由 k=0 和 k=u 达到。保留任务 ID、截止时点、终态证据和纠正历史，比较时对齐总体及时间范围。已知标签修订或任务总体变化时，此冻结账本的推导不再适用。本轮未运行 Agent 基准
+
+**五轴状态**：CLAIM=PROPOSED；EVIDENCE=E4_PREPRINT 加有界原创算术；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；Agent 系统 VALIDATION=NOT_TESTED。不晋升 Verified Core

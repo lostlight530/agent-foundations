@@ -2168,3 +2168,13 @@ The Dec07 guarded projection, Dec10 configured-system comparison and Dec13 full 
 Actual documentary review: Dec15; logical W50 is Dec07–13 inclusive. Dec14–15 sections remain intact as later context, excluded from W50 production credit. Existing owning-container sections were reviewed in place; zero detached wrappers migrated or deleted. Four bilingual pairs are four mappings, not eight independent sources. Source publication, local review, upstream tests and local contract tests remain distinct. No new source registration, canonical Claim or Verified Core admission.
 
 CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.
+
+## 2026-12-16 — Pending outcomes bound a fixed-roster score
+
+**Identity and source.** AF-ARCH-20261216-PENDING-BOUNDS; Architecture Principles; maintainer-requested Native substitute, Asia/Shanghai. Re-read [Kapoor et al., arXiv:2407.01502v1 §2](https://arxiv.org/html/2407.01502v1). Its cost-controlled evaluation motivates the question but does not supply this derivation. This is not a new source identity.
+
+**Formal increment.** Freeze a roster of N>0 tasks at a named cutoff. Let s be verified successes, f verified non-successes, and u unresolved, with N=s+f+u. Hold known labels fixed and assume each unresolved task eventually has a binary outcome. For k eventual successes among the unresolved tasks, the fixed-roster score is (s+k)/N, bounded by [s/N,(s+u)/N]. Both endpoints are attainable without further assumptions. For N=10, s=4, f=1, u=5, the resolved-only score is 4/5 while the eventual roster score is bounded by [4/10,9/10]. Counting every pending task as a failure gives a lower endpoint, not an observed final score.
+
+**Check and scope.** Exhaustive local arithmetic checked 1,819 combinations of N=1..12, s, u and k=0..u. Endpoints occur at k=0 and k=u. Preserve task IDs, cutoff, terminal evidence and correction history; compare aligned rosters and reporting horizons. A revised known label or a changed roster invalidates this frozen-ledger calculation. No agent benchmark was run.
+
+**Five-axis state.** CLAIM=PROPOSED; EVIDENCE=E4_PREPRINT plus bounded original arithmetic; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; Agent system VALIDATION=NOT_TESTED. No Verified Core promotion.
