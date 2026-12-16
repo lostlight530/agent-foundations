@@ -232,3 +232,18 @@
 
 ## Acceptance boundary
 Measure original A2 additions, merge and retention independently. This structural review is not a replay of source experiments or historical scheduler execution.
+
+## Later same-day Native reconciliation — 2026-12-16
+
+The maintainer identifies this as a temporary cloud-stage AS_OF cut, not an execution failure. This is a subsequent documentary review after original A2 #562 merged, not evidence that its earlier AS_OF cut already included later Native production. Original A1/A2 additions, delivery and cutoff are unchanged. The inherited register above remains frozen at its stated revision; the following delta extends current coverage without backdating original execution.
+
+Reconciliation base main: `c5090b1479c24e9aed2c150e7f329c23cce29cf1`
+
+| Later owner | Original Native PR | Final Git blob at reconciliation base | Disposition |
+| --- | --- | --- | --- |
+| [docs/en/Architecture_Principles.md](https://github.com/lostlight530/agent-foundations/blob/c5090b1479c24e9aed2c150e7f329c23cce29cf1/docs/en/Architecture_Principles.md) | #563 | `a166af2eb3af8e20becc812005ed36ca3c4d3240` | EXISTING_OWNER_UPDATED |
+| [docs/zh/Architecture_Principles.md](https://github.com/lostlight530/agent-foundations/blob/c5090b1479c24e9aed2c150e7f329c23cce29cf1/docs/zh/Architecture_Principles.md) | #563 | `459b306d12e823cd7d95e0b73524fc8bd0935808` | EXISTING_OWNER_UPDATED |
+
+Existing English/Chinese architecture owners gain one fixed-roster pending-outcome bound; arithmetic is original bounded derivation motivated by, not attributed to, Kapoor et al. The stated 1,819 cases are finite arithmetic, not an agent benchmark. IMPLEMENTATION=NOT_IMPLEMENTED and system VALIDATION=NOT_TESTED remain unchanged.
+
+Source bodies, original PR final heads and configured check results were reread separately. Git retention and structural checks do not establish external truth. W50 and D14 remain their prior closed-window reviews; W51 and December remain OPEN. Any punctuation-only successor changes blob identity but not these scientific boundaries.
