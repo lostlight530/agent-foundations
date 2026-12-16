@@ -1663,3 +1663,16 @@ System Container: Tool System. Producer: Codex. Checked: 2026-12-11 00:45:13 UTC
 实际文档复核为12-15，逻辑W50为12-07至12-13. 保留12-14与12-15后续段落，但不计入W50产出. 既有归属容器段落原位复核，未迁移或删除独立包装文件. 四组双语是四个映射，不是八个独立来源. 来源发表、本地审阅、上游测试与本地合同测试分别记账；不新增来源登记、规范Claim或Verified Core准入.
 
 CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.
+
+## 2026-12-17 Native Daily — 保守参数不等于完整风险保证
+
+System Container: Tool System. Claim ID: TL-20261217-STABILITY. Producer: Codex / GPT_NATIVE
+来源：Drew Prinster, Clara Fannjiang, Ji Won Park, Kyunghyun Cho, Anqi Liu, Suchi Saria, Samuel Stanton, [Conformal Policy Control](https://arxiv.org/html/2603.02196v4), v4, revised2026-08-19; originally submitted2026-03-02. Sections4.1/4.2 read Dec17; not a new publication
+
+定理4.2依赖损失函数可交换、有界损失、安全端点、K-Lipschitz损失与epsilon替换一个样本稳定性，结论为 E[L(new,lambda_hat)] <= alpha + K*epsilon. 非单调损失下，仅有参数不小于oracle不足以推出alpha有效性. 策略构造另在支持集假设下裁剪似然比并重新归一化
+
+映射：工具风险标签需携带校准总体、所选行动策略、损失定义与稳定性义务. 低局部散度或摄入拒绝均不证明达到风险预算
+反例：校准中平均更保守的参数，仍可能由不稳定选择规则选中窄损失峰. Memory复用、Collaboration分布变化与Architecture停止均需分别核验假设，不宣称组合定理
+初学者类比：安全旋钮调大，仍需校准与敏感性前提成立
+CLAIM=PROPOSED; EVIDENCE=PAPER_ONLY; MAPPING=DESIGN_CANDIDATE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED
+未复现论文实验，不进入来源注册或Verified Core. 中英文是一项映射，不是独立复验. 复验需要明确总体、损失、稳定性实测与固定策略. W51与十二月OPEN

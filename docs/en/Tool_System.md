@@ -1662,3 +1662,16 @@ The Dec07 persistence/effect distinction, Dec08 execution attestation, Dec10 mar
 Actual documentary review: Dec15; logical W50 is Dec07–13 inclusive. Dec14–15 sections remain intact as later context, excluded from W50 production credit. Existing owning-container sections were reviewed in place; zero detached wrappers migrated or deleted. Four bilingual pairs are four mappings, not eight independent sources. Source publication, local review, upstream tests and local contract tests remain distinct. No new source registration, canonical Claim or Verified Core admission.
 
 CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed agent-system obligations. BOUNDED_WEEKLY_WEAVING_COMPLETED / OPEN_EMPIRICAL_GAPS. December remains OPEN. Documentary validation does not certify scientific validity.
+
+## 2026-12-17 Native Daily — A conservative parameter is not a complete risk guarantee
+
+System Container: Tool System. Claim ID: TL-20261217-STABILITY. Producer: Codex / GPT_NATIVE
+Source: Drew Prinster, Clara Fannjiang, Ji Won Park, Kyunghyun Cho, Anqi Liu, Suchi Saria, Samuel Stanton, [Conformal Policy Control](https://arxiv.org/html/2603.02196v4), v4, revised2026-08-19; originally submitted2026-03-02. Sections4.1/4.2 read Dec17; not a new publication
+
+Theorem4.2 assumes exchangeable loss functions, bounded loss, a safe endpoint, K-Lipschitz loss and epsilon replace-one stability; its bound is E[L(new,lambda_hat)] <= alpha + K*epsilon. A parameter beyond the oracle alone does not establish alpha-validity for arbitrary nonmonotone losses. The policy construction separately clips likelihood ratios and renormalizes under support assumptions
+
+Mapping: keep the calibration population, selected action policy, loss definition and stability obligation with any proposed tool-risk label. This is not proof that a low local divergence or an admission rejection meets a risk budget
+Counterexample: a parameter that is safer on average in calibration can select a narrow loss spike under an unstable selection rule. Memory reuse, Collaboration distribution shifts and Architecture stopping each need a separate assumption check; no combined theorem is asserted
+Beginner analogy: a larger safety dial is useful only if the calibration and sensitivity assumptions remain valid
+CLAIM=PROPOSED; EVIDENCE=PAPER_ONLY; MAPPING=DESIGN_CANDIDATE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED
+No paper experiments, source registry or Verified Core admission. EN/ZH one mapping, not independent replication. Retest requires explicit population/loss, measured stability and a pinned policy. W51/December OPEN
