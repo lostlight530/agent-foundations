@@ -2044,10 +2044,10 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 
 ## 2026-12-18 Native Daily — 历史可回溯，不等于指令仍然生效
 
-**身份与来源**：MEM-20261218-SCOPE-AT-CUTOFF，Memory System，Relay 按维护者委托替代执行，逻辑日期 Asia/Shanghai。于 2026-12-18 读取 [Vibe v3.2.4 固定修订的 ADR 0006](https://github.com/mistralai/mistral-vibe/blob/c4b1c91aad74874eee7e2d8f19b75ad73b7d9f60/docs/adr/0006-local-sessions.md#L5-L25)，区分保留的会话记录、压缩后替换的上下文和运行恢复状态。[会话存储](https://github.com/mistralai/mistral-vibe/blob/c4b1c91aad74874eee7e2d8f19b75ad73b7d9f60/vibe/app_server/_session_data_store.py#L279-L313)每次写入追加一行，同一个工具调用可多次写入；两者都不能证明 Vibe 会让普通任务指令自动失效。以下是设计映射，不新增规范来源登记
+**身份与来源**：MEM-20261218-SCOPE-AT-CUTOFF，Memory System，Relay 按维护者委托替代执行，逻辑日期 Asia/Shanghai.于 2026-12-18 读取 [Vibe v3.2.4 固定修订的 ADR 0006](https://github.com/mistralai/mistral-vibe/blob/c4b1c91aad74874eee7e2d8f19b75ad73b7d9f60/docs/adr/0006-local-sessions.md#L5-L25)，区分保留的会话记录、压缩后替换的上下文和运行恢复状态.[会话存储](https://github.com/mistralai/mistral-vibe/blob/c4b1c91aad74874eee7e2d8f19b75ad73b7d9f60/vibe/app_server/_session_data_store.py#L279-L313)每次写入追加一行，同一个工具调用可多次写入；两者都不能证明 Vibe 会让普通任务指令自动失效.以下是设计映射，不新增规范来源登记
 
-**形式观察**：在组装上下文的截点 c 冻结有序事件前缀。任务指令只有在该前缀已出现、来源权威获准、(project_id, task_id) 与目标完整匹配且前缀没有该任务对的终态事件时才适用。后续结束事件不回写较早截点的适用性；复用任务 ID 不产生跨项目授权。全局和项目规则保留各自作用域
+**形式观察**：在组装上下文的截点 c 冻结有序事件前缀.任务指令只有在该前缀已出现、来源权威获准、(project_id, task_id) 与目标完整匹配且前缀没有该任务对的终态事件时才适用.后续结束事件不回写较早截点的适用性；复用任务 ID 不产生跨项目授权.全局和项目规则保留各自作用域
 
-**实测与边界**：02:42:19.549–02:42:19.572 UTC，通过 CPython 3.12.16 穷举项目匹配、任务匹配、终态与否、终态位于截点内外、来源权威获准与否，共 32 组。另做六项断言：混合全局/项目/任务规则、关闭后排除、未关闭时切换任务、跨项目复用 ID、保留历史记录，以及不筛选的基线仍纳入过期规则。测试覆盖规则选择，不覆盖最终模型请求、模型遵循、恢复或摘要中的旧指令。后续复验应检查压缩后的实际序列化请求
+**实测与边界**：02:42:19.549–02:42:19.572 UTC，通过 CPython 3.12.16 穷举项目匹配、任务匹配、终态与否、终态位于截点内外、来源权威获准与否，共 32 组.另做六项断言：混合全局/项目/任务规则、关闭后排除、未关闭时切换任务、跨项目复用 ID、保留历史记录，以及不筛选的基线仍纳入过期规则.测试覆盖规则选择，不覆盖最终模型请求、模型遵循、恢复或摘要中的旧指令.后续复验应检查压缩后的实际序列化请求
 
-CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；Agent 系统 VALIDATION=NOT_TESTED。未复现上游、未新增规范 Claim 或晋升 Verified Core，W51 与十二月保持开放，中英文是一项结果
+CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；Agent 系统 VALIDATION=NOT_TESTED.未复现上游、未新增规范 Claim 或晋升 Verified Core，W51 与十二月保持开放，中英文是一项结果
