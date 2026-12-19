@@ -145,3 +145,14 @@ Dec19 EN/ZH Collaboration pair supersedes no Dec18 Memory result. The authorized
 Register: 61 path identities; 55 unchanged against prior snapshots; 6 newly read current paths. No missing predecessor register paths.
 
 No assertion of site deployment, independent third-party acceptance, retrospective run completion, or December closure.
+
+## Readback clarification — section-level evidence in mutable owners
+
+The original cutoff, custody register and PR receipts above stay fixed. Whole-file blob identity establishes custody; it does not establish execution or substantive rereview of every date printed elsewhere in that file. The following links pin the exact sections available in the original A2 source tree, not the wording of later corrections. EN/ZH are paired renderings, not independent confirmations.
+
+| Logical date | English section | 中文章节 | Evidence and acceptance boundary |
+|---|---|---|---|
+| Dec18 | [EN](https://github.com/lostlight530/agent-foundations/blob/2ebaf4970546255d0a87a052d1b1848514fcbdaf/docs/en/Memory_System.md#L2023-L2031) | [ZH](https://github.com/lostlight530/agent-foundations/blob/2ebaf4970546255d0a87a052d1b1848514fcbdaf/docs/zh/Memory_System.md#L2045-L2053) | 32 constructed scope-selection cases plus six assertions, no model request or deployed enforcement verified |
+| Dec19 | [EN](https://github.com/lostlight530/agent-foundations/blob/2ebaf4970546255d0a87a052d1b1848514fcbdaf/docs/en/Collaboration_System.md#L3417-L3425) | [ZH](https://github.com/lostlight530/agent-foundations/blob/2ebaf4970546255d0a87a052d1b1848514fcbdaf/docs/zh/Collaboration_System.md#L3264-L3272) | 24 constructed admission cases, not execution, external effect or agent deployment |
+
+The pinned SDK reference recommends version-aware recovery when approvals may remain pending; it does not require every checkpoint to have a version-aware restore path. The local decision table models a bounded no-replay default while destination effect is indeterminate, not all SDK recovery options.

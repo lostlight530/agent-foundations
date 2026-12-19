@@ -3263,7 +3263,7 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 
 ## 2026-12-19 原生 Daily｜检查点可读不等于获准重放
 
-**身份与来源**｜COL-20261219-REPLAY-ADMISSION；Relay／维护者授权的原生替代执行；Asia/Shanghai；[固定版本 OpenAI Agents SDK 指南](https://github.com/openai/openai-agents-python/blob/838fd6d3b7f1c8b0b27c40284f9a816235376d15/docs/human_in_the_loop.md#recovering-after-a-crash)，12 月 19 日读取，将目标端结果对账与批准分开，待处理任务章节另要求考虑恢复版本兼容性；这是文档证据，不是直接运行 SDK 的实验
+**身份与来源**｜COL-20261219-REPLAY-ADMISSION；Relay／维护者授权的原生替代执行；Asia/Shanghai；[固定版本 OpenAI Agents SDK 指南](https://github.com/openai/openai-agents-python/blob/838fd6d3b7f1c8b0b27c40284f9a816235376d15/docs/human_in_the_loop.md#recovering-after-a-crash)，12 月 19 日读取，将目标端结果对账与批准分开，[待处理任务章节](https://github.com/openai/openai-agents-python/blob/838fd6d3b7f1c8b0b27c40284f9a816235376d15/docs/human_in_the_loop.md#versioning-pending-tasks)另建议在批准可能长期待定时保留版本标记并路由到兼容的恢复路径；这是文档证据，不是直接运行 SDK 的实验
 
 **设计映射**｜检查点兼容性、当前人类授权和权威效果状态分别判定；效果已确认时对账，不重放；效果不明时停止自动重放；权威无效果意味着旧尝试未生效且不能再生效；仅当版本兼容、授权与动作匹配且未撤销时，才具备新尝试资格，不代表已经执行；本模型不覆盖目标端有效幂等这一替代路径
 
