@@ -1,0 +1,153 @@
+# Independent A2 — agent-foundations — 2026-12-20
+
+## Identity and original A1 gate
+
+- Logical Asia/Shanghai interval: December 1–20 inclusive. Dec20 remains partial; December and W51 not settled
+- Actual A2 readback UTC: 2026-12-20T02:08:23.448703+00:00; fresh pinned main `8bcfb4add96287c866acfb5b4a892331c10ea2c0`
+- [Original A1 #578](https://github.com/lostlight530/agent-foundations/pull/578) merged 2026-12-20T02:07:44Z; original final head `1df4755645d43137d547268700ec45b11c4fcc0f`, merge `8bcfb4add96287c866acfb5b4a892331c10ea2c0`, final GitHub additions 177
+- [Canonical A1](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-20-a1-source-content-review.md) read from fresh main at `494d136ded3d556d77ad1f0ef322205131af4662`, matching the merged result; gate preceded A2
+- [Owning contract](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/FOUNDATION/independent-gpt/README.md) `ceabdd651b1213766e0d39c1c430a535380ccc68`; scope Foundation, Independent A2, not Native/periodic final or successor repair
+- 63 unique paths: 35 exact inheritance, 28 fresh source reads
+
+## Month-to-date relationship decisions
+
+- **STRENGTHENED** — The Dec19 authorized-recovery predicate separates current grant and authority-side effect. Today adds fresh attempt identity: a handle can refer to the existing run and establish no new start or effect
+- **CHANGED** — The same numeric enum value represents different actions in running-conflict and closed-reuse families. Require enum ownership and effective Run ID before treating an identifier as a control receipt
+- **UNCHANGED** — One bilingual chunk, two document owners. Documentary enum extraction is not installed SDK, Temporal deployment, physical effect, permission or validator proof of semantics
+- **SECTION_PIN** — [docs/en/Collaboration_System.md, line 3430](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/Collaboration_System.md#L3430) links the common bilingual chunk without counting it twice
+- **SECTION_PIN** — [docs/zh/Collaboration_System.md, line 3277](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/Collaboration_System.md#L3277) links the common bilingual chunk without counting it twice
+
+## Exact-path evidence register
+
+- [`FOUNDATION/EVIDENCE.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/FOUNDATION/EVIDENCE.md) · `4327e2cb864c7e26814ca04441b251c5f99d62ff`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`FOUNDATION/INDEX.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/FOUNDATION/INDEX.md) · `6790ff4caed4efe405932341303af32a59ca6b93`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`FOUNDATION/MAINTENANCE.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/FOUNDATION/MAINTENANCE.md) · `bcd17d7774ddda1113ff7273424f9f6eee909fa2`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`FOUNDATION/PROVENANCE.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/FOUNDATION/PROVENANCE.md) · `7623df6a8f55635799ee955372a966eace957a27`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`FOUNDATION/independent-gpt/README.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/FOUNDATION/independent-gpt/README.md) · `ceabdd651b1213766e0d39c1c430a535380ccc68`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`README.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/README.md) · `b490b68ff6a722fafdf8d322354652ec44a3d8e7`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`docs/en/Architecture_Principles.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/Architecture_Principles.md) · `a166af2eb3af8e20becc812005ed36ca3c4d3240`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/en/Collaboration_System.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/Collaboration_System.md) · `03a96fb7cbc1effd0166b7c0a257424816da9342`
+  - CURRENT_DAY_INPUT — Read original Day20 source and attach scoped relations below; local control/documentary result, not deployment
+- [`docs/en/Memory_System.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/Memory_System.md) · `1403891b3ed9bd544f7fba21363f71a0feade423`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/en/Monthly_Blueprint_Current.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/Monthly_Blueprint_Current.md) · `0479110bebd13579bd41c8ff1a36b0ffc3b43205`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/en/README.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/README.md) · `0d2055dabee796da078c52c5687d031a3a188ae1`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/en/TAPE_2026-09-10_CORRECTION.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/TAPE_2026-09-10_CORRECTION.md) · `676758aad5b4ed0445aa5d70f3406828c2cc639b`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/en/Tool_System.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/en/Tool_System.md) · `acd9ddfb003f1dd0877703671f6af0165fa41b4b`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/monthly/2026-11-strategic-blueprint.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/monthly/2026-11-strategic-blueprint.md) · `810145688a7284c6d182dd75301e1eeedcacac8b`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`docs/zh/Architecture_Principles.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/Architecture_Principles.md) · `f3058611e80647d2273c6dc74bdfd9cae803ada0`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`docs/zh/Collaboration_System.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/Collaboration_System.md) · `cdeaff719f605688a86288500748fb6d5ddf6fca`
+  - CURRENT_DAY_INPUT — Read original Day20 source and attach scoped relations below; local control/documentary result, not deployment
+- [`docs/zh/Memory_System.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/Memory_System.md) · `e30d56d1b44667a1d236168d5931abb3a1696827`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`docs/zh/Monthly_Blueprint_Current.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/Monthly_Blueprint_Current.md) · `c45e21ca41e6e8381d29ec090a46eb957aeb865d`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`docs/zh/README.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/README.md) · `e1a673022fdf56c745e64bca915e44181bb375ff`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`docs/zh/TAPE_2026-09-10_CORRECTION.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/TAPE_2026-09-10_CORRECTION.md) · `6c6158bae3921373623cd46438f7abffee4874db`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`docs/zh/Tool_System.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/docs/zh/Tool_System.md) · `760e37ee05a68a01a31f2e3d407b1768490fa961`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md) · `3f591f82d76d9d60313cb3e30fe177852b5c6c9f`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-01-a2-month-start-relations-preview.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-01-a2-month-start-relations-preview.md) · `ce6b54a67b293dfbffa2f1ffaaed11964161ec0b`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-02-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-02-a1-source-content-review.md) · `1fd55845edec3b3e7580cf5be37040587279abef`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-02-a2-month-relations-preview.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-02-a2-month-relations-preview.md) · `081ed44b7435a254ddb1eba8e9983715106934f5`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-03-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-03-a1-source-content-review.md) · `e5ba4aac6462d022dc92857fe89054fca41107d2`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-03-a2-month-relations.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-03-a2-month-relations.md) · `d173cdfbca3760eb1a25f1566b1c7ef340f6f5fd`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-04-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-04-a1-source-content-review.md) · `9034817c426393e21ea5e054c4ad448a01005f7f`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-04-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-04-a2-month-content-review.md) · `1609b661ee5accabf82e097a6a7e88407c7998ba`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-05-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-05-a1-source-content-review.md) · `29a0f22e9f3fdc983b3e9f8fff37a2c6a335548a`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-05-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-05-a2-month-content-review.md) · `88ac232d5a80aa9998f567c888c717d74a76a521`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-06-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-06-a1-source-content-review.md) · `5b8268bf2dd82383505a477c4a37339cfc95a2bf`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-06-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-06-a2-month-content-review.md) · `19762294873f6270f19d6885c3f632f45151049d`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-07-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-07-a1-source-content-review.md) · `63bac04a8b69fe69fc9e57b126f7fff638cc8beb`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-07-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-07-a2-month-content-review.md) · `e63d58ed2b7867b297fd7f506f591024c82b2449`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-07-d7-periodic-as-of.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-07-d7-periodic-as-of.md) · `f1e19fe0480bf63fb1519086ebebf6a2f1152723`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-08-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-08-a1-source-content-review.md) · `3b697b5fd827d90574168100ed026e5ad7082e75`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-08-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-08-a2-month-content-review.md) · `3c9045b09138da73e46bd8bad3e08338066503bc`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-09-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-09-a1-source-content-review.md) · `ec1f967d3905932fd08beeeb3a36604dc0f79ab8`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-09-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-09-a2-month-content-review.md) · `a674f7809253fae552398bd42e1a5f2cee6ce903`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-10-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-10-a1-source-content-review.md) · `38b408c64fd45348880ad3c0cf87f0ab7f2f8b28`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-10-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-10-a2-month-content-review.md) · `93e066fe3634ae95b784b0f2c7ff1410778b5d77`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-10-d10-periodic-as-of.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-10-d10-periodic-as-of.md) · `bbc7d304b899f11edd84bfcc1eff46a2c4a46982`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-11-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-11-a1-source-content-review.md) · `1f99521a3afe46a69dfbaefb38fca1bc66da5df7`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-11-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-11-a2-month-content-review.md) · `4975273afe5ceb2ed5a9b60ed46dc33fd740b8a1`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-12-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-12-a1-source-content-review.md) · `340d21d5bde650cf005a3ec01aa90e7b76654280`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-12-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-12-a2-month-content-review.md) · `3963a06614fbae48fa1160754dfaf005d89e14ac`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-13-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-13-a1-source-content-review.md) · `073c1499617de161615fd0a313f9dd40a9e19f09`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-13-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-13-a2-month-content-review.md) · `522c9cc2ae68f3c42fedee5f77a6bb4d001478e9`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-14-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-14-a1-source-content-review.md) · `17d4c768f68937bda1140da5e9e3e6dae8505950`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-14-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-14-a2-month-content-review.md) · `5e80c058a3c7226c1a49a66cc511e8c08f06abc0`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-15-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-15-a1-source-content-review.md) · `191ff5b0449567c6ab99a007c9252e3b5e8be977`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-15-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-15-a2-month-content-review.md) · `bc5f4e48ee65877ae147a701a233a12d17bece04`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-15-d14-dec01-14-pattern-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-15-d14-dec01-14-pattern-review.md) · `77a5c394a09f9ea402d55fb8bd777f1a390ff116`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-16-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-16-a1-source-content-review.md) · `322117b50e8b8a8ac8fe49f2f65cd25153a5d6b2`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-16-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-16-a2-month-content-review.md) · `d0e3bbf52b9ebc2feeedb54db0b19bcaf3430f68`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-17-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-17-a1-source-content-review.md) · `60909824696f5c60b8e653a43bb378f8bd00a94b`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-17-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-17-a2-month-content-review.md) · `826b5cc1d3fb5f6afb8cbd2dd504fe2f7b9b940e`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-18-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-18-a1-source-content-review.md) · `083cf79db17b0b82f7f20cffef869802500548ca`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-18-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-18-a2-month-content-review.md) · `fe2453530c5dc421d1ef3b40628329f14168979e`
+  - CURRENT_CONTEXT — Current source or successor artifact read; scope bounded by its role, not a promoted finding
+- [`historical-audits/2026-12/2026-12-19-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-19-a1-source-content-review.md) · `a3b577e82f4c48b4d00890d856b14151236e13be`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-19-a2-month-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-19-a2-month-content-review.md) · `2da9cfdf25a98932cc0570ed6494c90a283aa49f`
+  - INHERITED — Exact predecessor identity, original bounds retained; no new review/event credited
+- [`historical-audits/2026-12/2026-12-20-a1-source-content-review.md`](https://github.com/lostlight530/agent-foundations/blob/8bcfb4add96287c866acfb5b4a892331c10ea2c0/historical-audits/2026-12/2026-12-20-a1-source-content-review.md) · `494d136ded3d556d77ad1f0ef322205131af4662`
+  - DEPENDENCY_VERIFIED — Original A1 file byte identity matched fresh main and its actual merge before this A2 began
+
+## Validation and limitations
+
+- Earlier pinned checks: documentary validator and 14 contract tests on the separate A1 read; Native packet describes pinned schema extraction only. Their status is retained at original environment and revision; this A2 does not rerun them
+- This A2 independently reread the exact A1 blob, refreshed current source identities, and reconciled month relationships. Original A2 CI, merge and latest-main retention are separate future verification gates
+- No independent third-party certification, production adoption, new external execution, W51 settlement, D30, or natural-month final asserted
