@@ -3423,3 +3423,14 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 **Executed control.** A local Python decision table covered 24 combinations: 8 reconcile existing, 8 stop unknown, 4 route to compatible code, 3 reauthorize, 1 eligible but not executed. An invariant checked the exact eligibility predicate across all 24 rows. No real SDK, model call, worker migration, external effect or race test. Counterexample: a compatible state and old approval do not resolve an uncertain destination effect
 
 CLAIM=PROPOSED; EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED at deployed system level. English and Chinese carry one result, not two. No Verified Core promotion or period closure
+
+
+## 2026-12-20 Native Daily candidate — A workflow handle is not evidence of a new run
+
+**Identity and source.** COL-20261220-START-IDENTITY; Relay documentary candidate, Asia/Shanghai. Temporal upstream API contributor source, [pinned workflow enum definitions](https://github.com/temporalio/api/blob/8e0453c3a17693d7abb78853c3ccccf0c632e782/temporal/api/enums/v1/workflow.proto), commit dated 2026-04-30T20:31:27Z; blob `a9ac3fc3340cbc28004287cff6ade1262d4b1509`. Inspected source enums and comments on Dec 20; this pin is not a claim about a particular deployed Server version.
+
+**Observed distinction.** Closed predecessor reuse and a conflict with a running predecessor have separate enums. For a running conflict, `USE_EXISTING` returns the existing handle without a new start; `TERMINATE_EXISTING` precedes a new start. The older reuse enum's terminate-if-running value is annotated deprecated; the pinned comment gives a replacement across both enums and a Server version boundary.
+
+**Local control and mapping.** At 2026-12-20T01:28:56.810290Z a local extraction checked the four named values: closed reject=3, running use-existing=2, running terminate-existing=3, deprecated reuse terminate-if-running=4. Equal number 3 across enum families does not mean equal action. Retain the enum family, effective ID/Run ID, prior state, and a destination receipt before claiming a new attempt. Counterexample: a returned workflow handle with unchanged run identity establishes neither a new attempt nor a fresh effect. This complements the Dec19 recovery gate rather than adding a vendor-specific permission rule.
+
+CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for agent behavior. No Temporal runtime, authorization exercise, new source registration, Verified Core promotion or final period closure. English/Chinese are one research chunk.
