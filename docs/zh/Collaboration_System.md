@@ -3274,10 +3274,10 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIG
 
 ## 2026-12-20 原生 Daily 候选｜拿到工作流句柄不等于启动新运行
 
-**来源与身份**：COL-20261220-START-IDENTITY，Relay 文档研究候选，Asia/Shanghai。查阅 Temporal API 上游贡献者的[固定版本枚举定义](https://github.com/temporalio/api/blob/8e0453c3a17693d7abb78853c3ccccf0c632e782/temporal/api/enums/v1/workflow.proto)，提交时间 2026-04-30T20:31:27Z，blob `a9ac3fc3340cbc28004287cff6ade1262d4b1509`。12 月 20 日实读枚举和注释，并未观察任何部署版本
+**来源与身份**：COL-20261220-START-IDENTITY，Relay 文档研究候选，Asia/Shanghai. 查阅 Temporal API 上游贡献者的[固定版本枚举定义](https://github.com/temporalio/api/blob/8e0453c3a17693d7abb78853c3ccccf0c632e782/temporal/api/enums/v1/workflow.proto)，提交时间 2026-04-30T20:31:27Z，blob `a9ac3fc3340cbc28004287cff6ade1262d4b1509`. 12 月 20 日实读枚举和注释，并未观察任何部署版本
 
-**实际差异**：已关闭的旧运行涉及 ID 重用，仍运行的旧实例涉及 ID 冲突，两者使用不同枚举。针对运行中的冲突，`USE_EXISTING` 返回既有句柄，不新建运行；`TERMINATE_EXISTING` 先结束旧运行再启动新运行。旧重用枚举的 terminate-if-running 标明弃用，注释明确替代组合和 Server 版本边界
+**实际差异**：已关闭的旧运行涉及 ID 重用，仍运行的旧实例涉及 ID 冲突，两者使用不同枚举. 针对运行中的冲突，`USE_EXISTING` 返回既有句柄，不新建运行；`TERMINATE_EXISTING` 先结束旧运行再启动新运行. 旧重用枚举的 terminate-if-running 标明弃用，注释明确替代组合和 Server 版本边界
 
-**本地核查及映射**：2026-12-20T01:28:56.810290Z 完成四项值提取：关闭后拒绝重用=3、运行中复用=2、运行中终止旧实例=3、已弃用重用枚举值=4。相同数字 3 不代表两个枚举家族的动作相同。要声称新运行，应分别保留实际枚举家族、ID/Run ID、先前状态与目标端回执。反例是返回句柄且运行身份不变，此时既不能证明发起新尝试，也不能证明新副作用。这是对 19 日恢复闸门的补充，而非新增厂商授权规则
+**本地核查及映射**：2026-12-20T01:28:56.810290Z 完成四项值提取：关闭后拒绝重用=3、运行中复用=2、运行中终止旧实例=3、已弃用重用枚举值=4. 相同数字 3 不代表两个枚举家族的动作相同. 要声称新运行，应分别保留实际枚举家族、ID/Run ID、先前状态与目标端回执. 反例是返回句柄且运行身份不变，此时既不能证明发起新尝试，也不能证明新副作用. 这是对 19 日恢复闸门的补充，而非新增厂商授权规则
 
-CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED，后者指智能体实际行为。未运行 Temporal、未演练授权，未新增来源登记、未升格 Verified Core、未封周封月。双语记录为同一研究单元
+CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED，后者指智能体实际行为. 未运行 Temporal、未演练授权，未新增来源登记、未升格 Verified Core、未封周封月. 双语记录为同一研究单元
