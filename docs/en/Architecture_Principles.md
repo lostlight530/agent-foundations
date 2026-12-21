@@ -2178,3 +2178,13 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 **Check and scope.** Exhaustive local arithmetic checked 1,819 combinations of N=1..12, s, u and k=0..u. Endpoints occur at k=0 and k=u. Preserve task IDs, cutoff, terminal evidence and correction history; compare aligned rosters and reporting horizons. A revised known label or a changed roster invalidates this frozen-ledger calculation. No agent benchmark was run.
 
 **Five-axis state.** CLAIM=PROPOSED; EVIDENCE=E4_PREPRINT plus bounded original arithmetic; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; Agent system VALIDATION=NOT_TESTED. No Verified Core promotion.
+
+## 2026-12-21 — W51 weekly weaving, closed December 14–20
+
+Calendar coverage: seven dated inputs across four domains, with English/Chinese handled as paired versions. Review pin: `0108aa5d34354fe92584a067f4c65b336a7c5506`. December stays `MONTH_OPEN`; this study adds no benchmark run or verification of deployed capability.
+
+**Inherited dates and source.** Dec14–16 share the versioned Kapoor et al. evaluation source; this is one source lineage, not three independent corroborations. The objects differ: selected task roster, coupled attempt sequence, unresolved outcomes at a fixed cutoff.
+
+**Relations.** Before averaging, freeze roster and selection criteria. Monotonicity as attempts are added is valid only for the nested, coupled attempt sequence in the dated proof, not an arbitrary replan. For unresolved outcomes report the fixed-denominator interval and preserve unknown rather than silently dropping pending tasks. These reasoning steps are compatible because each fixes a different part of the experiment; they don't jointly establish empirical budget improvements.
+
+[Chinese counterpart](../zh/Architecture_Principles.md)
