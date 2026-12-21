@@ -3444,3 +3444,13 @@ CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL; MAPPING
 **Mapping and limit.** Evidence class: formal constructed counterexample with a local witness; no new peer-reviewed source, deployed transport, runtime change or acceptance. Mapping: reports and agreement are valid evidence about the observed messages, not necessarily the sink. A verifier needs a trustworthy readback of the named destination and action identity, or a receipt whose producer and coverage have been established independently. No automatic promotion of the owning claim, implementation or validation status follows.
 
 [Chinese counterpart](../zh/Collaboration_System.md)
+
+## 2026-12-21 — W51 weekly weaving, closed December 14–20
+
+Calendar coverage: seven dated inputs across four domains, with English/Chinese handled as paired versions. Review pin: `0108aa5d34354fe92584a067f4c65b336a7c5506`. December stays `MONTH_OPEN`; this study adds no benchmark run or verification of deployed capability.
+
+**Inherited dates and sources.** Dec19's pinned OpenAI Agents SDK guide informs documentary distinctions among restoration, human admission and reconciliation. Dec20's fixed Temporal enum source separates returning a handle from a new run. The suppliers address different propositions, so they are complementary sources rather than two reproductions.
+
+**Relations.** At a recovery decision retain restore compatibility, current grant, correct run identity, and authoritative effect state independently. A consistent checkpoint does not authorize replay; a returned handle does not prove a new attempt. Reconcile an observed effect rather than assuming an exception or identifier mismatch means failure. Do not infer local deployment, protocol correctness or verified convergence from these references.
+
+[Chinese counterpart](../zh/Collaboration_System.md)
