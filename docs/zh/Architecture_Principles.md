@@ -2055,11 +2055,11 @@ W49 and December remain OPEN. Documentary checks do not establish scientific cor
 
 ### 同日云端补强 — 可观察历史的区分性反例
 
-ARCH-20261205-CONTEXT-POLICY 的补充，ChatGPT cloud reviewer，2026-12-05；保留原始研究身份及五轴状态。
+ARCH-20261205-CONTEXT-POLICY 的补充，ChatGPT cloud reviewer，2026-12-05；保留原始研究身份及五轴状态. 
 
-[固定 ADK 复制补丁](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241) 分离实际逐项策略、外层解析策略和显式字段归属。因此保持关系必须明确哪些量保持不变；有意覆盖策略不属于身份保持复制失败。[恢复补丁](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6) 在重复输入判断中兼容缺失 invocation ID，而后续锚点候选在当前 ID 存在时按 invocation 过滤。兼容处理不能代替来源证明或普遍因果身份保证。
+[固定 ADK 复制补丁](https://github.com/google/adk-python/commit/b454d287d4695307b3584bbc8361eb686f157241) 分离实际逐项策略、外层解析策略和显式字段归属. 因此保持关系必须明确哪些量保持不变；有意覆盖策略不属于身份保持复制失败. [恢复补丁](https://github.com/google/adk-python/commit/b207369167d22d59c8c4e4f5b355335959e1fbf6) 在重复输入判断中兼容缺失 invocation ID，而后续锚点候选在当前 ID 存在时按 invocation 过滤. 兼容处理不能代替来源证明或普遍因果身份保证. 
 
-候选观测向量：(invocation, branch, scope, item policy, explicit/default provenance, authorized effect identity, externally observable operation history)。相同序列化 bytes 或摘要不足以证明在该观测向量下等价。
+候选观测向量：(invocation, branch, scope, item policy, explicit/default provenance, authorized effect identity, externally observable operation history). 相同序列化 bytes 或摘要不足以证明在该观测向量下等价. 
 
 | 区分性控制 | 候选义务 |
 | --- | --- |
@@ -2069,11 +2069,11 @@ ARCH-20261205-CONTEXT-POLICY 的补充，ChatGPT cloud reviewer，2026-12-05；�
 | 有意策略覆盖 | 记录合同改变，而不是等价 |
 | 效果发生后响应丢失 | 独立于本地状态比较权威效果历史 |
 
-这是候选观测关系，不是已证明的精化定理或已实现验证。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED。中英同一补充，不构成独立佐证；不晋升 canonical Claim 或 Verified Core。
+这是候选观测关系，不是已证明的精化定理或已实现验证. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. 中英同一补充，不构成独立佐证；不晋升 canonical Claim 或 Verified Core. 
 
 ### 五日关系补强
 
-Dec03 预分配约束、Dec04 权限/效果分离与 Dec05 观测向量分别约束不同转换；Dec01 恢复历史、Dec02 精确决定/默认值源于 Memory，不补造早期 Architecture 执行。候选精化关系除复制状态的观测向量外，还应明确拒绝前资源消耗及当前效果授权。反例：保持序列化上下文及最终拒绝，却在拒绝前分配全部资源；另一实现保持本地诊断，却重复远端效果。这是不同失效类。五日文献/源码序列不证明普遍等价或组合定理，不新增实现或验证声明。
+Dec03 预分配约束、Dec04 权限/效果分离与 Dec05 观测向量分别约束不同转换；Dec01 恢复历史、Dec02 精确决定/默认值源于 Memory，不补造早期 Architecture 执行. 候选精化关系除复制状态的观测向量外，还应明确拒绝前资源消耗及当前效果授权. 反例：保持序列化上下文及最终拒绝，却在拒绝前分配全部资源；另一实现保持本地诊断，却重复远端效果. 这是不同失效类. 五日文献/源码序列不证明普遍等价或组合定理，不新增实现或验证声明. 
 
 ## Dec06 探索映射 — 工作目录、隔离与权限仍是独立命题
 
@@ -2126,29 +2126,29 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 <a id="2026-12-10-evidence-boundary"></a>
 ## 2026-12-10 非定时研究维护｜比较已配置系统，而不是模型名
 
-**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/ARCHITECTURE.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/ARCHITECTURE.md#2026-12-10-evidence-boundary). 中英文为同一证据解释，不计周期交付或独立复验
 
-**观察**：alpha.6 发布说明记录，新 harness 不再默认限制十次模型调用，Classic 路径仍保留十次默认值；发布还支持按智能体指定提供方。这是上游记录的配置变化，不是能力、成本或收敛性的测量
+**观察**：alpha.6 发布说明记录，新 harness 不再默认限制十次模型调用，Classic 路径仍保留十次默认值；发布还支持按智能体指定提供方. 这是上游记录的配置变化，不是能力、成本或收敛性的测量
 
-**对照方法**：固定模型比较时，也要固定 SDK／harness 与入口、解析后的提供方与模型、实际预算和计数规则、终止条件、任务输入、工具策略及评估器版本；预算耗尽单独记录，不并入任务失败。不同入口若以不同方式统计调用或交接，就分组报告，不合并分数
+**对照方法**：固定模型比较时，也要固定 SDK／harness 与入口、解析后的提供方与模型、实际预算和计数规则、终止条件、任务输入、工具策略及评估器版本；预算耗尽单独记录，不并入任务失败. 不同入口若以不同方式统计调用或交接，就分组报告，不合并分数
 
-**反例与复验**：即使用同一模型，十次调用时终止的运行与第十一次才完成的运行也可能得到不同评价。这是构造的对照，不是实跑结果。若要归因于 harness，需以相同预算与固定评估器复跑，并排除工具策略变化；不能推成未测运行的定理
+**反例与复验**：即使用同一模型，十次调用时终止的运行与第十一次才完成的运行也可能得到不同评价. 这是构造的对照，不是实跑结果. 若要归因于 harness，需以相同预算与固定评估器复跑，并排除工具策略变化；不能推成未测运行的定理
 
-**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY. 没有运行上游，也不纳入 Verified Core
 
 ## 2026-12-13 — Agent 成本评估要保留完整任务分母
 
 **研究身份**：AF-ARCH-20261213-COST-DENOMINATOR；Relay / GPT Native；逻辑日期采用 Asia/Shanghai；2026-12-13 查阅，非当日新发表论文；撰写基线为 `80b9fc6c49cf105fa62d2396199a2d92447c084c`
 
-**一手来源**：Sayash Kapoor、Benedikt Stroebl、Zachary S. Siegel、Nitya Nadgir 与 Arvind Narayanan，*AI Agents That Matter*，arXiv:2407.01502v1，2024-07-01 17:48:14 UTC 提交（[版本及作者](https://arxiv.org/abs/2407.01502v1)、[全文第 2、3、5 节](https://arxiv.org/html/2407.01502v1)）。作者采用纳入成本的比较，区分固定优化支出与推理支出，并提出留出集应与泛化声明匹配；这些是论文的建议和报告的研究，不是本次复现结果
+**一手来源**：Sayash Kapoor、Benedikt Stroebl、Zachary S. Siegel、Nitya Nadgir 与 Arvind Narayanan，*AI Agents That Matter*，arXiv:2407.01502v1，2024-07-01 17:48:14 UTC 提交（[版本及作者](https://arxiv.org/abs/2407.01502v1)、[全文第 2、3、5 节](https://arxiv.org/html/2407.01502v1)）. 作者采用纳入成本的比较，区分固定优化支出与推理支出，并提出留出集应与泛化声明匹配；这些是论文的建议和报告的研究，不是本次复现结果
 
-**设计映射**：对一套固定留出任务，分别保留准入任务 ID 与预算上限、实际尝试成本（包括重试和失败）、每项任务的最终判定。正确率 = 正确任务数 / 准入任务数；每任务平均实际成本 = 全部尝试总成本 / 准入任务数。只算成功任务的成本可用于诊断，不能替代全分母。比较采用同一版本的预算与价格规则；若看过结果才筛选任务，不应称为固定任务集比较；预算耗尽也不同于任务失败
+**设计映射**：对一套固定留出任务，分别保留准入任务 ID 与预算上限、实际尝试成本（包括重试和失败）、每项任务的最终判定. 正确率 = 正确任务数 / 准入任务数；每任务平均实际成本 = 全部尝试总成本 / 准入任务数. 只算成功任务的成本可用于诊断，不能替代全分母. 比较采用同一版本的预算与价格规则；若看过结果才筛选任务，不应称为固定任务集比较；预算耗尽也不同于任务失败
 
-**已执行的合成反例**：两套策略各纳入四项任务，同为五单位上限，前三项均以一个成本单位答对。第四项中，有界策略耗费一单位后失败停止，重试策略耗尽五单位。确定性 Python 算术核验的 `(正确任务数, 总成本单位, 成功任务平均成本, 预算耗尽任务数)` 分别为 `(3, 4, 1, 0)` 和 `(3, 8, 1, 1)`。同为 3/4 正确、成功任务均耗一单位，仍会掩盖全分母平均成本的两倍差异（每个准入任务 1 对 2 单位）。这是构造反例，不是真实 Agent 成本估计或排名
+**已执行的合成反例**：两套策略各纳入四项任务，同为五单位上限，前三项均以一个成本单位答对. 第四项中，有界策略耗费一单位后失败停止，重试策略耗尽五单位. 确定性 Python 算术核验的 `(正确任务数, 总成本单位, 成功任务平均成本, 预算耗尽任务数)` 分别为 `(3, 4, 1, 0)` 和 `(3, 8, 1, 1)`. 同为 3/4 正确、成功任务均耗一单位，仍会掩盖全分母平均成本的两倍差异（每个准入任务 1 对 2 单位）. 这是构造反例，不是真实 Agent 成本估计或排名
 
 **夹具身份**： `b3ab10754541f0cc3ae51d7212c918e9b0d02b4f4badeb577a6c0fc351fd9a1b`，对以 `bounded`、`retry` 为键的排序紧凑 JSON 计算 SHA-256；每个策略保留有序的 [是否正确, 成本, 终止状态] 三元组，状态为 `complete`、`task_failure`、`budget_exhausted`
 
-**五轴边界**：Claim: PROPOSED；Evidence: E4_PREPRINT 加本地合成算术；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提 Agent 系统 NOT_TESTED。下一步预先固定任务成员、预算记账、终止分类和评估器版本，再进行配对运行，报告完整分母、终止状态和尝试账本。不计为基准或运行时复现、不新增来源登记 ID、不晋升 Verified Core
+**五轴边界**：Claim: PROPOSED；Evidence: E4_PREPRINT 加本地合成算术；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提 Agent 系统 NOT_TESTED. 下一步预先固定任务成员、预算记账、终止分类和评估器版本，再进行配对运行，报告完整分母、终止状态和尝试账本. 不计为基准或运行时复现、不新增来源登记 ID、不晋升 Verified Core
 
 ## 2026-12-14 — 评价比率之前先固定选择身份
 
@@ -2199,10 +2199,10 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 
 ## 2026-12-21 — W51 周度编织，归属期 12 月 14–20 日
 
-四领域合计核对七个日期的输入，中英同行为配对正文。复核基线 `0108aa5d34354fe92584a067f4c65b336a7c5506`。十二月保持 `MONTH_OPEN`，不记新增基准执行与部署能力验证
+四领域合计核对七个日期的输入，中英同行为配对正文. 复核基线 `0108aa5d34354fe92584a067f4c65b336a7c5506`. 十二月保持 `MONTH_OPEN`，不记新增基准执行与部署能力验证
 
-**沿用的日期与来源**：Dec14–16 三个论证共用 Kapoor 等人的固定版本论文，只计一条来源谱系。三个对象分别是选定任务集合、耦合尝试序列、固定截止时间下尚未得到终态的任务
+**沿用的日期与来源**：Dec14–16 三个论证共用 Kapoor 等人的固定版本论文，只计一条来源谱系. 三个对象分别是选定任务集合、耦合尝试序列、固定截止时间下尚未得到终态的任务
 
-**关系结论**：计算平均值之前先冻结集合和筛选规则。只有额外预算保留已有尝试并满足同一耦合顺序时，历史的尝试单调性推理才适用，不外推到任意重规划。待决项在固定分母下给区间，不静默删掉。三个论证锁定的是不同条件，可以并存，但不合成增加预算的实测收益
+**关系结论**：计算平均值之前先冻结集合和筛选规则. 只有额外预算保留已有尝试并满足同一耦合顺序时，历史的尝试单调性推理才适用，不外推到任意重规划. 待决项在固定分母下给区间，不静默删掉. 三个论证锁定的是不同条件，可以并存，但不合成增加预算的实测收益
 
 [英文对应](../en/Architecture_Principles.md)
