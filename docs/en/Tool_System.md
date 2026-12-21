@@ -1675,3 +1675,13 @@ Counterexample: a parameter that is safer on average in calibration can select a
 Beginner analogy: a larger safety dial is useful only if the calibration and sensitivity assumptions remain valid
 CLAIM=PROPOSED; EVIDENCE=PAPER_ONLY; MAPPING=DESIGN_CANDIDATE; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED
 No paper experiments, source registry or Verified Core admission. EN/ZH one mapping, not independent replication. Retest requires explicit population/loss, measured stability and a pinned policy. W51/December OPEN
+
+## 2026-12-21 — W51 weekly weaving, closed December 14–20
+
+Calendar coverage: seven dated inputs across four domains, with English/Chinese handled as paired versions. Review pin: `0108aa5d34354fe92584a067f4c65b336a7c5506`. December stays `MONTH_OPEN`; this study adds no benchmark run or verification of deployed capability.
+
+**Inherited dated source.** Dec17 inspected Conformal Policy Control v4, sections 4.1–4.2. Keep loss definition, exchangeability, boundedness, safe endpoint and replace-one stability with the named bound; a conservative parameter alone is not a substituted proof.
+
+**Relations.** Architecture's Dec14–16 evaluation identities constrain which empirical inputs a proposed tool-risk label may inherit. Collaboration's Dec19 replay admission adds a different operational condition: even a valid scoped risk label does not supply current approval or a destination receipt. None proves a control plane executed. Keep assumption failures, effect uncertainty and implementation separately classified.
+
+[Chinese counterpart](../zh/Tool_System.md)
