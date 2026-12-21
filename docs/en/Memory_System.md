@@ -2029,3 +2029,13 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 **Executed check and limits.** A CPython 3.12.16 fixture began at 02:42:19.549 UTC and ended at 02:42:19.572 UTC. All 32 combinations of project match, task match, terminality, position relative to cutoff and admitted authority passed. Six additional assertions checked scope mixing, terminal exclusion, task switching before closure, cross-project ID reuse, retained history, and an all-rows negative control that admits the expired instruction. This checks selection, not model adherence, whole-request filters, recovery or stale paraphrases in summaries. Retest by inspecting the actual serialized model request after compaction
 
 CLAIM=PROPOSED; EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED at agent-system level. No runtime reproduction, new canonical claim, Verified Core promotion, W51 close, or month closure. English and Chinese are one result
+
+## 2026-12-21 — W51 weekly weaving, closed December 14–20
+
+Calendar coverage: seven dated inputs across four domains, with English/Chinese handled as paired versions. Review pin: `0108aa5d34354fe92584a067f4c65b336a7c5506`. December stays `MONTH_OPEN`; this study adds no benchmark run or verification of deployed capability.
+
+**Inherited date and source.** Dec18 used the fixed Vibe v3.2.4 ADR/store definition for documentary context. Storage projection, reconstructed model context and current authority remain separate. The proposal about task-scoped authority at a cutoff is a design analogy, not a tested Vibe feature.
+
+**Relations.** Connect the Dec18 cut identity with Dec19 replay admission: a readable or retained instruction can be authentic historical evidence and still lack current authorized effect. Compaction or replay can change the presented context without extending scope. This refines the relationship among context, admission and expiry; neither source certifies repository-local memory or authorization enforcement.
+
+[Chinese counterpart](../zh/Memory_System.md)

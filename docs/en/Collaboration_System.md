@@ -3434,3 +3434,23 @@ CLAIM=PROPOSED; EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL; MAPPING=DESIGN_
 **Local control and mapping.** At 2026-12-20T01:28:56.810290Z a local extraction checked the four named values: closed reject=3, running use-existing=2, running terminate-existing=3, deprecated reuse terminate-if-running=4. Equal number 3 across enum families does not mean equal action. Retain the enum family, effective ID/Run ID, prior state, and a destination receipt before claiming a new attempt. Counterexample: a returned workflow handle with unchanged run identity establishes neither a new attempt nor a fresh effect. This complements the Dec19 recovery gate rather than adding a vendor-specific permission rule.
 
 CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for agent behavior. No Temporal runtime, authorization exercise, new source registration, Verified Core promotion or final period closure. English/Chinese are one research chunk.
+
+## 2026-12-21 Native Daily candidate — A complete visible exchange can underdetermine the effect
+
+[Claim owners: AF-COLLAB-003 and AF-COLLAB-006](../../FOUNDATION/COLLABORATION.md). At source revision `0108aa5d34354fe92584a067f4c65b336a7c5506`, compare the Dec20 workflow-handle distinction with the following separate argument. The proposed observer reads all ordered messages in its designated view and the review verdict, but cannot read the target's authoritative state.
+
+**Counterexample.** In both worlds the trace is the same: planner requests X, executor reports receipt x, reviewer agrees. In the first world the authoritative sink contains x, in the second it does not. Since the observation projection is identical, every deterministic rule over that projection must return the same classification for both worlds. A commitment decision from those inputs alone cannot be uniformly correct. In the controlled witness at 2026-12-21T03:22:15.534676Z–03:22:15.538090Z, Python 3.12.16 asserted equality of the trace and inequality of the sink predicate, yielding [1, 0]. The worlds are constructed; this is a countermodel for identification, not an observed deployment failure.
+
+**Mapping and limit.** Evidence class: formal constructed counterexample with a local witness; no new peer-reviewed source, deployed transport, runtime change or acceptance. Mapping: reports and agreement are valid evidence about the observed messages, not necessarily the sink. A verifier needs a trustworthy readback of the named destination and action identity, or a receipt whose producer and coverage have been established independently. No automatic promotion of the owning claim, implementation or validation status follows.
+
+[Chinese counterpart](../zh/Collaboration_System.md)
+
+## 2026-12-21 — W51 weekly weaving, closed December 14–20
+
+Calendar coverage: seven dated inputs across four domains, with English/Chinese handled as paired versions. Review pin: `0108aa5d34354fe92584a067f4c65b336a7c5506`. December stays `MONTH_OPEN`; this study adds no benchmark run or verification of deployed capability.
+
+**Inherited dates and sources.** Dec19's pinned OpenAI Agents SDK guide informs documentary distinctions among restoration, human admission and reconciliation. Dec20's fixed Temporal enum source separates returning a handle from a new run. The suppliers address different propositions, so they are complementary sources rather than two reproductions.
+
+**Relations.** At a recovery decision retain restore compatibility, current grant, correct run identity, and authoritative effect state independently. A consistent checkpoint does not authorize replay; a returned handle does not prove a new attempt. Reconcile an observed effect rather than assuming an exception or identifier mismatch means failure. Do not infer local deployment, protocol correctness or verified convergence from these references.
+
+[Chinese counterpart](../zh/Collaboration_System.md)
