@@ -1939,11 +1939,11 @@ W49 and December remain OPEN. Documentary checks do not establish scientific cor
 
 ### 同日云端补强 — 五日记忆身份约束
 
-ChatGPT cloud reviewer，2026-12-05；MEM-20261205-CONTEXT-POLICY 的补充，不是另一 Native 映射。Dec01 恢复历史、Dec02 精确拒绝/默认值是早期 Memory owning 内容；Dec03 加入资源 incarnation，Dec04 加入认证主体，Dec05 加入 invocation 和分支归属。此前 #508 修补中文映射表达，#512 保留非 canonical 五轴边界。
+ChatGPT cloud reviewer，2026-12-05；MEM-20261205-CONTEXT-POLICY 的补充，不是另一 Native 映射. Dec01 恢复历史、Dec02 精确拒绝/默认值是早期 Memory owning 内容；Dec03 加入资源 incarnation，Dec04 加入认证主体，Dec05 加入 invocation 和分支归属. 此前 #508 修补中文映射表达，#512 保留非 canonical 五轴边界. 
 
-候选恢复记录分别保持原始内容、因果/事件身份、资源世代、精确决定与默认来源、认证作用域、invocation 与分支。反例可以保持 bytes 及历史拒绝，却指向新资源或另一调用；缺失身份应保持未决，不静默归属当前调用。恢复资格不等于新效果许可；当前拒绝不得被默认值覆盖。
+候选恢复记录分别保持原始内容、因果/事件身份、资源世代、精确决定与默认来源、认证作用域、invocation 与分支. 反例可以保持 bytes 及历史拒绝，却指向新资源或另一调用；缺失身份应保持未决，不静默归属当前调用. 恢复资格不等于新效果许可；当前拒绝不得被默认值覆盖. 
 
-待执行控制：逐项改变身份字段且保持文本相同，分别观察恢复资格、精确决定是否保留及实际效果许可。没有宿主运行或持久化证明。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。
+待执行控制：逐项改变身份字段且保持文本相同，分别观察恢复资格、精确决定是否保留及实际效果许可. 没有宿主运行或持久化证明. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射. 
 
 ## Dec06 探索映射 — 历史存储需要区分 null、假值与耗尽
 
@@ -1997,7 +1997,7 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 
 这是 AF-DEC07-MEMORY 与 W49 交接的后续文档澄清，不新增日报身份、来源登记或 SDK 运行
 
-[固定版本的会话持久化变更](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)在比较调用与输出 ID 集合前，核对同一个精确 Agent、原生条目精确类型、原始字段以及各角色内非空且唯一的 ID，已有非零持久化前缀时保留原比较路径。这些只是成员资格优化的前提，不证明时间顺序、跨次运行身份或存储持久性
+[固定版本的会话持久化变更](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)在比较调用与输出 ID 集合前，核对同一个精确 Agent、原生条目精确类型、原始字段以及各角色内非空且唯一的 ID，已有非零持久化前缀时保留原比较路径. 这些只是成员资格优化的前提，不证明时间顺序、跨次运行身份或存储持久性
 
 | 构造对照 | 区别 | 所需检查 |
 | --- | --- | --- |
@@ -2006,20 +2006,20 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 | `(agent-1,a)` 与 `(agent-2,a)` | 局部 ID 相同，归属不同 | 关联前绑定作用域，不能用字符串相等合并主体 |
 | 完整四条记录与切出两条的后缀 | 后缀不等于完整批次 | 保留已持久化前缀的边界，不套用完整批次捷径 |
 
-用确定性 Python 构造输入，核对了以上区别；没有运行 SDK 或存储，原实现和运行时验证状态不变。效果侧回执参见[工具系统补记](Tool_System.md#dec07-follow-up-persistence-and-effect-receipts)
+用确定性 Python 构造输入，核对了以上区别；没有运行 SDK 或存储，原实现和运行时验证状态不变. 效果侧回执参见[工具系统补记](Tool_System.md#dec07-follow-up-persistence-and-effect-receipts)
 
 <a id="2026-12-10-evidence-boundary"></a>
 ## 2026-12-10 非定时研究维护｜可见文本导入不等于状态恢复
 
-**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/MEMORY.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6)（预发布）；[归属声明图谱](../../FOUNDATION/MEMORY.md#2026-12-10-evidence-boundary). 中英文为同一证据解释，不计周期交付或独立复验
 
-**观察**：alpha.6 文档分别描述了从 Classic SQLite 导入可见文本，以及恢复会话时重新绑定提供方与相关策略。迁移文本、恢复有类型的状态、确认当前授权、保留外部效果历史是四种不同的恢复对象
+**观察**：alpha.6 文档分别描述了从 Classic SQLite 导入可见文本，以及恢复会话时重新绑定提供方与相关策略. 迁移文本、恢复有类型的状态、确认当前授权、保留外部效果历史是四种不同的恢复对象
 
-**对照方法**：记录来源会话及版本、实际导入的投影、未纳入的记录类别。先按身份和顺序对比可见记录，再独立核对状态绑定与现有授权；外部效果按权威接收侧核对，不从导入对话里推断，缺回执就保留未知
+**对照方法**：记录来源会话及版本、实际导入的投影、未纳入的记录类别. 先按身份和顺序对比可见记录，再独立核对状态绑定与现有授权；外部效果按权威接收侧核对，不从导入对话里推断，缺回执就保留未知
 
-**反例与复验**：两份相同的迁入文本可能分别对应仍有效或已经撤销的操作，只有新的权限判断才能区分。后续复验须固定 SDK，分别核对导入、重新绑定与效果回读，不重放结果未知的副作用
+**反例与复验**：两份相同的迁入文本可能分别对应仍有效或已经撤销的操作，只有新的权限判断才能区分. 后续复验须固定 SDK，分别核对导入、重新绑定与效果回读，不重放结果未知的副作用
 
-**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY. 没有运行上游，也不纳入 Verified Core
 
 
 ## 2026-12-12 — 覆盖结论需要生成算子的前提
@@ -2054,10 +2054,10 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIG
 
 ## 2026-12-21 — W51 周度编织，归属期 12 月 14–20 日
 
-四领域合计核对七个日期的输入，中英同行为配对正文。复核基线 `0108aa5d34354fe92584a067f4c65b336a7c5506`。十二月保持 `MONTH_OPEN`，不记新增基准执行与部署能力验证
+四领域合计核对七个日期的输入，中英同行为配对正文. 复核基线 `0108aa5d34354fe92584a067f4c65b336a7c5506`. 十二月保持 `MONTH_OPEN`，不记新增基准执行与部署能力验证
 
-**沿用的日期与来源**：Dec18 使用固定 Vibe v3.2.4 ADR 与存储定义作为文档证据，区分留存投影、重建模型上下文和当前权限。固定截止点的任务作用域属于设计类比，不是实测 Vibe 功能
+**沿用的日期与来源**：Dec18 使用固定 Vibe v3.2.4 ADR 与存储定义作为文档证据，区分留存投影、重建模型上下文和当前权限. 固定截止点的任务作用域属于设计类比，不是实测 Vibe 功能
 
-**关系结论**：将 Dec18 的截止点身份与 Dec19 的重放准入对齐。指令可读、真实并留存，不代表仍有有效权限。压缩或重放能改变上下文表示，但不能自然续期或扩大作用域。本结论只澄清上下文、准入和失效间的关系，不认证本仓已实现记忆服务或权限执行
+**关系结论**：将 Dec18 的截止点身份与 Dec19 的重放准入对齐. 指令可读、真实并留存，不代表仍有有效权限. 压缩或重放能改变上下文表示，但不能自然续期或扩大作用域. 本结论只澄清上下文、准入和失效间的关系，不认证本仓已实现记忆服务或权限执行
 
 [英文对应](../en/Memory_System.md)

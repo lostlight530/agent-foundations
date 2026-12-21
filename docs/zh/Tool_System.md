@@ -1499,11 +1499,11 @@ W49 and December remain OPEN. Documentary checks do not establish scientific cor
 
 ### 同日云端补强 — 效果边界处的证据
 
-ChatGPT cloud reviewer，2026-12-05；TOOL-20261205-CONTEXT-POLICY 的补充。Dec03 定界/终态、Dec04 重试身份、Dec05 局部诊断分别约束不同状态转换；Dec01/02 Memory 恢复及决定研究是解释依赖，不计算 Tool 的额外产物。
+ChatGPT cloud reviewer，2026-12-05；TOOL-20261205-CONTEXT-POLICY 的补充. Dec03 定界/终态、Dec04 重试身份、Dec05 局部诊断分别约束不同状态转换；Dec01/02 Memory 恢复及决定研究是解释依赖，不计算 Tool 的额外产物. 
 
-候选效果记录区分请求身份/digest、作用域授权、目标世代、尝试身份、接收端提交、调用方响应和语义后置条件。负控制：发送完全部 bytes 后接收端已提交而响应丢失；若接收端未将去重绑定请求语义，使用新请求身份重试可产生第二效果。另一个控制保持请求 ID 而改变 payload；历史回执不得被接受为新的执行许可。
+候选效果记录区分请求身份/digest、作用域授权、目标世代、尝试身份、接收端提交、调用方响应和语义后置条件. 负控制：发送完全部 bytes 后接收端已提交而响应丢失；若接收端未将去重绑定请求语义，使用新请求身份重试可产生第二效果. 另一个控制保持请求 ID 而改变 payload；历史回执不得被接受为新的执行许可. 
 
-复验需要经授权的受控接收端、精确版本、效果时点决定，以及丢失响应和重复/不匹配请求的权威读回。NOT_EXECUTED；无实现或 Verified Core 晋升。CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射。
+复验需要经授权的受控接收端、精确版本、效果时点决定，以及丢失响应和重复/不匹配请求的权威读回. NOT_EXECUTED；无实现或 Verified Core 晋升. CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED；中英同一映射. 
 
 ## Dec06 探索映射 — 诊断注释不能代替效果结算
 
@@ -1555,7 +1555,7 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 
 ### Dec07 follow-up: persistence and effect receipts
 
-这是 AF-DEC07-TOOLS 的补记，不改变原观察截点。[固定版本的上游测试](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)同时有跨工具批次的有序保存断言，以及工具先执行、自定义比较后报错的反例。后一对照的会话中只有原用户输入，而上游断言记录四次调用。本轮只阅读测试源码，没有运行上游测试
+这是 AF-DEC07-TOOLS 的补记，不改变原观察截点. [固定版本的上游测试](https://github.com/openai/openai-agents-python/commit/a63c6112882b1c6d9bee9a74b057208d6dd10d92)同时有跨工具批次的有序保存断言，以及工具先执行、自定义比较后报错的反例. 后一对照的会话中只有原用户输入，而上游断言记录四次调用. 本轮只阅读测试源码，没有运行上游测试
 
 | 效果侧回执 | 会话侧回执 | 有界判断 |
 | --- | --- | --- |
@@ -1563,7 +1563,7 @@ VALIDATION: NOT_TESTED，源码审查不等于实验复现
 | 未取得 | 保存失败或只剩前缀 | 效果未知，同一会话视图兼容未发送与已完成 |
 | 未取得 | 调用及输出已落盘 | 证明记录存在，外部效果仍需独立取证 |
 
-构造两条轨迹核对了同一落盘前缀无法区分 `not-sent` 与 `completed`。这只是推断边界的反例，不是操作回放、授权或本地实现证据。归属与顺序参见[记忆系统补记](Memory_System.md#dec07-follow-up-scoped-membership-and-history-order)
+构造两条轨迹核对了同一落盘前缀无法区分 `not-sent` 与 `completed`. 这只是推断边界的反例，不是操作回放、授权或本地实现证据. 归属与顺序参见[记忆系统补记](Memory_System.md#dec07-follow-up-scoped-membership-and-history-order)
 
 ### Daily Research Chunk — 2026-12-08 — AF-DEC08-TOOLS / 执行证明与效果时序
 
@@ -1615,7 +1615,7 @@ System Container: Tool System；生产者 Codex / GPT_NATIVE / HUMAN_REQUESTED
 ### 来源与实际提取
 - [Pending-approval inspection](https://github.com/openai/openai-agents-python/commit/2cfb142f25edf88acab0ed29d6d08ec1b102cff7), OpenAI, committed 2026-12-09T22:21:14Z = Dec10 06:21:14 Asia/Shanghai
 - [Conflicting invocation trace errors](https://github.com/openai/openai-agents-python/commit/0b61afb89e726bc9d9e45b6a4d6299d4020a9b6e), OpenAI, committed 2026-12-09T22:28:34Z = Dec10 06:28:34 Asia/Shanghai
-两项来源均于 12 月 10 日按固定提交读取；只检查源码和测试定义，上游测试及已安装 SDK 均未运行（`NOT_EXECUTED`）。两个提交来自同一发布方，不构成独立佐证
+两项来源均于 12 月 10 日按固定提交读取；只检查源码和测试定义，上游测试及已安装 SDK 均未运行（`NOT_EXECUTED`）. 两个提交来自同一发布方，不构成独立佐证
 来源是 OpenAI 官方项目提交 “Let apps identify pending tool approvals that cannot run again”，作者身份沿用固定 Git 提交，不将源码提交冒充新论文或定理；实现快照为 2cfb142f
 实际提取机制是先验证当前待审批对象的归属与调用指纹，再观察 executed 且未 completed 的记录；过期／歧义归属不是普通 None 返回；冲突追踪来源还保留已有错误并重新抛出校验异常
 
@@ -1633,15 +1633,15 @@ Mapping: CONCEPTUAL_MAPPING；Implementation: NOT_ADOPTED；Validation: LOCAL_CO
 <a id="2026-12-10-evidence-boundary"></a>
 ## 2026-12-10 非定时研究维护｜追踪关联不等于效果验收
 
-**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)（版本化的一手发布）；[归属声明图谱](../../FOUNDATION/TOOLS.md#2026-12-10-evidence-boundary)。中英文为同一证据解释，不计周期交付或独立复验
+**研究身份和范围**：截至 2026-12-10 Asia/Shanghai 的按需文献维护；[固定主分支基线](https://github.com/lostlight530/agent-foundations/commit/10d6c76e9787424104ba57bd478ddd9388efe0cb)；[上游发布说明](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)（版本化的一手发布）；[归属声明图谱](../../FOUNDATION/TOOLS.md#2026-12-10-evidence-boundary). 中英文为同一证据解释，不计周期交付或独立复验
 
-**观察**：0.27.0 发布说明记录了 Realtime 工具起止事件的调用 ID，以及追踪处理器主动订阅才获得的 ID；处理器收到不等于共享 span 导出含有该字段。能否关联取决于实际留存且有权限使用的投影，不能只看有没有追踪
+**观察**：0.27.0 发布说明记录了 Realtime 工具起止事件的调用 ID，以及追踪处理器主动订阅才获得的 ID；处理器收到不等于共享 span 导出含有该字段. 能否关联取决于实际留存且有权限使用的投影，不能只看有没有追踪
 
-**对照方法**：调用 ID 与执行归属及运行作用域绑定；投影省略它时保留未关联状态，并把起止事件关联和效果验收分开。变更操作需关联目标代际与预期效果的接收侧回执，否则报告结果未知，不默认安全重试
+**对照方法**：调用 ID 与执行归属及运行作用域绑定；投影省略它时保留未关联状态，并把起止事件关联和效果验收分开. 变更操作需关联目标代际与预期效果的接收侧回执，否则报告结果未知，不默认安全重试
 
-**反例与复验**：两条追踪都能配对而接收端只落地一次效果；反过来，共享导出缺少 ID 也不能证明没有调用。这是对已有 12 月 10 日执行标记分析的来源投影补充，不是新的实验或回执
+**反例与复验**：两条追踪都能配对而接收端只落地一次效果；反过来，共享导出缺少 ID 也不能证明没有调用. 这是对已有 12 月 10 日执行标记分析的来源投影补充，不是新的实验或回执
 
-**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY。没有运行上游，也不纳入 Verified Core
+**证据状态**：Claim: SOURCE_BOUNDED；Evidence: PUBLISHER_RELEASE_NOTES；Mapping: COMPARATOR_ONLY；Implementation: NOT_ADOPTED；Validation: DOCUMENTARY_REVIEW_ONLY. 没有运行上游，也不纳入 Verified Core
 
 
 ## 2026-12-11 Native Daily — 历史敏感的权限上限
@@ -1679,10 +1679,10 @@ CLAIM=PROPOSED; EVIDENCE=PAPER_ONLY; MAPPING=DESIGN_CANDIDATE; IMPLEMENTATION=NO
 
 ## 2026-12-21 — W51 周度编织，归属期 12 月 14–20 日
 
-四领域合计核对七个日期的输入，中英同行为配对正文。复核基线 `0108aa5d34354fe92584a067f4c65b336a7c5506`。十二月保持 `MONTH_OPEN`，不记新增基准执行与部署能力验证
+四领域合计核对七个日期的输入，中英同行为配对正文. 复核基线 `0108aa5d34354fe92584a067f4c65b336a7c5506`. 十二月保持 `MONTH_OPEN`，不记新增基准执行与部署能力验证
 
-**沿用的日期与来源**：Dec17 查阅 Conformal Policy Control v4 第 4.1–4.2 节。保留损失定义、可交换性、有界性、安全端点及替换一项稳定性等前提，不把保守参数等同于完整证明
+**沿用的日期与来源**：Dec17 查阅 Conformal Policy Control v4 第 4.1–4.2 节. 保留损失定义、可交换性、有界性、安全端点及替换一项稳定性等前提，不把保守参数等同于完整证明
 
-**关系结论**：架构域 Dec14–16 的评价对象和样本身份限制工具风险标签可以继承哪些数据。协作域 Dec19 的重放准入是另一层条件，即使某个作用域内的风险标签有效，也不能替代当下授权或目标端回执。不要从中推断控制平面已经执行，把前提不成立、效果不明和实现状态分开
+**关系结论**：架构域 Dec14–16 的评价对象和样本身份限制工具风险标签可以继承哪些数据. 协作域 Dec19 的重放准入是另一层条件，即使某个作用域内的风险标签有效，也不能替代当下授权或目标端回执. 不要从中推断控制平面已经执行，把前提不成立、效果不明和实现状态分开
 
 [英文对应](../en/Tool_System.md)
