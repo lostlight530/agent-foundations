@@ -3454,3 +3454,10 @@ Calendar coverage: seven dated inputs across four domains, with English/Chinese 
 **Relations.** At a recovery decision retain restore compatibility, current grant, correct run identity, and authoritative effect state independently. A consistent checkpoint does not authorize replay; a returned handle does not prove a new attempt. Reconcile an observed effect rather than assuming an exception or identifier mismatch means failure. Do not infer local deployment, protocol correctness or verified convergence from these references.
 
 [Chinese counterpart](../zh/Collaboration_System.md)
+
+
+## 2026-12-22 Native Daily candidate — Agreement does not identify the current authorization epoch
+
+[Claim owners: AF-COLLAB-003, AF-COLLAB-006](../../FOUNDATION/COLLABORATION.md). Source base `5bedda824cbef446dadd6aeeecf817248d194466`, Relay local prospective candidate. Yesterday's countermodel separated transcript and effect; today fix all three messages and the target while varying grant epoch 7 vs 8 against active epoch 8. Both worlds contain planner approve X, executor received X and reviewer agree X. The two explicit methods return `[true,true]` for message-target equality and `[true,false]` for exact epoch binding, asserted in Python 3.12.16 at 2026-12-22T03:57:01.178518+00:00–2026-12-22T03:57:01.178535+00:00. The countermodel isolates stale authorization rather than missing effect receipt. A real system needs authority identity, revocation or expiry, and target binding; the epoch predicate is an encoded premise, not a verified authority.
+
+CLAIM=PROPOSED; EVIDENCE=FORMAL_CONSTRUCTED_COUNTEREXAMPLE_AND_LOCAL_WITNESS; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for real agent behavior. No external effect, actual permissions, new source registration or Verified Core promotion. [Chinese counterpart](../zh/Collaboration_System.md)
