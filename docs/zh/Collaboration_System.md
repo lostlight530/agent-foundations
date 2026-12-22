@@ -3305,6 +3305,6 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL；MAPPI
 
 ## 2026-12-22 原生 Daily 候选｜一致消息无法判定当前授权世代
 
-[规范 Claim：AF-COLLAB-003、AF-COLLAB-006](../../FOUNDATION/COLLABORATION.md)，固定基线 `5bedda824cbef446dadd6aeeecf817248d194466`，Relay 前瞻本地候选。昨日区分可见对话和外部效果，今天固定三条消息和目标 X，变化授权世代 7 与 8，当前世代均为 8。两世界均保留 planner approve X、executor received X、reviewer agree X。仅判断消息目标相等的路径输出 `[true,true]`；匹配授权世代的路径输出 `[true,false]`，CPython 3.12.16 在 2026-12-22T03:57:01.178518+00:00–2026-12-22T03:57:01.178535+00:00 实际断言通过。此反模型区分过期授权而非缺少效果回执。真实系统尚须核验权威、撤销或失效及目标绑定；世代判据是夹具前提而非真实授权。
+[规范 Claim：AF-COLLAB-003、AF-COLLAB-006](../../FOUNDATION/COLLABORATION.md)，固定基线 `5bedda824cbef446dadd6aeeecf817248d194466`，Relay 前瞻本地候选. 昨日区分可见对话和外部效果，今天固定三条消息和目标 X，变化授权世代 7 与 8，当前世代均为 8. 两世界均保留 planner approve X、executor received X、reviewer agree X. 仅判断消息目标相等的路径输出 `[true,true]`；匹配授权世代的路径输出 `[true,false]`，CPython 3.12.16 在 2026-12-22T03:57:01.178518+00:00–2026-12-22T03:57:01.178535+00:00 实际断言通过. 此反模型区分过期授权而非缺少效果回执. 真实系统尚须核验权威、撤销或失效及目标绑定；世代判据是夹具前提而非真实授权. 
 
-CLAIM=PROPOSED；EVIDENCE=FORMAL_CONSTRUCTED_COUNTEREXAMPLE_AND_LOCAL_WITNESS；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED，指真实 Agent 行为。不宣称外部效果、真实权限、新增来源登记或 Verified Core 晋升。[英文对应](../en/Collaboration_System.md)
+CLAIM=PROPOSED；EVIDENCE=FORMAL_CONSTRUCTED_COUNTEREXAMPLE_AND_LOCAL_WITNESS；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED，指真实 Agent 行为. 不宣称外部效果、真实权限、新增来源登记或 Verified Core 晋升. [英文对应](../en/Collaboration_System.md)
