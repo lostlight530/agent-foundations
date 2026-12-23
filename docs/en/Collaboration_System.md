@@ -3461,3 +3461,49 @@ Calendar coverage: seven dated inputs across four domains, with English/Chinese 
 [Claim owners: AF-COLLAB-003, AF-COLLAB-006](../../FOUNDATION/COLLABORATION.md). Source base `5bedda824cbef446dadd6aeeecf817248d194466`, Relay local prospective candidate. Yesterday's countermodel separated transcript and effect; today fix all three messages and the target while varying grant epoch 7 vs 8 against active epoch 8. Both worlds contain planner approve X, executor received X and reviewer agree X. The two explicit methods return `[true,true]` for message-target equality and `[true,false]` for exact epoch binding, asserted in Python 3.12.16 at 2026-12-22T03:57:01.178518+00:00–2026-12-22T03:57:01.178535+00:00. The countermodel isolates stale authorization rather than missing effect receipt. A real system needs authority identity, revocation or expiry, and target binding; the epoch predicate is an encoded premise, not a verified authority.
 
 CLAIM=PROPOSED; EVIDENCE=FORMAL_CONSTRUCTED_COUNTEREXAMPLE_AND_LOCAL_WITNESS; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for real agent behavior. No external effect, actual permissions, new source registration or Verified Core promotion. [Chinese counterpart](../zh/Collaboration_System.md)
+
+## 2026-12-23 Native Daily candidate | Continuation closure is not historical erasure
+
+**Identity and question** — COL-20261223-PAIR-CLOSURE; GPT Native prospective documentary research; Asia/Shanghai; authoring base `86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f`; [owning Claim contexts AF-COLLAB-003/004/005](../../FOUNDATION/COLLABORATION.md)
+
+Can a handoff projection preserve every selected item yet be inadmissible for continuation, and can repairing the projection preserve the original historical evidence? Unlike Dec21's indistinguishable transcript/effect worlds and Dec22's authorization-epoch countermodel, today's variable is the closure of an ordered dependency pair under a projection, not external effect occurrence or permission renewal
+
+**Pinned source observation** — OpenAI Agents SDK for Python [PR #6950](https://github.com/openai/openai-agents-python/pull/6950), author seratch, merged 2026-12-22T13:30:16Z, candidate `b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f`, merge `d518626445100047f77616743c2a4943ec6ab3d7`; inspected 2026-12-23 the actual diff and pinned [result conversion](https://github.com/openai/openai-agents-python/blob/b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f/src/agents/result.py#L345-L375) (blob `70af7043337a559622f461c78c02d7e69d3ea9d2`), [input preparation](https://github.com/openai/openai-agents-python/blob/b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f/src/agents/run_internal/items.py#L250-L425) (blob `8c573b0ebe09eab2fb9c151103b6b80d5cb5f9e0`), and [regression source](https://github.com/openai/openai-agents-python/blob/b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f/tests/test_handoff_history_duplication.py#L700-L750) (blob `9be639d3a697e3b129e38bf1b60395041157cc63`)
+
+A filter retains call and reasoning items while excluding the outputs; runner-generated history is pruned before the destination model, and the fix invokes pruning for normalized replay too; the regression source checks that the default history retains lookup and transfer call/output pairs, whereas the normalized replay sends only start/done; caller-supplied input and pending async resume follow separate contracts; the PR author's test/API assertions are source reports, not our replay or independent vendor verification; all these views represent one publisher lineage
+
+**Falsifiable constructed control** — In a finite reference model let historical ordered H contain exactly four items: call(lookup), output(lookup), call(transfer), output(transfer), with unique IDs and all pairs already settled; for every 4-bit filter mask m, select its entries in original order; proposed continuation N retains selected entries only when both endpoints of the same pair were selected; H remains immutable
+
+Hypothesis: all 16 projected histories are syntactically pair-closed without further normalization
+
+CPython 3.12.16 executed the exhaustive mask test 2026-12-23T04:19:51.804820Z–04:19:51.804987Z, exit 0, with an implementation-level count-membership check asserting both closure and exactly twice the number of intact pairs
+
+Raw closure was 4/16, so the hypothesis is false; derived closure was 16/16 in this deliberately finite model
+
+Raw closure masks 0000, 0011, 1100, 1111; rejected masks 0001, 0010, 0100, 0101, 0110, 0111, 1000, 1001, 1010, 1011, 1101, 1110
+
+In mask order 0000–1111 the derived item counts were [0,0,0,2,0,0,0,2,0,0,0,2,2,2,2,4]; the original H still contains four items
+
+Reproduction recipe: enumerate all Boolean 4-tuples; form a set of selected call IDs and output IDs; retain entries in their intersection; compare the resulting list against the per-pair membership and length criteria above
+
+**Attack the reference predicate** — The finite model assumes globally unique pair IDs and settled outputs; it is not universal
+
+A second executed control 04:19:55.784271Z–04:19:55.784347Z, exit 0, compared unscoped call/output multiset equality against exactly one ordered call then output for each (producer scope, call ID); the four explicit fixtures were matched [(call,A,x),(output,A,x)], cross_scope [(call,A,x),(output,B,x)], duplicate [(call,A,x),(call,A,x),(output,A,x),(output,A,x)], reversed [(output,A,x),(call,A,x)]
+
+Raw outputs (weak, scoped) were matched=(true,true), cross_scope=(true,false), duplicate=(true,false), reversed=(true,false); thus equality of counts or strings is insufficient under relaxed assumptions
+
+A legitimate pending asynchronous call is a converse counterexample to universal removal: a separately admitted pending-state contract may require it to survive; the scoped predicate still cannot certify genuine effect or authority; the symmetric deletion rule is our constructed comparator rather than a reconstruction of the SDK, whose output-side cleanup is conditional on output pruning indexes and which handles reasoning, program, hosted shell and anonymous search cases outside this model
+
+**Research increment and retest** — Preserve three explicitly typed objects: original history H (custody), delivered context P(H) (observation), and eligible continuation N(P(H)) (protocol-bound input)
+
+Log per-item identity, producer/invocation scope, role, ordering, pair membership, exclusion reason and applicable pending-state policy; do not turn omission into proof an action never occurred; this extends Dec03 dependency cut, Dec05 per-item policy, Dec07 namespace joins and Dec10 received context with a closure obligation; it does not retrospectively validate them
+
+Retest in exact pinned SDK and API contract using complete, orphaned, mismatched, duplicated and pending cases, publish actual traces and compare default versus normalized history and sink state independently
+
+No external SDK/API/model execution or source-author regression re-execution in this control
+
+CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_IMPLEMENTATION_AND_CONSTRUCTED_CONTROL (non-canonical Daily evidence description, not an admission of an E0 or E1 claim); MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for actual Agent behavior
+
+English and Chinese are one research identity; no new Sxx, canonical Claim, Verified Core promotion or December closure
+
+[Chinese counterpart](../zh/Collaboration_System.md)

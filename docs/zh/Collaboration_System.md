@@ -3308,3 +3308,47 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SCHEMA_PLUS_DOCUMENTARY_CONTROL；MAPPI
 [规范 Claim：AF-COLLAB-003、AF-COLLAB-006](../../FOUNDATION/COLLABORATION.md)，固定基线 `5bedda824cbef446dadd6aeeecf817248d194466`，Relay 前瞻本地候选. 昨日区分可见对话和外部效果，今天固定三条消息和目标 X，变化授权世代 7 与 8，当前世代均为 8. 两世界均保留 planner approve X、executor received X、reviewer agree X. 仅判断消息目标相等的路径输出 `[true,true]`；匹配授权世代的路径输出 `[true,false]`，CPython 3.12.16 在 2026-12-22T03:57:01.178518+00:00–2026-12-22T03:57:01.178535+00:00 实际断言通过. 此反模型区分过期授权而非缺少效果回执. 真实系统尚须核验权威、撤销或失效及目标绑定；世代判据是夹具前提而非真实授权. 
 
 CLAIM=PROPOSED；EVIDENCE=FORMAL_CONSTRUCTED_COUNTEREXAMPLE_AND_LOCAL_WITNESS；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED，指真实 Agent 行为. 不宣称外部效果、真实权限、新增来源登记或 Verified Core 晋升. [英文对应](../en/Collaboration_System.md)
+
+## 2026-12-23 原生 Daily 候选｜续行输入的依赖闭合不等于历史抹除
+
+**身份与问题**｜COL-20261223-PAIR-CLOSURE；GPT Native 前瞻文档科研；Asia/Shanghai；撰写基线 `86e32a93ea47c53e1b4fd8ac6aaf3d5b10b8060f`；[归属 Claim AF-COLLAB-003/004/005](../../FOUNDATION/COLLABORATION.md)
+
+交接投影完整保留其选中的每个条目，是否仍可能不符合续行准入？修复投影能否同时保持原始历史证据？与 Dec21 对话／目标效果不可区分反模型和 Dec22 授权世代反模型不同，本轮改变的是有序依赖对经过投影后的闭合性，不是外部效果发生或重新授权
+
+**固定来源观察**｜OpenAI Agents SDK for Python [PR #6950](https://github.com/openai/openai-agents-python/pull/6950)，作者 seratch，2026-12-22T13:30:16Z 合并，候选 `b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f`，合并 `d518626445100047f77616743c2a4943ec6ab3d7`；2026-12-23 实读差分及固定版本[结果转换](https://github.com/openai/openai-agents-python/blob/b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f/src/agents/result.py#L345-L375)（blob `70af7043337a559622f461c78c02d7e69d3ea9d2`）、[输入准备](https://github.com/openai/openai-agents-python/blob/b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f/src/agents/run_internal/items.py#L250-L425)（blob `8c573b0ebe09eab2fb9c151103b6b80d5cb5f9e0`）与[回归源码](https://github.com/openai/openai-agents-python/blob/b3d48cdd1f0c0a5444ce8ffa04f4f731f7209c0f/tests/test_handoff_history_duplication.py#L700-L750)（blob `9be639d3a697e3b129e38bf1b60395041157cc63`）
+
+过滤器保留调用和推理条目但排除输出；运行器生成的历史在交接目标模型前经过清理，修正使规范化重放也调用清理；回归源码检查默认历史保有 lookup 和 transfer 两组调用／输出，而规范化重放仅含 start/done；调用者输入及待处理异步恢复另有独立契约；PR 作者的测试／API 声明是发布者报告，不是本次重放或独立厂商复核；上述表面同属一条发布者链
+
+**可证伪的构造对照**｜有限参考模型中令有序历史 H 恰有四项：call(lookup)、output(lookup)、call(transfer)、output(transfer)，身份唯一且两对均已结算；枚举全部 4 位掩码 m，按原顺序选择对应项；候选续行 N 只保留两端均被选择的完整依赖对，H 不变
+
+假设：无需额外规范化，全部 16 种投影均符合依赖对闭合
+
+CPython 3.12.16 于 2026-12-23T04:19:51.804820Z–04:19:51.804987Z 实际执行穷举，退出码 0，实现级计数和成员条件同时断言闭合与条目数等于完整对数的两倍
+
+原始投影仅 4/16 闭合，假设被否证；在本有限模型内派生投影 16/16 闭合
+
+原始闭合掩码为 0000、0011、1100、1111；不闭合为 0001、0010、0100、0101、0110、0111、1000、1001、1010、1011、1101、1110
+
+按 0000–1111 顺序，派生项数为 [0,0,0,2,0,0,0,2,0,0,0,2,2,2,2,4]，原始 H 仍为四项
+
+复验方法：遍历 4 元布尔组，分别求已选调用 ID 与输出 ID 集合，按其交集保留条目，再依逐对成员及长度条件对照
+
+**主动攻击参考谓词**｜有限模型前提为 ID 全局唯一且已结算，不具普遍性
+
+第二轮运行 04:19:55.784271Z–04:19:55.784347Z，退出码 0，比较不带命名空间的调用与输出多重集相等，以及每个（生产者作用域、调用 ID）恰有一个调用后接一个输出的判据；四组固定夹具为 matched [(call,A,x),(output,A,x)]、cross_scope [(call,A,x),(output,B,x)]、duplicate [(call,A,x),(call,A,x),(output,A,x),(output,A,x)]、reversed [(output,A,x),(call,A,x)]
+
+原始结果（弱、作用域约束）分别为 matched=(true,true)、cross_scope=(true,false)、duplicate=(true,false)、reversed=(true,false)，说明放宽前提后数量或字符串相等不足以证明闭合
+
+合法待处理异步调用也构成普遍移除的逆向反例，独立准入的待处理契约可能要求保留它；作用域判据仍不能证明真实效果或授权；本对称删除是自建对照，不是 SDK 算法复刻，SDK 输出侧删除受 output pruning indexes 条件约束，且其推理、程序、托管 shell 与匿名搜索等情况不在本模型内
+
+**增量与复验条件**｜分别保留三个有类型对象：原始历史 H（保管）、实际投递 P(H)（观测）、合规续行 N(P(H))（受协议限制的输入）
+
+记录逐项身份、生产者／调用范围、角色、次序、依赖对成员、排除原因及适用的待处理策略，不把遗漏解释为动作从未发生；将 Dec03 依赖切面、Dec05 逐项策略、Dec07 命名空间连接及 Dec10 接收上下文扩展为依赖闭合义务，不回溯验证旧映射
+
+复验须固定 SDK 与 API 契约，用完整、孤立、错配、重复、待处理案例记录真实轨迹，分别核对默认历史、规范化历史和目标端权威状态；本轮未运行外部 SDK、API、模型或重跑来源作者回归
+
+CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_IMPLEMENTATION_AND_CONSTRUCTED_CONTROL（非规范 Daily 证据描述，不构成 E0 或 E1 Claim 准入）；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED 指实际智能体行为
+
+中英文同一研究身份，不新增 Sxx、规范 Claim 或 Verified Core 准入，不关闭十二月
+
+[英文对应](../en/Collaboration_System.md)
