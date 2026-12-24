@@ -3507,3 +3507,26 @@ CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_IMPLEMENTATION_AND_CONSTRUCTED_CONTROL (
 English and Chinese are one research identity; no new Sxx, canonical Claim, Verified Core promotion or December closure
 
 [Chinese counterpart](../zh/Collaboration_System.md)
+
+## 2026-12-24 Native Daily candidate | Recovery decisions require authoritative effect absence
+
+**Identity and question** — COL-20261224-RETRY-ABSENCE; GPT Native prospective documentary research; Asia/Shanghai; authoring base `5cbdf9527c1f90ebe057d0e3981639f10e5b813a`; [owner context](../../FOUNDATION/COLLABORATION.md) and [tool authority boundary](../../FOUNDATION/TOOLS.md). Dec21 distinguished transcript from effect, Dec22 authority epoch, Dec23 continuation closure; today isolate the evidence needed to retry an interrupted non-idempotent operation, independent of message validity or grant validity.
+
+**Source identity and observation** — IETF Standards Track HTTP Semantics [RFC 9110 §9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2), published June 2022, Fielding (ed.), Nottingham (ed.), Reschke (ed.); source viewed on 2026-12-24 as rendered RFC text. The standard distinguishes repeated requests with the same intended effect from non-idempotent retries after communication failures; automatic retry for the latter needs known effective idempotence or detection that the first request was not applied. It explicitly gives version-control recovery by checking the affected revision as an example. No protocol server, API or vendor system was invoked, and HTTP rules do not confer new authorization on an Agent.
+
+**Constructed finite control** — Assume an authorized effect that increments a counter once, the first call response is always lost, and an authoritative read can return present, absent or unknown. Hypothesis: retrying after missing response always yields exactly one effect. Enumerate applied∈{0,1}, read∈{present,absent,unknown}, exclude the contradictory present/0 and absent/1 pairs by the authoritative-read assumption. Baseline counter=applied+1. Guard maps present→accept, absent→retry, unknown→hold; final count=applied+(guard=="retry").
+
+| Initial applied | Read | Blind retry count | Guard decision | Guard count |
+| --- | --- | --- | --- | --- |
+| 0 | absent | 1 | retry | 1 |
+| 0 | unknown | 1 | hold | 0 |
+| 1 | present | 2 | accept | 1 |
+| 1 | unknown | 2 | hold | 1 |
+
+CPython 3.12.16 actual finite enumeration 2026-12-24T04:27:43.196242Z–04:27:43.196277Z, exit 0; asserted guard count≤1 and hold iff read unknown. Blind retry duplicates in 2/4 admitted worlds, so hypothesis false; guarded recovery preserves unresolved states instead of forcing completion. A separately evaluated counterexample with stale-negative read (first applied=1 but observed absent) produces 2 after retry. Thus the guard is conditional on a current authoritative read that distinguishes absence from missing access; this is a finite premise, not an API guarantee. The 4 worlds are modeled inputs, not real-world frequency estimates.
+
+**Increment and retest** — Preserve request identity, intended effect, transport response, authoritative target state and read freshness, re-execution authorization, and resolution disposition independently. A current, scoped effect read may resolve ambiguity; a timeout, denied read or stale snapshot may not. Test using a real controlled server with pre/post-state, injected response loss, fresh/stale reads and duplicate effect counters, only under authorized conditions. No such deployment or remote effect occurred today.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL (Daily observation, not verified-core promotion); MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for actual agent systems. Two translations are one research unit. No new Sxx, canonical claim, or December closure.
+
+[Chinese counterpart](../zh/Collaboration_System.md)
