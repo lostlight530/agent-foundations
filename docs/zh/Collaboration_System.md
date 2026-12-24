@@ -3352,3 +3352,26 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_IMPLEMENTATION_AND_CONSTRUCTED_CONTROL�
 中英文同一研究身份，不新增 Sxx、规范 Claim 或 Verified Core 准入，不关闭十二月
 
 [英文对应](../en/Collaboration_System.md)
+
+## 2026-12-24 原生 Daily 候选｜恢复决策需要权威的效果缺失证据
+
+**身份与问题**｜COL-20261224-RETRY-ABSENCE；GPT Native 前瞻文献研究；Asia/Shanghai；编写基线 `5cbdf9527c1f90ebe057d0e3981639f10e5b813a`；[所属协作声明](../../FOUNDATION/COLLABORATION.md)与[工具权限边界](../../FOUNDATION/TOOLS.md)。12月21日区分记录与效果，22日区分授权时段，23日区分续行输入闭合；今天单独研究中断的非幂等操作重试需要什么证据，不以消息合法或授权有效代替执行事实
+
+**来源身份与观测**｜IETF 标准轨 HTTP Semantics [RFC 9110 §9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-9.2.2)，2022年6月发布，编辑 Fielding、Nottingham、Reschke；2026-12-24 实读 RFC 渲染文本。标准区分重复请求的预期效果一致与通信失败后的非幂等重试，后者自动重试需要已知实际语义幂等或能够检出原操作未生效；标准亦以检查目标版本后恢复版本控制操作为例。未调用协议服务器、API 或供应商系统；HTTP 规则不授予 Agent 新权限
+
+**有限构造对照**｜设已授权效果将计数加一，首次响应均丢失，权威读取可能为 present、absent、unknown。假设响应缺失后盲目重试总能得到恰好一次效果。枚举 applied∈{0,1}、read∈{present,absent,unknown}，基于权威读取假设排除 present/0 与 absent/1 两个矛盾组合；盲重试计数为 applied+1，受控方法 present→accept、absent→retry、unknown→hold，最终计数为 applied+(guard=="retry")
+
+| 首次已应用 | 读取 | 盲重试计数 | 受控决策 | 受控计数 |
+| --- | --- | --- | --- | --- |
+| 0 | absent | 1 | retry | 1 |
+| 0 | unknown | 1 | hold | 0 |
+| 1 | present | 2 | accept | 1 |
+| 1 | unknown | 2 | hold | 1 |
+
+CPython 3.12.16 于 2026-12-24T04:27:43.196242Z–04:27:43.196277Z 实际枚举，退出码0，断言受控计数≤1且仅在 unknown 时保留 hold。四个适格构造世界中盲重试两次产生重复，故假设为假；受控恢复保留未决而非强制完成。另行计算陈旧负面读取反例：已生效1但读到 absent，重试后为2。因此受控判据依赖区分真正缺失与访问缺失的当前权威读取，而非 API 保证；四个世界是模型输入，不是现实频率估计
+
+**科研增量与复验**｜分别保留请求身份、预期效果、传输响应、权威目标状态与读取时效、重新执行授权以及解决状态。当前且范围准确的效果读取可能解决歧义；超时、拒绝读取或陈旧快照不能直接解决。复验需要真实受控服务器、前后状态、注入响应丢失、新鲜及陈旧读取和重复效果计数，仅在授权条件下实施；本次没有部署或远端效果
+
+CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL（Daily 观测，不晋升可验证核心）；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED 指真实 Agent 系统。两种语言对应同一研究单元，不新增 Sxx 或规范 Claim，不封闭十二月
+
+[英文对应](../en/Collaboration_System.md)
