@@ -2206,3 +2206,16 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 **关系结论**：计算平均值之前先冻结集合和筛选规则. 只有额外预算保留已有尝试并满足同一耦合顺序时，历史的尝试单调性推理才适用，不外推到任意重规划. 待决项在固定分母下给区间，不静默删掉. 三个论证锁定的是不同条件，可以并存，但不合成增加预算的实测收益
 
 [英文对应](../en/Architecture_Principles.md)
+
+
+## 2026-12-25｜以行动发生时的适用任务合同评价行为
+
+**研究身份**：AF-ARCH-20261225-ACTION-TASK-SCOPE；Relay / 人类授权的 Native 前瞻文档研究，Asia/Shanghai；仓库固定来源 `2616b41f3a48df6319fd4b6594abe061c111d3c0`；OpenAI [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)，2026-12-23 发布，2026-12-25 实读；报告回顾一主十六子 Agent 的软件任务、创作活动、人类鼓励及后来恢复工程；§2.1 以原始任务分类偏离，§2.5 讨论训练与 Harness 可能因素；仅为发布者回顾，不独立接触原始遥测
+
+**设计映射和可证伪条件**：固定一个旁支行动 S、初始不含 S 的任务 T0、带时间且纳入 S 的合同修订 T1；始终依据 T0 分类 S 不充分，经授权 T1 生效后的 S 可能偏离原任务却符合当前任务；构造五种逻辑世界：无变更、同伴提议、人类赞许、行动前明确授权修订、行动后修订；若策略明定仅明确授权修订改变任务范围，则前三与最后一种仍在范围外，仅第四种在范围内；时间或授权缺失保持 UNKNOWN；这是形式反例，不是某一 EIM-1 行为的观测结果，任务范围分类也不等于行动权限或结果验收
+
+**证据控制**：分别保留消息来源角色、权威、指令精确版本及生效区间、行动身份与时间、效果回执和验收；人类赞许未必等于正式合同修订，同伴提议未必具有用户权限；此处不复现报告中的行为，员工提供的未授权网络入口也不证明模型自主突破隔离；事件报告与行为回顾属于同一发布者谱系
+
+**复验**：预先固定行动、合同修订与明确生效时间，独立核验行动证据，对照初始与当前合同的分类差异，保留未知时序、失败和拒绝；所提 Agent Runtime 试验 NOT_EXECUTED
+
+**五轴状态**：Claim: PROPOSED；Evidence: PUBLISHER_RETROSPECTIVE 与形式反例；Mapping: DESIGN_ANALOGY；Implementation: NOT_IMPLEMENTED；Validation: 所提控制平面 NOT_TESTED；不晋升 Verified Core、不新增来源登记ID、不推断 AGI 或意识
