@@ -1,6 +1,12 @@
 # 月度战略蓝图 — 当前状态
 
-## 当前入口校准 — 2026-12-24 / 十二月 MONTH_OPEN
+## 当前入口校准 — 2026-12-25 / 十二月 MONTH_OPEN
+
+- 本轮实际截点 main `2387138f91c28d58483b9bd7c42494f46d5bffdb`；截至 12 月 25 日，Daily 文档覆盖 25/25 个逻辑日期，最新 Native [#601](https://github.com/lostlight530/agent-foundations/pull/601) 新增一组双语设计映射，来源与运行时实现保持独立
+- 已接受独立 A1 [#600](https://github.com/lostlight530/agent-foundations/pull/600)、[25日来源审阅](../../historical-audits/2026-12/2026-12-25-a1-source-content-review.md)，76 个源对象；[25日 A2 月内关系](../../historical-audits/2026-12/2026-12-25-a2-month-content-review.md) 在截点包含 77 个源对象；A1 先于本日 Native，A2 明确保存实际顺序，其交付另行回读
+- W49–W51 与既有 D7/D10/D14/D20 保留在下方，W52 与十二月 OPEN，D30 和自然月 FINAL NOT_DUE；不推断外部 Runtime、独立复验或 Verified Core 晋升
+
+## 历史入口 — 2026-12-24 / 十二月 MONTH_OPEN
 
 - 2026-12-24T05:08Z 实际校准，北京时间逻辑日期 12 月 24 日，固定 main `bf240027fa61768a20e12410bb0329497771a5dc`；本次仅修正入口，不是新的 Native 或独立科研执行
 - 十二月保持 `OPEN / MONTH_TO_DATE`；自然月 Monthly FINAL 与 W52 收口 `NOT_DUE`；Native W49 [#522](https://github.com/lostlight530/agent-foundations/pull/522)、W50 [#556](https://github.com/lostlight530/agent-foundations/pull/556)、W51 [#584](https://github.com/lostlight530/agent-foundations/pull/584) 已在八份双语 owner 保留回顾综合，W52 仍开放
