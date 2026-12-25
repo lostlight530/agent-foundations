@@ -1,6 +1,12 @@
 # Monthly Strategic Blueprint — Current
 
-## Current routing — 2026-12-24 / December MONTH_OPEN
+## Current routing — 2026-12-25 / December MONTH_OPEN
+
+- Actual scope cut at current main `2387138f91c28d58483b9bd7c42494f46d5bffdb`; 25/25 logical Daily documentary dates through Dec25. Latest Native [#601](https://github.com/lostlight530/agent-foundations/pull/601) added one bilingual design mapping; source and agent runtime implementation remain distinct.
+- Accepted independent A1 [#600](https://github.com/lostlight530/agent-foundations/pull/600), [Dec25 source review](../../historical-audits/2026-12/2026-12-25-a1-source-content-review.md), 76 source objects; [Dec25 A2 month relations](../../historical-audits/2026-12/2026-12-25-a2-month-content-review.md), 77 source objects at its cut. A1 was delivered before today's Native; A2 records the chronology explicitly, and its delivery is verified separately.
+- W49–W51 and previous D7/D10/D14/D20 remain retained below. W52 and December OPEN; D30 and natural-month FINAL NOT_DUE. No external runtime, independent replication or Verified Core promotion.
+
+## Prior routing — 2026-12-24 / December MONTH_OPEN
 
 - Reconciliation at 2026-12-24T05:08Z, Asia/Shanghai logical Dec24, fixed main `bf240027fa61768a20e12410bb0329497771a5dc`; this is a navigation correction, not another Native or independent research execution
 - December remains `OPEN / MONTH_TO_DATE`; natural-month Monthly FINAL and W52 closure `NOT_DUE`. Native W49 [#522](https://github.com/lostlight530/agent-foundations/pull/522), W50 [#556](https://github.com/lostlight530/agent-foundations/pull/556) and W51 [#584](https://github.com/lostlight530/agent-foundations/pull/584) have retained retrospective syntheses across eight bilingual owning files. W52 remains open
