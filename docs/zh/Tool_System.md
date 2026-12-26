@@ -1686,3 +1686,19 @@ CLAIM=PROPOSED; EVIDENCE=PAPER_ONLY; MAPPING=DESIGN_CANDIDATE; IMPLEMENTATION=NO
 **关系结论**：架构域 Dec14–16 的评价对象和样本身份限制工具风险标签可以继承哪些数据. 协作域 Dec19 的重放准入是另一层条件，即使某个作用域内的风险标签有效，也不能替代当下授权或目标端回执. 不要从中推断控制平面已经执行，把前提不成立、效果不明和实现状态分开
 
 [英文对应](../en/Tool_System.md)
+
+## 2026-12-27｜请求接受不等于效果完成
+
+RFC 9110 §15.3.3 将 HTTP 202 定义为已接受处理而非已完成，处理最终可能不发生，HTTP 不提供异步重发状态码的机制，响应码不代表授权或结果验收
+
+2026-12-26T16:15:32Z 构造六个同为 202 的有限反例：待处理、终态拒绝、同任务新鲜成功且效果可观测、其他任务成功、陈旧成功、完成但效果未知，仅按状态码判定 6/6 放行，要求任务标识匹配、新鲜终态成功并有直接效果证据则仅 1/6 放行
+
+这是有限构造反例，不是现实频率估计
+
+请求与任务范围、状态观测时间、终态、效果回执与人工验收应独立保存
+
+本次未执行真实 HTTP 服务或 Agent 运行时
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED (Agent system)
+
+[RFC 9110 §15.3.3](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3)

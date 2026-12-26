@@ -1685,3 +1685,13 @@ Calendar coverage: seven dated inputs across four domains, with English/Chinese 
 **Relations.** Architecture's Dec14–16 evaluation identities constrain which empirical inputs a proposed tool-risk label may inherit. Collaboration's Dec19 replay admission adds a different operational condition: even a valid scoped risk label does not supply current approval or a destination receipt. None proves a control plane executed. Keep assumption failures, effect uncertainty and implementation separately classified.
 
 [Chinese counterpart](../zh/Tool_System.md)
+
+## 2026-12-27 — Accepted request is not completed effect
+
+RFC 9110 §15.3.3 defines HTTP 202 as accepted for processing, not completed; processing may ultimately not be acted upon, and HTTP has no asynchronous status-code resend. The code is a protocol-level response, not authorization or acceptance of the requested outcome.
+
+A bounded constructed six-world control (2026-12-26T16:15:32Z) held response code 202 constant across pending, terminal rejection, fresh same-job success with observed effect, different-job success, stale success, and completed status with unknown effect. A status-only rule accepted 6/6; a guard requiring matching job identity, fresh terminal success and direct effect observation accepted 1/6. These are designed counterexamples, not estimates of real-world frequency. Preserve request/job scope, status observation time, terminal state, effect receipts and final human acceptance separately. No HTTP server or Agent runtime was exercised.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED (Agent system)
+
+[RFC 9110 §15.3.3](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3)
