@@ -3375,3 +3375,11 @@ CPython 3.12.16 于 2026-12-24T04:27:43.196242Z–04:27:43.196277Z 实际枚举�
 CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL（Daily 观测，不晋升可验证核心）；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED 指真实 Agent 系统；两种语言对应同一研究单元，不新增 Sxx 或规范 Claim，不封闭十二月
 
 [英文对应](../en/Collaboration_System.md)
+
+## 2026-12-26 原生 Daily｜目标表示一致不等于行动归属
+
+身份 COL-20261226-CONDITIONAL-ATTRIBUTION；GPT Native 前瞻研究；Asia/Shanghai；基线 `93c8de7a142c3bc731d35460ccf3ce3ba6b0b138`；来源为 Fielding、Nottingham、Reschke 编辑的 IETF 标准轨 HTTP Semantics RFC 9110，2022年6月，[§13.1.1](https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.1)，2026-12-26 实读渲染文本；If-Match 需要强比较，前置条件为假不得执行方法，但若请求的状态变化表面已实现可返回成功，由此区分表示一致性与操作来源
+
+有限构造对照（2026-12-26T02:26:04.994949Z Python实际执行）：fresh-match（前置成立、当前执行、自身），lost-response（前置不成立、当前未执行、此前自身），equivalent-other（前置不成立、当前未执行、他方），三个世界均设外显观测为 (200,target)；断言观测仅一种、归属三个、当前执行恰一个，两项断言成功、退出码0；这是对从HTTP成功和目标内容推断原始执行者或当前执行的认知反例，不是实际服务器测试或频率估计；2xx 仅为允许的选择，严格服务也可拒绝陈旧状态
+
+增量：条件验证器和请求身份分别保留，与外显表示、执行归属、响应及回执区分；标准不构成Agent授权，后续仅在授权下用受控服务及独立操作ID复验；CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED 指真实Agent系统；不晋升Verified Core、不新增规范来源ID、不封闭自然月；[英文对应](../en/Collaboration_System.md)
