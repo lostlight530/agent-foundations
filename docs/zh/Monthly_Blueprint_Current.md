@@ -1,5 +1,12 @@
 # 月度战略蓝图 — 当前状态
 
+## 当前入口校准 — 2026-12-27 / 十二月 MONTH_OPEN
+
+- 本次已留存基线 [00bb25a4](https://github.com/lostlight530/agent-foundations/commit/00bb25a45cbada2100d4abab33b4b3180b1ce067)：截至本次部分日截点覆盖27/27个 Daily 文档逻辑日期；Native [26日 #603](https://github.com/lostlight530/agent-foundations/pull/603) 与 [27日 #606](https://github.com/lostlight530/agent-foundations/pull/606) 不计作独立审核
+- 独立26日 [A1 #604](https://github.com/lostlight530/agent-foundations/pull/604)、[A2 #605](https://github.com/lostlight530/agent-foundations/pull/605)；27日 [A1 #607](https://github.com/lostlight530/agent-foundations/pull/607)、[A2 #608](https://github.com/lostlight530/agent-foundations/pull/608)；原始固定 [A1 来源审阅](https://github.com/lostlight530/agent-foundations/blob/00bb25a45cbada2100d4abab33b4b3180b1ce067/historical-audits/2026-12/2026-12-27-a1-source-content-review.md)（80个适用路径）与 [A2 关系](https://github.com/lostlight530/agent-foundations/blob/00bb25a45cbada2100d4abab33b4b3180b1ce067/historical-audits/2026-12/2026-12-27-a2-month-content-review.md)（81个适用路径）保留原截点和证据，后续呈现修复不改变原PR新增行数或对象身份
+- W49–51有界结算与D7/D10/D14/D20留存；W52与十二月仍OPEN，28–31日及D30 NOT_DUE；不推断外部运行、独立复验、新登记或 Verified Core 晋升，下列入口是历史截面
+
+
 ## 当前入口校准 — 2026-12-25 / 十二月 MONTH_OPEN
 
 - 本轮实际截点 main `2387138f91c28d58483b9bd7c42494f46d5bffdb`；截至 12 月 25 日，Daily 文档覆盖 25/25 个逻辑日期，最新 Native [#601](https://github.com/lostlight530/agent-foundations/pull/601) 新增一组双语设计映射，来源与运行时实现保持独立
