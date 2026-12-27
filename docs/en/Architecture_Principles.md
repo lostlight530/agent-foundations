@@ -2201,3 +2201,13 @@ Calendar coverage: seven dated inputs across four domains, with English/Chinese 
 **Retest.** Predeclare one action and select controlled task revisions with exact effective times and independently verify action evidence. Compare classification against original and effective contracts, preserve unknown timing and failed/denied effects. The proposed test has NOT_EXECUTED in an Agent runtime.
 
 **Five-axis state.** Claim: PROPOSED; Evidence: PUBLISHER_RETROSPECTIVE and explicit logical counterexample; Mapping: DESIGN_ANALOGY; Implementation: NOT_IMPLEMENTED; Validation: NOT_TESTED for the proposed control plane. No Verified Core promotion, new source registry ID, or AGI/consciousness claim.
+
+## 2026-12-28 — W52 weekly weaving, closed December 21–27
+
+Calendar coverage: seven dated inputs across the retained owner corpus, with English/Chinese paired as one research identity. Review pin: `1bcc56a827f2d45971679416c14646af599dd80a`; post-A2 main `2b0e2359a18ab96859b1da6c638e3d20ca73a2e3`, all eight owner blob/size identities unchanged.
+
+**Inherited dated input.** [Dec25 task-contract countermodel](https://github.com/lostlight530/agent-foundations/blob/1bcc56a827f2d45971679416c14646af599dd80a/docs/en/Architecture_Principles.md#L2193) distinguishes original instructions from the authorized revision effective at action time. Five stipulated worlds show why human encouragement or peer suggestion alone is not scope amendment. **Relation.** Dec22 grant epoch and Dec26 actor attribution are separate predicates, so an action classified in scope is not automatically currently authorized, attributed, executed or accepted. Preserve authority, effective interval and actual effect evidence rather than deriving them from narrative. The publisher's EIM-1 retrospective remains one supplier lineage, not independent runtime access.
+
+This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
+
+[Chinese counterpart](../zh/Architecture_Principles.md)

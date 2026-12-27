@@ -2039,3 +2039,13 @@ Calendar coverage: seven dated inputs across four domains, with English/Chinese 
 **Relations.** Connect the Dec18 cut identity with Dec19 replay admission: a readable or retained instruction can be authentic historical evidence and still lack current authorized effect. Compaction or replay can change the presented context without extending scope. This refines the relationship among context, admission and expiry; neither source certifies repository-local memory or authorization enforcement.
 
 [Chinese counterpart](../zh/Memory_System.md)
+
+## 2026-12-28 — W52 weekly weaving, closed December 21–27
+
+Calendar coverage: seven dated inputs across the retained owner corpus, with English/Chinese paired as one research identity. Review pin: `1bcc56a827f2d45971679416c14646af599dd80a`; post-A2 main `2b0e2359a18ab96859b1da6c638e3d20ca73a2e3`, all eight owner blob/size identities unchanged.
+
+**Inherited relation.** No new separately dated Memory-system experiment appears in the W52 owner file; Dec23 Collaboration specifies normalized handoff pruning while historical items remain retained. **Relation.** A projected continuation can be dependency-closed only after pruning unmatched call/output items without erasing historical custody. Dec22's current grant epoch remains independent of the remembered instruction, and Dec24's fresh target absence remains independent of replayed reports. Preservation and applicability are different properties; this is a documentary relation, not a new memory implementation, replay or independent validation.
+
+This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
+
+[Chinese counterpart](../zh/Memory_System.md)

@@ -3538,3 +3538,13 @@ Identity COL-20261226-CONDITIONAL-ATTRIBUTION; GPT Native prospective research; 
 Constructed finite control (actual Python execution 2026-12-26T02:26:04.994949Z): worlds fresh-match (true precondition, current apply, self), lost-response (false, no current apply, self-prior), equivalent-other (false, no current apply, other). All three intentionally share observed pair (200, target). Assert one distinct observation, three distinct attribution states, and exactly one current execution. Both assertions succeeded, exit 0. This is an epistemic counterexample to deducing original actor or current operation from HTTP success and target content alone, not a frequency estimate or HTTP-server test. The 2xx alternative is permissive, not obligatory; a strict server can instead reject stale state.
 
 Increment: preserve conditional validator and request identity separately from observed representation, actor attribution, response, and receipt. Do not treat the standard as Agent authorization. Retest with instrumented controlled server and separate operation IDs, subject to authorization. CLAIM=PROPOSED; EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for real Agent systems. No Verified Core promotion, new canonical source ID, or natural-month closure. [Chinese counterpart](../zh/Collaboration_System.md)
+
+## 2026-12-28 — W52 weekly weaving, closed December 21–27
+
+Calendar coverage: seven dated inputs across the retained owner corpus, with English/Chinese paired as one research identity. Review pin: `1bcc56a827f2d45971679416c14646af599dd80a`; post-A2 main `2b0e2359a18ab96859b1da6c638e3d20ca73a2e3`, all eight owner blob/size identities unchanged.
+
+**Inherited dated inputs.** Dec21 transcript equality can hide opposite target effects; Dec22 fixes the messages and target while varying grant epochs; Dec23 shows ordered handoff projection can require pair closure; Dec24 distinguishes effect absence from unreadable state and retains stale-negative duplicate counterexample; Dec26 one common (200,target) observation maps to distinct attribution. **Relation.** These form five distinct evidence boundaries, not one protocol trial. A recovery decision needs independently attributable effect, current authority, coherent continuation input and sufficiently fresh target read. A 2xx result or complete message exchange cannot replace any missing predicate; unknown state remains unknown.
+
+This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
+
+[Chinese counterpart](../zh/Collaboration_System.md)
