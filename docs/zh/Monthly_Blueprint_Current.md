@@ -1,5 +1,12 @@
 # 月度战略蓝图 — 当前状态
 
+## 当前入口校准 — 2026-12-28 / 十二月 MONTH_OPEN
+
+- 最新已确认周度基线 [c56e9a75](https://github.com/lostlight530/agent-foundations/commit/c56e9a75496363d866cb110476d7d108b30b3061) 与 [W52 #617](https://github.com/lostlight530/agent-foundations/pull/617) 已合并，覆盖12月21–27日七个逻辑日期，八份双语 owner 每组归为同一科研身份；W52自然周结束并完成有界文档综合，不推断实际 Agent 运行或独立科学验证
+- 独立28日 [A1 #615](https://github.com/lostlight530/agent-foundations/pull/615) 覆盖82个适用对象，先合并后执行 [A2 #616](https://github.com/lostlight530/agent-foundations/pull/616) 83条关系；[固定 A1](https://github.com/lostlight530/agent-foundations/blob/c56e9a75496363d866cb110476d7d108b30b3061/historical-audits/2026-12/2026-12-28-a1-source-content-review.md) 与 [固定 A2](https://github.com/lostlight530/agent-foundations/blob/c56e9a75496363d866cb110476d7d108b30b3061/historical-audits/2026-12/2026-12-28-a2-month-content-review.md) 保留原有 AS_OF 截点，早于今日 Native 正式交付
+- 今日 Native [#618](https://github.com/lostlight530/agent-foundations/pull/618) 已合并并回读最新 main [eb48123f](https://github.com/lostlight530/agent-foundations/commit/eb48123ffd5032000c317ce34978a7f309318743) 与 tree `bbce3891651b551bd54e881febc216878a100257`，独立固定[英文 owner](https://github.com/lostlight530/agent-foundations/blob/eb48123ffd5032000c317ce34978a7f309318743/docs/en/Collaboration_System.md#L3552) 与[中文 owner](https://github.com/lostlight530/agent-foundations/blob/eb48123ffd5032000c317ce34978a7f309318743/docs/zh/Collaboration_System.md#L3397) 属同一科研身份；截至当前部分日，12月1–28日 Daily 文档覆盖28/28，有界 CPython 三组取消实验不证明实际 Agent 系统验证；Native 本轮验收晚于独立 A2 截点，不回写为此前证据
+- D7/D10/D14 与补充 D20 留存，D30 NOT_DUE；29–31日尚未到期，排除于缺失分母；十二月保持 OPEN / MONTH_TO_DATE，不新增来源登记、不提升 Verified Core、不推断外部运行或独立复验、不提前自然月 FINAL，下方入口保持原历史截点
+
 ## 当前入口校准 — 2026-12-27 / 十二月 MONTH_OPEN
 
 - 本次已留存基线 [00bb25a4](https://github.com/lostlight530/agent-foundations/commit/00bb25a45cbada2100d4abab33b4b3180b1ce067)：截至本次部分日截点覆盖27/27个 Daily 文档逻辑日期；Native [26日 #603](https://github.com/lostlight530/agent-foundations/pull/603) 与 [27日 #606](https://github.com/lostlight530/agent-foundations/pull/606) 不计作独立审核
