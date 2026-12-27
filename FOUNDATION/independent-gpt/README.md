@@ -1,8 +1,8 @@
 # Independent GPT Governance — Foundation Relay
 
-Status: current public recovery kernel  
-Calibration: 2026-09-17  
-Scope: repository-local maintenance recovery, independent review handoff, reconciliation, and bounded repair
+> **Status:** current public recovery kernel  
+> **Calibration:** 2026-09-17  
+> **Scope:** repository-local maintenance recovery, independent review handoff, reconciliation, and bounded repair
 
 This directory is the public handoff point for a memoryless Independent GPT reviewer. It routes the reviewer to repository-native authority and retained evidence without duplicating private Jules task controls or replacing the verified-core contracts.
 
@@ -134,6 +134,9 @@ Final merge and doctrine authority remains with the maintainer.
 
 For the 2026-11-01..11 evidence window see the [dated original PR acceptance reconciliation](../../historical-audits/2026-11/2026-11-11-a1a2-effective-pr-acceptance-reconciliation.md). This is a forward interpretation correction, not a rewrite of original PR history, bilingual native research, or periodic audit.
 
+<details>
+<summary>Dated clarification details / 日期化说明明细</summary>
+
 - Independent A1: complete applicable MonthStart..N−1 coverage, verified evidence/source/provenance custody and explicit per-file dispositions, including justified NO_FOLLOW_UP.
 - Independent A2: original A1 must already be merged and reread on fresh main, followed by complete MonthStart..N bilingual/theory/source/effect relationship maintenance.
 - Real per-file evidence identities, exact source paths/blob SHAs, claim-to-evidence bounds, bilingual correspondence decisions, relationship continuity, admissible inheritance, unknowns and counterexamples are meaningful maintenance content.
@@ -145,6 +148,8 @@ For the 2026-11-01..11 evidence window see the [dated original PR acceptance rec
 - Preserve all actual Native/PAC/effect verification gaps as PARTIAL/UNKNOWN/NOT_EXECUTED; GitHub merging does not establish live PAC shield enforcement.
 - Nov02–11: 20/20 original independent PRs merged, 11 meet >=100 additions and nine are original numeric NOT_MET; these counts alone do not certify semantic quality.
 - November and W46 remain OPEN at this cut, with W45 CLOSED; D7/D10 separate, future D14/D30 and natural month final NOT_DUE.
+
+</details>
 
 ## Prospective ten-repository SOP vNext — repository-local execution bridge (2026-11-23)
 
