@@ -1695,3 +1695,13 @@ A bounded constructed six-world control (2026-12-26T16:15:32Z) held response cod
 CLAIM=PROPOSED; EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED (Agent system)
 
 [RFC 9110 §15.3.3](https://www.rfc-editor.org/rfc/rfc9110.html#section-15.3.3)
+
+## 2026-12-28 — W52 weekly weaving, closed December 21–27
+
+Calendar coverage: seven dated inputs across the retained owner corpus, with English/Chinese paired as one research identity. Review pin: `1bcc56a827f2d45971679416c14646af599dd80a`; post-A2 main `2b0e2359a18ab96859b1da6c638e3d20ca73a2e3`, all eight owner blob/size identities unchanged.
+
+**Inherited dated input.** Dec27's RFC 9110 §15.3.3 source and six constructed worlds show that identical 202 responses leave job identity, recency, completion and effect unresolved; status-only 6/6 versus matched fresh observed-effect guard 1/6. Dec26's If-Match example and Dec24's non-idempotent retry control answer different questions under the same standard. **Relation.** A tool response is a transport/protocol observation, not execution attribution, authoritative absence or actual effect acceptance. Retain response identity, target receipt, freshness, and current authority as separate evidence. Shared standard lineage does not imply three independent empirical replications.
+
+This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
+
+[Chinese counterpart](../zh/Tool_System.md)
