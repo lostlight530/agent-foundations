@@ -1,5 +1,12 @@
 # Monthly Strategic Blueprint — Current
 
+## Current routing — 2026-12-27 / December MONTH_OPEN
+
+- Current retained baseline [00bb25a4](https://github.com/lostlight530/agent-foundations/commit/00bb25a45cbada2100d4abab33b4b3180b1ce067): 27/27 logical Daily documentary dates to this partial-day cut. Native [Dec26 #603](https://github.com/lostlight530/agent-foundations/pull/603) and [Dec27 #606](https://github.com/lostlight530/agent-foundations/pull/606) remain separate from independent reviews.
+- Independent Dec26 [A1 #604](https://github.com/lostlight530/agent-foundations/pull/604), [A2 #605](https://github.com/lostlight530/agent-foundations/pull/605); Dec27 [A1 #607](https://github.com/lostlight530/agent-foundations/pull/607), [A2 #608](https://github.com/lostlight530/agent-foundations/pull/608). Original fixed [A1 source review](https://github.com/lostlight530/agent-foundations/blob/00bb25a45cbada2100d4abab33b4b3180b1ce067/historical-audits/2026-12/2026-12-27-a1-source-content-review.md) (80 scoped paths) and [A2 relations](https://github.com/lostlight530/agent-foundations/blob/00bb25a45cbada2100d4abab33b4b3180b1ce067/historical-audits/2026-12/2026-12-27-a2-month-content-review.md) (81 scoped paths) retain their original evidence and cutoff; later display repair does not change original PR additions or object identities.
+- W49–51 bounded settlements and D7/D10/D14/D20 remain retained; W52 and December OPEN, Dec28–31 and D30 NOT_DUE. No external runtime, independent replication, new source registration or Verified Core promotion. Earlier routing blocks are historical checkpoints.
+
+
 ## Current routing — 2026-12-25 / December MONTH_OPEN
 
 - Actual scope cut at current main `2387138f91c28d58483b9bd7c42494f46d5bffdb`; 25/25 logical Daily documentary dates through Dec25. Latest Native [#601](https://github.com/lostlight530/agent-foundations/pull/601) added one bilingual design mapping; source and agent runtime implementation remain distinct.
