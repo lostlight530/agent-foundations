@@ -177,6 +177,10 @@ def validate(base_ref: str | None = None, allowed_protected: set[str] | None = N
     sources = registered_sources(source_text)
     blocks = source_blocks(source_text)
 
+    duplicate_source_ids = sorted(source_id for source_id, count in Counter(source_id for source_id, _ in blocks).items() if count > 1)
+    if duplicate_source_ids:
+        errors.append(f"duplicate source IDs: {duplicate_source_ids}")
+
     if sources:
         numeric_ids = sorted(int(source_id[1:]) for source_id in sources)
         expected_ids = list(range(1, numeric_ids[-1] + 1))

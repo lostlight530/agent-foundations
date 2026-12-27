@@ -53,6 +53,31 @@ class ParsingTests(unittest.TestCase):
         blocks = dict(validator.source_blocks(text))
         self.assertNotIn("1111.11111", blocks["S02"])
 
+    def test_duplicate_source_id_rejected_for_same_or_distinct_identity(self) -> None:
+        source_path = validator.FOUNDATION / "SOURCES.md"
+        original = source_path.read_text(encoding="utf-8")
+        blocks = validator.source_blocks(original)
+        source_id, existing_block = max(blocks, key=lambda item: int(item[0][1:]))
+        distinct_block = (
+            f"## {source_id} — Synthetic duplicate ID control\n"
+            "- Identifier: synthetic-test:duplicate-source-id\n"
+            "- URL: https://example.invalid/synthetic-source\n"
+        )
+        self.assertEqual(sum(identifier == source_id for identifier, _ in blocks), 1)
+        real_read_text = Path.read_text
+        for extra in (existing_block, distinct_block):
+            with self.subTest(extra=extra[:70]):
+                mutated = original + "\n\n" + extra + "\n"
+
+                def read_text(path, *args, **kwargs):
+                    if path == source_path:
+                        return mutated
+                    return real_read_text(path, *args, **kwargs)
+
+                with patch.object(Path, "read_text", read_text):
+                    errors = validator.validate()
+                self.assertIn(f"duplicate source IDs: ['{source_id}']", errors)
+
     def test_action_reference_parser(self) -> None:
         text = "steps:\n  - uses: actions/checkout@" + "a" * 40 + " # v6\n"
         self.assertEqual(validator.action_references(text), ["actions/checkout@" + "a" * 40])
