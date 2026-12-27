@@ -618,14 +618,21 @@ body::before {
 }
 
 [data-reveal] {
-  opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 560ms cubic-bezier(.2,.7,.2,1), transform 560ms cubic-bezier(.2,.7,.2,1);
-  transition-delay: var(--reveal-delay, 0ms);
+  /* Content is visible before, during and after progressive enhancement. */
+  opacity: 1;
 }
 
 [data-reveal].is-visible {
-  opacity: 1;
+  animation: reveal-settle 560ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+@keyframes reveal-settle {
+  from { transform: translateY(8px); }
+  to { transform: none; }
+}
+
+[data-reveal]:focus-within {
+  animation: none;
   transform: none;
 }
 
@@ -651,6 +658,7 @@ body::before {
   [data-reveal] {
     opacity: 1 !important;
     transform: none !important;
+    animation: none !important;
   }
 
   .page-progress { display: none; }
@@ -747,6 +755,7 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 <div class="af-nav-links"><a href="#overview"><span lang="en">Overview</span><span lang="zh">概览</span></a><a href="#evidence-contract"><span lang="en">Evidence</span><span lang="zh">证据</span></a><a href="#engineering"><span lang="en">Position</span><span lang="zh">定位</span></a><a href="#foundation"><span lang="en">Theory</span><span lang="zh">理论</span></a><a href="#research"><span lang="en">Research</span><span lang="zh">研究</span></a><a href="#repos"><span lang="en">History</span><span lang="zh">历史</span></a></div>
 <button class="lang-toggle" id="afLanguage" type="button" aria-label="Switch language to Chinese">[ZH]</button>
 </nav>
+<main id="main-content">
 
 <!-- Header -->
 <div class="header af-hero">
@@ -777,10 +786,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 </nav>
 <!-- System Definition -->
 <div class="section" id="overview">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Agent Systems Research and Evidence</span>
     <span lang="zh">智能体系统研究与证据</span>
-  </div>
+  </h2>
   <div class="sys-def">
     <span lang="en">
       <span class="term">Contracts</span> — explicit interfaces and reproducible fixtures can constrain named behavior; they do not make an underlying model deterministic<br>
@@ -885,10 +894,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 
 <!-- Engineering Positioning --><div id="engineering"></div>
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Engineering Positioning</span>
     <span lang="zh">工程定位</span>
-  </div>
+  </h2>
   <div class="philosophy">
     <span lang="en">
       <strong>1. Paradigm Shift: From Prompt Engineering to Harness Engineering</strong><br>
@@ -911,10 +920,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 
 <!-- Foundational Contribution --><div id="foundation"></div>
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Foundational Contribution</span>
     <span lang="zh">理论新增</span>
-  </div>
+  </h2>
   <div class="philosophy">
     <span lang="en">
       This page is not a telemetry board, and it is not the final mirror of the continuum. Its new role is to isolate the missing theoretical layer between model capability and system behavior: <strong>the harness as a first-class object</strong>. The model may generate; the harness defines what can be remembered, invoked, rejected, sealed, or allowed to continue.<br><br>
@@ -958,10 +967,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 
 <!-- Core Philosophy -->
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Core Philosophy</span>
     <span lang="zh">核心哲学</span>
-  </div>
+  </h2>
   <div class="philosophy">
     <span lang="en">
       We distinguish — <strong>requirements from implementation</strong>. Energy functions and boundary conditions are research models whose assumptions and local mappings must be stated<br><br>
@@ -978,21 +987,22 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 
 <!-- Research Matrix --><div id="research"></div>
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Historical Research Matrix</span>
     <span lang="zh">历史研究矩阵</span>
-  </div>
+  </h2>
   <p style="font-family:var(--font-ui);font-size:11px;color:var(--text-dim);line-height:1.6;margin:0 0 14px;">
     <span lang="en">Preserved mapping examples from the broader research stream They do not override current verified-core claim states or establish local implementation</span>
     <span lang="zh">这里保留更广研究流中的映射示例 不覆盖当前 verified-core 声明状态 也不代表本仓已实现对应机制</span>
   </p>
   <div class="af-table-scroll" role="region" aria-label="Research matrix (scroll horizontally on narrow screens)" tabindex="0">
 <table class="matrix-table">
+    <caption><span lang="en">Preserved research mappings</span><span lang="zh">历史研究映射</span></caption>
     <thead>
       <tr>
-        <th><span lang="en">Direction</span><span lang="zh">方向</span></th>
-        <th><span lang="en">Component</span><span lang="zh">组件</span></th>
-        <th><span lang="en">Theoretical Role</span><span lang="zh">理论作用</span></th>
+        <th scope="col"><span lang="en">Direction</span><span lang="zh">方向</span></th>
+        <th scope="col"><span lang="en">Component</span><span lang="zh">组件</span></th>
+        <th scope="col"><span lang="en">Theoretical Role</span><span lang="zh">理论作用</span></th>
       </tr>
     </thead>
     <tbody>
@@ -1023,10 +1033,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 
 <!-- Five Repositories --><div id="repos"></div>
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Historical Five-Repository Mapping</span>
     <span lang="zh">历史五仓映射</span>
-  </div>
+  </h2>
   <div class="repo-grid">
     <div class="repo-item">
       <div class="repo-phase plasma-c">Plasma</div>
@@ -1079,10 +1089,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 
 <!-- Engineering Timeline -->
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Historical Cross-Repository Timeline — not current implementation evidence</span>
     <span lang="zh">跨仓历史时间线——不代表当前实现证据</span>
-  </div>
+  </h2>
   <p><span lang="en">Shared project stage: 2026-02-12 → 2026-08-31 · 200 elapsed days. This measures the cross-repository project stage, not the age of each repository or uninterrupted automated execution.</span><span lang="zh">共同项目阶段：2026-02-12 → 2026-08-31 · 200 个经过日；这是跨仓项目阶段，不代表每个仓库的建仓时长或自动化连续运行天数</span></p>
   <div class="timeline">
     <div class="timeline-item">
@@ -1154,10 +1164,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 <div id="limits"></div>
 <!-- Acknowledgments -->
 <div class="section">
-  <div class="section-label">
+  <h2 class="section-label">
     <span lang="en">Limits and Acknowledgments</span>
     <span lang="zh">边界与致谢</span>
-  </div>
+  </h2>
   <ul class="ack-list">
     <li>
       <span lang="en"><strong>Google Jules + Gemini</strong> — AI-assisted research and drafting; outputs require source checks and maintainer review, not presumed truth or verified hardware provenance</span>
@@ -1178,15 +1188,16 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
   </ul>
 </div>
 
+</main>
 <!-- Footer -->
 <a class="af-back-top" href="#top"><span lang="en">Back to overview ↑</span><span lang="zh">返回顶部 ↑</span></a>
-<div class="footer">
+<footer class="footer">
   <div class="footer-line">
     <span lang="en"><em>Preserve evidence — distinguish support, implementation and validation</em></span>
     <span lang="zh"><em>保留证据——区分支持、实现与验证</em></span>
   </div>
   <div class="footer-sig">lostLight · 2026</div>
-</div>
+</footer>
 
 </div>
 
@@ -1209,14 +1220,7 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
     node.classList.add('evidence-axis')
   })
 
-  revealTargets.forEach((node, index) => {
-    node.dataset.reveal = ''
-    node.style.setProperty('--reveal-delay', `${Math.min(index % 4, 3) * 45}ms`)
-  })
-
-  if (reduced) {
-    revealTargets.forEach(node => node.classList.add('is-visible'))
-  } else {
+  if (!reduced && typeof IntersectionObserver === 'function') {
     const observer = new IntersectionObserver((entries, io) => {
       entries.forEach(entry => {
         if (!entry.isIntersecting) return
@@ -1224,7 +1228,10 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
         io.unobserve(entry.target)
       })
     }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' })
-    revealTargets.forEach(node => observer.observe(node))
+    revealTargets.forEach(node => {
+      node.dataset.reveal = ''
+      observer.observe(node)
+    })
   }
 
   const updateProgress = () => {
