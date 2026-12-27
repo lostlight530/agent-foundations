@@ -3548,3 +3548,19 @@ Calendar coverage: seven dated inputs across the retained owner corpus, with Eng
 This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
 
 [Chinese counterpart](../zh/Collaboration_System.md)
+
+## 2026-12-28 Native Daily — A cancellation request is not a cancelled terminal task
+
+Identity COL-20261228-CANCELLATION-TERMINAL; Relay / human-authorized prospective Native substitute, Asia/Shanghai; fixed base `c56e9a75496363d866cb110476d7d108b30b3061`. Official CPython v3.12.16 source [Task.cancel documentation and implementation](https://github.com/python/cpython/blob/2c2462afc5d978d31f3d073001fc202d269917ff/Lib/asyncio/tasks.py#L210-L244), blob `0b22e28d8e04692bfd7e1611c0230204df49da19`. The source distinguishes injecting a cancellation exception from guaranteed cancelled task completion; coroutine may handle the request and return or raise another exception. This expands Dec27 response/effect distinction to a local task cancellation path, not another HTTP response model.
+
+Actual CPython 3.12.16 experiment at UTC 2026-12-27T17:04:41Z: synchronize three fresh workers to start an indefinite await, call Task.cancel once, observe immediately before awaiting terminal result. All return true and report done=false, cancelled=false, cancelling=1. The coroutine either propagates CancelledError, catches it and returns "recovered", or translates it into RuntimeError.
+
+| Worker treatment | Request | Terminal done / cancelled | Terminal result or error |
+|---|---|---|---|
+| propagate | true | true / true | CancelledError |
+| suppress | true | true / false | recovered |
+| translate | true | true / false | RuntimeError |
+
+All three assertions passed, exit 0. This local counterexample demonstrates that the request result and terminal cancelled category are different observations. A task identity, actual terminal state, cancellation count and effect receipts require separate custody; cancellation is not itself compensation, permission revocation or evidence of external task rollback. These are authored local controls, not estimates of deployment failures.
+
+CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOURCE_AND_EXECUTED_LOCAL_RUNTIME_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for Agent system composition. No external agent, permission changes, new canonical source ID, Verified Core promotion, W52 rewrite or December closure. [Chinese counterpart](../zh/Collaboration_System.md)

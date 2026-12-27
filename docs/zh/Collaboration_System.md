@@ -3393,3 +3393,19 @@ CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL（Dail
 本节仅建立关系并保留反例，不新增实际运行、Verified Core 提升或自然月结论，科研验证状态沿用各原始记录
 
 [英文版本](../en/Collaboration_System.md)
+
+## 2026-12-28 原生 Daily｜取消请求不等于任务最终取消
+
+科研身份 COL-20261228-CANCELLATION-TERMINAL；Relay 经人类授权当日原生替代研究，北京时间逻辑日期；固定本仓基线 `c56e9a75496363d866cb110476d7d108b30b3061`，CPython v3.12.16 官方[源码 Task.cancel](https://github.com/python/cpython/blob/2c2462afc5d978d31f3d073001fc202d269917ff/Lib/asyncio/tasks.py#L210-L244)，Blob `0b22e28d8e04692bfd7e1611c0230204df49da19`；源码区分向协程注入取消异常和最终任务取消，协程可以捕获异常并返回或改抛其他异常；本次将27日响应与效果边界深化至本地任务取消机制，并非再次构造HTTP响应模型
+
+实际 CPython 3.12.16 于 UTC 2026-12-27T17:04:41Z 执行三个独立构造的任务，等待各协程进入无限等待，调用 Task.cancel 一次，终态 await 之前均返回 true，均为 done=false、cancelled=false、cancelling=1；分别令协程传播 CancelledError、捕获后正常返回 recovered、捕获后抛出 RuntimeError
+
+| 协程处理 | 请求返回 | 终态 done / cancelled | 终态结果或异常 |
+|---|---|---|---|
+| 传播 | true | true / true | CancelledError |
+| 不传播 | true | true / false | recovered |
+| 转换异常 | true | true / false | RuntimeError |
+
+三项断言全部通过，退出码0，得到本地实际反例：请求结果与取消终态不是同一观测量；任务身份、取消次数、实际终态及效果回执需要分别核验；取消不自动补偿外部效果、不自动撤销权限，也不证明外部任务已回滚；此为构造的本地控制，不是生产失败率统计
+
+CLAIM=PROPOSED；EVIDENCE=PRIMARY_SOURCE_AND_EXECUTED_LOCAL_RUNTIME_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（真实 Agent 系统组合），未运行外部 Agent，未改变权限、登记新来源 ID、提升 Verified Core、改写 W52 或收口十二月，[英文版本](../en/Collaboration_System.md)
