@@ -110,3 +110,9 @@ The current review rechecks the accepted A1 and the relevant source relationship
 ## Acceptance boundary
 
 The numeric additions gate measures the original PR, not research quality. Delivery, service checks, execution validation and scientific acceptance remain separate. Missing evidence remains unknown; unchanged sources are inherited relationships, not repeated experiments.
+
+## Later evidence — 2026-12-28 Asia/Shanghai
+
+The bilingual Collaboration System addition is one claim, COL-20261228-CANCELLATION-TERMINAL. A cancellation request and a terminal cancelled state are distinct: check the eventual outcome before treating a request as completion. The weekly weave and monthly routing do not independently validate that mapping.
+
+Readback at `a8352f260d7406251f2270ef526a1ce2b0c44a38`: [#617](https://github.com/lostlight530/agent-foundations/pull/617), [#618](https://github.com/lostlight530/agent-foundations/pull/618), [#619](https://github.com/lostlight530/agent-foundations/pull/619). These later deliveries extend the evidence available after the cutoff, not the original register or execution credit. The original ordering remains PARTIAL; no independent rerun is claimed.
