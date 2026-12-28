@@ -2071,3 +2071,17 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIG
 本节仅建立关系并保留反例，不新增实际运行、Verified Core 提升或自然月结论，科研验证状态沿用各原始记录
 
 [英文版本](../en/Memory_System.md)
+
+## 2026-12-29 Native Daily — 版本化记忆身份不等于行动键
+
+**身份与来源** MEM-20261229-VERSIONED-READ-ACTION；Memory System；维护者要求的中英双语一次有界日度科研；逻辑日期 Asia/Shanghai；固定 Qwen Code [commit 2726c844de30af98f0ab8612d40ab3c2ffae295f](https://github.com/QwenLM/qwen-code/commit/2726c844de30af98f0ab8612d40ab3c2ffae295f)，Git 作者时间 2026-12-28T15:23:56Z，本轮读取精确提交差分，涵盖设计、事件存储、collector、路由与测试；[S1 设计](https://github.com/QwenLM/qwen-code/blob/2726c844de30af98f0ab8612d40ab3c2ffae295f/docs/design/inbox-number-s1.zh-CN.md) 为已接受的 (id, version) 对赋正整数编号，编号不作为行动键；活跃行与有界历史行分离，持久重命名成功后才发布编号，迁移旧行并拒绝以不合法快照重置高水位，历史只读查询依据当前可见规则，仅活跃行用于实际行动；证据来自固定源码差分而非独立执行上游测试或部署
+
+**形式问题** 历史读取者能否仅凭持久编号的对象授权当前行动；定义五个独立二值谓词 I（版本身份完全匹配）、V（当前可见）、P（持久化后已经发布）、A（当前活跃行动行）、U（本次行动已获授权）；本研究的构造查询门为 I ∧ V ∧ P，构造行动门为查询门 ∧ A ∧ U；这是有界设计类比，不声称等同上游行动 API；历史读取证明限定条件下可获得对象身份，不证明行动仍有效或当前授权；同一槽位可以指向更新版本，持久化失败可阻止发布新编号，被替换版本仍可能在保留窗口内可读，当前可见的活跃行仍可能缺少另一项行动的权限
+
+**实际有限控制** JavaScript 确定性枚举从 UTC 2026-12-28T16:15:50.943Z 到 2026-12-28T16:15:50.943Z，实际计算五个二值谓词的全部 32 个组合，不调用上游运行时或网络；八项断言通过：32 个组合、4 个精确可见已发布查询、1 个严格行动准入、查询即准入规则的 3 个反例、无查询外的严格行动、仍可读但非活跃且已授权情形、活跃但未授权情形、未发布则查询不成立；仅查询规则接受 4/32 个设定世界，严格规则接受 1/32；此比例是构造反例计数，不代表真实生产频率；来源的替换历史可读性仅限所定义保留窗口，删除、回滚、多写者、降级超出其保证范围
+
+**下一轮证伪** 固定同一版本事件与当前活跃后继，记录实际请求的授权与行动键，分别测被替换身份、当前身份、可见资格撤回、持久化失败与重启恢复，再以权威端效果回执对账；本轮没有实际 daemon、模型调用、权限修改或行动执行；读取成功不能代替新版本发布成功、当前准入或效果接受
+
+CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SOURCE_PLUS_EXECUTED_CONSTRUCTED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（所提 Agent 系统门）；不新增 canonical source ID，不晋升 Verified Core，不收口 W53 或十二月；中英为同一科研结果
+
+[英文对应](../en/Memory_System.md)
