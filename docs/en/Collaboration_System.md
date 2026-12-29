@@ -1,29 +1,9 @@
 # Collaboration System: Distributed Convergence via Pure Decentralized Spectral Graph Optimization (DecDPO)
 
 <a id="current-collaboration-worked-boundary"></a>
-## Spectral contraction and factual error are different observables
+## The historical mixing matrix and consensus subject
 
-A simple consensus update shows why spectral optimization needs a typed objective. Let two scalar estimates form $x_k=(a_k,b_k)^T$, and use the symmetric doubly stochastic matrix
-
-```text
-W = [[3/4, 1/4],
-     [1/4, 3/4]]
-x_(k+1) = W x_k
-```
-
-The eigenvalues of W are 1 and 1/2; the first mode preserves the mean, whereas the second multiplies disagreement by 1/2 on each step. Starting at $x_0=(0,2)^T$, the mean is 1, the first step is (1/2, 3/2), and the second step is (3/4, 5/4). The two estimates converge to agreement on 1. If the independently established reference value is 0, both estimates converge to the wrong answer.
-
-| Step | Estimates | Absolute disagreement | Absolute error of mean |
-|---|---|---:|---:|
-| 0 | 0, 2 | 2 | 1 |
-| 1 | 1/2, 3/2 | 1 | 1 |
-| 2 | 3/4, 5/4 | 1/2 | 1 |
-
-This calculation assumes a fixed, symmetric two-node averaging process with exact arithmetic. Its contraction is not a theorem about changing network topology, adversarial participants, timeout, untrusted messages, or LLM agreement. In particular, the second eigenvalue governs agreement for this update but says nothing about how accurate the preserved mean is.
-
-A collaboration evaluator should therefore keep the consensus subject, disagreement measure, external reference, and source identities separate. Three agents repeating one upstream document are three reported messages but one originating evidence lineage, not three independent confirmations. A proposal for resolving a disagreement can be assessed by comparing the actual communicated records to a separately obtained reference, with missing references reported as unknown.
-
-This is a worked counterexample for the existing [collaboration claims](../../FOUNDATION/COLLABORATION.md); no local consensus implementation, network experiment, or external paper reproduction is represented by it.
+The retained §2.1 defines W through row and column sums equal to one and an averaging update; §2.2 then describes a spectral gap and claims convergence to a global optimum. Under the stated averaging update, the column-sum condition preserves the sum of the iterated states, but does not identify that sum or its mean with an independently defined optimization objective or factual reference. The row/column conditions by themselves do not establish the convergence rate asserted for arbitrary graph or update choices. The existing AF-COLLAB-005 is a proposed typed-consensus requirement; AF-COLLAB-006 remains REFERENCE_ONLY/NOT_TESTED, mapped to S57 (the fixed registry entry describes the source's semantic magnetisation/cohesion formulas). AF-COLLAB-001 retains CHMAS as the distinct topology counterexample. Do not read the historical W formula or S57's documented cohesion statistic as an implemented transport, an optimum certificate, or proof of factual accuracy. No external paper, consensus service or topology benchmark was reproduced.
 
 ---
 
