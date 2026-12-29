@@ -9,6 +9,8 @@ Not archived here:
 - active FOUNDATION contracts, source registry, evidence policy, specs, plans, schemas, checkers, or workflows
 - current external-maintenance procedure/templates
 
+- [Research and Maintenance History Index / 科研与维护历史索引](RESEARCH_MAINTENANCE_HISTORY_INDEX.md) — February–November 2026 navigation / 2026年2月至11月导航
+
 ## Archive classes
 
 1. `01-corrections-and-errata/` — source/provenance errata and dated corrections to prior interpretation
