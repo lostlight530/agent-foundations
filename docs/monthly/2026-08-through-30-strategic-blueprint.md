@@ -15,6 +15,7 @@ Agent Foundations is a theory, evidence, provenance, and documentary architectur
 - Logical dates covered: 30
 - Daily research commits identified: 29
 - Missing Daily date: 08-06, retained as `NO_DAILY_RESEARCH_COMMIT_IDENTIFIED`
+- Later verified cadence correction (recorded 2026-09-07; linked here 2026-12-29): [PR #103](https://github.com/lostlight530/agent-foundations/pull/103) merged on 2026-08-06 at `1ce46e54a0e5321ca269e9d15050e18b9e27cd9a`, adding the bilingual Tool System Daily research unit. The earlier count and missing-date label above describe the historical search result, not the current disposition. The corrected cadence is 30/30 dates identified through 2026-08-30; see [the existing September 7 correction](https://github.com/lostlight530/agent-foundations/blob/cbf048963cff3d8528fa25d260cc9ce86d990ce6/historical-audits/01-corrections-and-errata/2026-09-07--jules-task-merge--correction.md). This corrects delivery identification only, without changing the original observation cutoff, month closure or claiming research validation.
 - Weekly documentary cascades: five retained checkpoints through 08-30
 - Canonical source range: `S01–S37`
 - Natural-month date not represented: 08-31
