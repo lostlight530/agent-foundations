@@ -13,6 +13,7 @@ This record extends, but does not rewrite, `AUGUST_2026_01_30_EVIDENCE_LEDGER.md
 - Logical calendar dates: `31`
 - Daily research commits identified: `30`
 - Missing Daily date: `2026-08-06`
+- Later verified cadence correction (recorded 2026-09-07; linked here 2026-12-29): [PR #103](https://github.com/lostlight530/agent-foundations/pull/103) merged on 2026-08-06 at `1ce46e54a0e5321ca269e9d15050e18b9e27cd9a`, adding the bilingual Tool System Daily research unit. The earlier count and missing-date label above describe the historical search result, not the current disposition. The corrected cadence is 31/31 dates identified through 2026-08-31; see [the existing September 7 correction](https://github.com/lostlight530/agent-foundations/blob/cbf048963cff3d8528fa25d260cc9ce86d990ce6/historical-audits/01-corrections-and-errata/2026-09-07--jules-task-merge--correction.md). This corrects delivery identification only, without changing the original observation cutoff, month closure or claiming research validation.
 - Canonical source range after reconciliation: `S01–S38`
 - Duplicate/revisit identities remain deduplicated
 - 2026-08-31 belongs to ISO week W36
