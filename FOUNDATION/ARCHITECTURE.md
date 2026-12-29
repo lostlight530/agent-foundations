@@ -11,15 +11,15 @@
 
 # Architecture Principles / 架构原则
 
-## Worked analytical boundary / 可计算的理论边界
+## Source-bound interpretation / 原文证据边界
 
-**EN.** The illustrative magnitude statistic $p_i=|g_i|/\sum_j|g_j|$ loses sign information. At $x=(1,1)$, the quadratic objective starts at 1; a quarter step along the negative true gradient lowers it to 9/16, while reversing that proposed direction raises it to 25/16. Both magnitude entropies equal $\log 2$. A descriptive scalar cannot certify descent or agent safety; a real claim needs signed update, step size, objective, assumptions and a checked system mapping. The detailed derivation and zero-vector convention are in the bilingual theory documents.
+**EN.** The historical English gradient-vector description and the Chinese Fisher-spectrum wording do not establish one formal metric; the existing AF-ARCH-002/003/004 states distinguish proposed controls, theorem scope and evaluator evidence.
 
-**ZH.** 示例幅值归一化统计量 $p_i=|g_i|/\sum_j|g_j|$ 丢失符号信息；二次目标在 $(1,1)$ 处为 1，按负真实梯度走四分之一步降至 9/16，反向候选更新则升至 25/16，二者幅值熵均为 $\log 2$；标量摘要不能证明下降或 Agent 安全，需实际方向、步长、目标函数、假设和系统映射，详细推导及零向量约定见双语理论文档
+**ZH.** 历史英文梯度向量场与中文费舍尔谱表述尚未建立统一正式指标；AF-ARCH-002/003/004 分别规定候选控制、定理范围与评估证据
 
-[English derivation](../docs/en/Architecture_Principles.md#current-architecture-worked-boundary) · [中文推导](../docs/zh/Architecture_Principles.md#current-architecture-worked-boundary)
+[English source reading](../docs/en/Architecture_Principles.md#current-architecture-worked-boundary) · [中文源码解读](../docs/zh/Architecture_Principles.md#current-architecture-worked-boundary)
 
-This is a bounded mathematical example for AF-ARCH-002, AF-ARCH-003, AF-ARCH-004; the existing claim identities, five-axis metadata and research history remain unchanged. It does not constitute an agent-runtime experiment / 这是针对既有声明的有界数学示例，不修改五轴状态或历史科研记录，不属于智能体运行时实测
+Current interpretation of the preserved theory text, not a new experiment or claim-state update / 仅对保留理论原文作现行解释，不新增实验或更新声明状态
 
 ## AF-ARCH-001 — System boundary / 系统边界
 
