@@ -1712,3 +1712,17 @@ CLAIM=PROPOSED; EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL; MAPPIN
 本节仅建立关系并保留反例，不新增实际运行、Verified Core 提升或自然月结论，科研验证状态沿用各原始记录
 
 [英文版本](../en/Tool_System.md)
+
+## 2026-12-30 — 来源等价键不证明动作身份相同
+
+研究身份：foundations/research/daily/2026-12-30/source-key-equivalence · 北京逻辑日期 2026-12-30 · 维护者授权的有界本地源码研究，非历史科研重放
+
+固定实现来源：[FOUNDATION/validate.py](https://github.com/lostlight530/agent-foundations/blob/f8d5f66ac18cd3f7fa41a98b7f2c5846e131f9d0/FOUNDATION/validate.py)，Blob `4cf8a2da3a03d0b3c2cac684ddc5d19ac416e782`；实际观察 2026-12-29T16:04:04.928Z UTC；文档验证器将 arXiv 来源规范化为论文基础标识，其他来源生成规范化 Identifier 和 URL 键；URL 片段及路径末尾斜杠被移除，查询参数保留；这有助于避免重复登记，但来源键不是授权令牌、版本身份或端点动作回执
+
+CPython 3.12.16 内存对照实际执行固定源码，获取字节的 Git Blob 已独立重算核对；六个合成输入块：arXiv v1/v2 产生相同论文键；同一路径的两个 URL 片段产生相同键集合；a=1 与 a=2 查询生成不同 URL 键，但共享 identifier:other；四项断言全部通过；本次只检查 `canonical_source_keys` 函数，未执行完整验证器或实际部署 Agent
+
+设计上应区分用于文献去重的键与版本特定证据获取和效果归属；arXiv 后继版本可以改变结论而不改变登记身份；URL 片段可改变引用锚点而不改变规范化 URL；不同查询仍可能在独立的 Identifier 键发生碰撞；去重索引之外分别保管原始获取版本、引用锚点、主体／操作及回执身份；本对照未证明以上输入是实际生产事故，也未证明所有 URL 与标识均可安全规范化
+
+CLAIM=PROPOSED；EVIDENCE=FIXED_LOCAL_SOURCE_AND_BOUNDED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED（Agent 动作控制）；VALIDATION=NOT_TESTED（Agent 运行时）；不改变可验证核心状态或外部论文主张
+
+[英文对应](../en/Tool_System.md)

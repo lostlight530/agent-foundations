@@ -1705,3 +1705,17 @@ Calendar coverage: seven dated inputs across the retained owner corpus, with Eng
 This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
 
 [Chinese counterpart](../zh/Tool_System.md)
+
+## 2026-12-30 — Source-key equivalence does not establish action identity
+
+Canonical research identity: foundations/research/daily/2026-12-30/source-key-equivalence · Logical Asia/Shanghai date 2026-12-30 · Maintainer-requested bounded local source investigation, not a replay of historical research
+
+Fixed implementation source: [FOUNDATION/validate.py](https://github.com/lostlight530/agent-foundations/blob/f8d5f66ac18cd3f7fa41a98b7f2c5846e131f9d0/FOUNDATION/validate.py), blob `4cf8a2da3a03d0b3c2cac684ddc5d19ac416e782`; observation 2026-12-29T16:04:04.928Z UTC. The actual documentary validator normalizes arXiv source identifiers to their base paper and otherwise forms normalized Identifier and URL keys; URL fragments and trailing path slashes are discarded, while query parameters are retained. This is useful for preventing duplicate registration, but a source key is not an authorization token, version identity, or endpoint action receipt.
+
+A CPython 3.12.16 in-memory control executed the actual fixed source after independently recomputing its Git blob from the obtained bytes. Six synthetic input blocks were compared: arXiv v1/v2 yielded one equal paper key; two URL fragments on the same normalized path yielded equal key sets; queries a=1 and a=2 yielded different URL keys while sharing identifier:other. All four assertions passed. The fixture checks the function `canonical_source_keys`, not the complete validator or a deployed agent.
+
+The useful design principle is to separate the key used for documentary deduplication from version-specific evidence retrieval and effect attribution. A later version of an arXiv source can change a conclusion even when its registry identity is unchanged. A fragment can change the quoted anchor without changing the normalized URL. Two different queries can still collide on a separately normalized Identifier key. Preserve the original retrieved version, citation anchor, actor/operation and receipt identity outside the deduplication index. The control does not establish that these inputs are actual production incidents, or that every URL or identifier can be canonicalized safely.
+
+CLAIM=PROPOSED; EVIDENCE=FIXED_LOCAL_SOURCE_AND_BOUNDED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED (Agent action control); VALIDATION=NOT_TESTED (Agent runtime). No verified-core status or external paper claim changed
+
+[Chinese counterpart](../zh/Tool_System.md)
