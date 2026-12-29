@@ -11,6 +11,16 @@
 
 # Memory System / 记忆系统
 
+## Worked analytical boundary / 可计算的理论边界
+
+**EN.** For the unit query (1,0), the unit vectors (1,0), (4/5,3/5), (3/5,4/5) have cosine scores 1, 4/5 and 3/5. If the first record is superseded, the second belongs to another entity and only the third is currently applicable, top-2 recall does not contain an eligible answer. Filter by exact entity identity, time and supersession under the actual request before interpreting the scores; for an earlier as-of time the eligible record may instead be the old one.
+
+**ZH.** 单位查询 (1,0) 与单位向量 (1,0)、(4/5,3/5)、(3/5,4/5) 的余弦分别为 1、4/5、3/5；若第一条已替代、第二条属于另一实体、仅第三条当前适用，则 top-2 没有适格答案；需依据实际请求核验实体、时间和替代关系再解释排序，历史 as-of 查询可能反而适用旧记录
+
+[English derivation](../docs/en/Memory_System.md#current-memory-worked-boundary) · [中文推导](../docs/zh/Memory_System.md#current-memory-worked-boundary)
+
+This is a bounded mathematical example for AF-MEM-001, AF-MEM-003, AF-MEM-005; the existing claim identities, five-axis metadata and research history remain unchanged. It does not constitute an agent-runtime experiment / 这是针对既有声明的有界数学示例，不修改五轴状态或历史科研记录，不属于智能体运行时实测
+
 ## Repository realization boundary / 本仓实现边界
 
 Agent Foundations does **not** implement an agent-memory runtime, vector store, retrieval service, compaction engine, consolidation service, retention engine, or cross-session memory service.
