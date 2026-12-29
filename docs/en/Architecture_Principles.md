@@ -1,5 +1,24 @@
 # Architecture Principles & Gradient Entropy
 
+<a id="current-architecture-worked-boundary"></a>
+## Gradient entropy, descent direction and proof scope
+
+A useful distinction in the historical gradient-entropy proposal is between a scalar summary of a gradient and the signed update itself. Consider the explicitly chosen statistic $p_i=|g_i|/\sum_j |g_j|$, $H(p)=-\sum_i p_i\log p_i$. This is an illustrative normalization for the counterexample, not a claim that every historical entropy formula uses this definition. It describes the concentration of component magnitudes; reversing all signs leaves it unchanged. For the zero vector the denominator vanishes, so a measurement must mark the distribution undefined or explicitly define a separate convention. Natural logarithms give nats; changing the logarithm base changes the reported unit.
+
+Take the smooth objective $f(x)=\frac12(x_1^2+x_2^2)$ at $x=(1,1)$. The true gradient is $g=(1,1)$, and a sign-reversed candidate is $h=(-1,-1)$. Both produce $p=(1/2,1/2)$ and $H=\log 2\approx0.693147$. With step size $\eta=1/4$, the two proposed updates $x-\eta g$ and $x-\eta h$ give different objective values:
+
+| Input | Next point | Entropy (nats) | Objective |
+|---|---|---:|---:|
+| original | (1, 1) | — | 1 |
+| gradient | (3/4, 3/4) | 0.693147 | 9/16 |
+| sign-reversed candidate | (5/4, 5/4) | 0.693147 | 25/16 |
+
+The same entropy therefore does not determine even the sign of objective change. It cannot certify agent task success, authorized actions, or safe side effects. For a genuine descent claim one needs the actual signed direction, step size, objective and applicable smoothness assumptions. A system-level claim needs a further mapping from model or optimizer variables to the observable agent property.
+
+For research design, preserve gradient definition and units, normalization, zero-vector treatment, parameter grouping, actual signed direction, objective values before and after, and the evidence supporting any correspondence to deployed behavior. The arithmetic fixture is a counterexample to treating this scalar statistic as a descent certificate: it is not a training run or reproduction of any cited paper. Existing [canonical architecture claims](../../FOUNDATION/ARCHITECTURE.md) and their five states remain the authority; no gradient-entropy controller exists in this repository.
+
+---
+
 > **2026-11-15 authoritative research correction (current reading, not a new experiment).** The historical narrative below contains language about inevitable convergence, absolute safety, and physically guaranteed agent behavior. Those sentences are **research aspirations, analogies, or unverified generalizations**, not established properties of this repository. The current owning claim map is [FOUNDATION/ARCHITECTURE.md](../../FOUNDATION/ARCHITECTURE.md): in particular AF-ARCH-001 (complete system boundary), AF-ARCH-002 (candidate deterministic shell; NOT_IMPLEMENTED), AF-ARCH-003 (theorem assumptions do not transfer to end-to-end agent behavior), and AF-ARCH-004 (evaluator results are evidence, not truth). The repository does not implement an autonomous agent runtime. Historical prose and formulas are retained for inspectability; **this correction governs present interpretation**.
 
 ## Current research argument: from theorem scope to configured-agent claims

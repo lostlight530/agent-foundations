@@ -1,5 +1,24 @@
 # 智能体核心架构原则与梯度熵理论 (Architecture Principles & Gradient Entropy)
 
+<a id="current-architecture-worked-boundary"></a>
+## 梯度熵、下降方向与证明对象
+
+历史梯度熵提案中需要区分梯度的标量摘要与带符号的实际更新方向，取明确给定的示例统计量 $p_i=|g_i|/\sum_j |g_j|$、$H(p)=-\sum_i p_i\log p_i$，这里采用此归一化仅用于反例，不声称历史文献中的所有熵公式都采用相同定义；它刻画分量幅值的集中程度，整体反转符号不会改变统计量；零向量的分母为零，应将分布标记为未定义或另行声明约定；自然对数的单位为 nat，更换对数底数会改变报告单位
+
+令光滑目标函数 $f(x)=\frac12(x_1^2+x_2^2)$，在 $x=(1,1)$ 处真实梯度为 $g=(1,1)$，取候选反向向量 $h=(-1,-1)$；两向量皆得到 $p=(1/2,1/2)$ 与 $H=\log 2\approx0.693147$；步长 $\eta=1/4$，分别构造更新 $x-\eta g$ 与 $x-\eta h$
+
+| 输入 | 下一位置 | 熵（nat） | 目标函数 |
+|---|---|---:|---:|
+| 初始 | (1, 1) | — | 1 |
+| 真实梯度 | (3/4, 3/4) | 0.693147 | 9/16 |
+| 候选反向向量 | (5/4, 5/4) | 0.693147 | 25/16 |
+
+由此可见，同一梯度熵甚至不能决定目标函数变化的正负，更不能证明 Agent 的任务成功、动作授权或副作用安全；真正的下降主张需要带符号方向、步长、目标函数以及适用的光滑性假设；系统级主张还需建立优化变量与实际 Agent 可观测性质的对应关系
+
+研究设计应保留梯度定义及单位、归一化、零向量处理、参数分组、实际带符号方向、更新前后目标值，以及支持行为映射的证据；该算术夹具仅反证将此标量统计量单独视为下降证书的主张，并非训练运行或被引论文的复现；现行[架构声明](../../FOUNDATION/ARCHITECTURE.md)及五轴状态仍是权威，本仓未实现梯度熵控制器
+
+---
+
 ## English technical counterpart and source boundary / 英文专业对应
 
 **English:** An external optimization theorem or convergence result applies only within its exact assumptions, and does not automatically establish end-to-end guarantees for a stochastic multi-agent system, the deterministic-shell design is a research mapping, not an implemented universal safety controller
