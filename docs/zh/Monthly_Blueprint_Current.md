@@ -1,5 +1,11 @@
 # 月度战略蓝图 — 当前状态
 
+## 当前入口校准 — 2026-12-30 / 十二月 MONTH_OPEN
+
+- Native [#631](https://github.com/lostlight530/agent-foundations/pull/631) 新增一个双语 Tools 科研身份 `foundations/research/daily/2026-12-30/source-key-equivalence`（[英文 owner](https://github.com/lostlight530/agent-foundations/blob/f8a767ae901560a81d2c6192462291a5086afcc1/docs/en/Tool_System.md)、[中文 owner](https://github.com/lostlight530/agent-foundations/blob/f8a767ae901560a81d2c6192462291a5086afcc1/docs/zh/Tool_System.md)）；六个构造输入、四项实际源码函数断言，将此前29日保留文档序列扩展一个当前部分日身份，不推断 Agent Runtime 验证或 Verified Core 晋升
+- 独立 [A1 #632](https://github.com/lostlight530/agent-foundations/pull/632)（88个来源对象）先合并，再执行 [A2 #633](https://github.com/lostlight530/agent-foundations/pull/633)（89条关系）；两项均在 D30 [#634](https://github.com/lostlight530/agent-foundations/pull/634) 合并后的固定 [main f2c08eff](https://github.com/lostlight530/agent-foundations/commit/f2c08eff5eb961953bd0eba8104c33277369e21a) 留存，D30 部分日审核对账60项原始A系列交付；原次回执、科学结果和工程接受保持独立
+- W52 有界文档综合保留，W53 进行中，十二月 MONTH_OPEN、自然月 FINAL NOT_DUE；D30是部分日独立审核而非月度结算，下方先前入口各自保留原截点
+
 ## 当前入口校准 — 2026-12-29 / 十二月 MONTH_OPEN
 
 - 当前核验 [main 9bf6b47](https://github.com/lostlight530/agent-foundations/commit/9bf6b47400722fe58276299c07540461f8145175)；Native [#622](https://github.com/lostlight530/agent-foundations/pull/622) 交付一个双语 Memory 科研身份 `MEM-20261229-VERSIONED-READ-ACTION`（[英文 owner](https://github.com/lostlight530/agent-foundations/blob/a302a6324707321d16496d7ddc544b77be4d5dec/docs/en/Memory_System.md)、[中文 owner](https://github.com/lostlight530/agent-foundations/blob/a302a6324707321d16496d7ddc544b77be4d5dec/docs/zh/Memory_System.md)）；截至当前部分日，12月1–29日 Daily 文档覆盖29/29个逻辑日期，32组构造世界与8项本地断言不证明 Agent Runtime 实际验证或 Verified Core 晋升
