@@ -113,11 +113,11 @@ When material, preserve these distinctions:
 <a id="helper-receipt-review"></a>
 ## Predicate-matched review of helper receipts / 辅助工具回执的谓词对应审核
 
-A reviewer of probe output should recover `requested_version`, the actual explicit expected version/date (if supplied), API-returned ID and the relevant history entry, then require them to refer to the intended version under review. The current CLI can report `VERIFIED` after checking an overriding expectation distinct from the version suffix in the request; a run with no specific version/date expectation does not establish either. See the [source-aligned helper explanation](PROVENANCE.md#helper-probe-predicates).
+A reviewer of probe output should recover `requested_version`, the actual explicit expected version/date from the original command or separately retained receipt (if supplied; these arguments are not echoed explicitly by the helper), API-returned ID and the relevant history entry, then require them to refer to the intended version under review. The current CLI can report `VERIFIED` after checking an overriding expectation distinct from the version suffix in the request; a run with no specific version/date expectation does not establish either. See the [source-aligned helper explanation](PROVENANCE.md#helper-probe-predicates).
 
 For the structural validator, separately examine explicit Sources-field references and proposition-level support rather than inheriting support from an `Sxx` token somewhere in a Claim block. A source-identity disposition is not a claim-surface disposition. A documentary check that succeeds cannot by itself move scientific truth or local runtime validation to a stronger state.
 
-审核 probe 结果时应恢复请求版本、实际显式预期版本日期（若给出）、API 返回 ID 与对应历史表条目，核实它们共同指向本次目标版本；当前 CLI 可能针对不同于请求后缀的显式覆盖预期返回 `VERIFIED`，若无具体版本日期条件则不能证明相应版本日期；另需检查 Claim 显式 Sources 字段与主张级证据，不从区块其他位置出现的 `Sxx` 自动继承支持，来源身份审核不等于声明表面审核，结构检查不能独立提升科学主张或运行时验证状态
+审核 probe 结果时应恢复请求版本、原命令或独立保留回执中的实际显式预期版本日期（若给出，helper 未显式回显这些参数）、API 返回 ID 与对应历史表条目，核实它们共同指向本次目标版本；当前 CLI 可能针对不同于请求后缀的显式覆盖预期返回 `VERIFIED`，若无具体版本日期条件则不能证明相应版本日期；另需检查 Claim 显式 Sources 字段与主张级证据，不从区块其他位置出现的 `Sxx` 自动继承支持，来源身份审核不等于声明表面审核，结构检查不能独立提升科学主张或运行时验证状态
 
 ## History and correction discipline / 历史与纠错纪律
 
