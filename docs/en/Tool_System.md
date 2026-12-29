@@ -1,22 +1,9 @@
 # Tool System: Policy Optimization & Value Alignment via NLP RL
 
 <a id="current-tools-worked-boundary"></a>
-## Expected-cost policy constraints versus per-action authority
+## Historical policy objective and authority requirements
 
-Policy optimization and authorization solve different problems. A constrained expected-return objective can admit occasional prohibited actions whenever the mean cost is below its budget. A per-action authority rule instead defines which actions may be proposed for execution in a particular state; this is a support constraint independent of average task utility.
-
-Consider a deliberately hypothetical one-step policy with two alternatives. The compliant policy always takes an allowed action with reward 8 and violation indicator 0. A candidate stochastic policy takes an allowed action with reward 10 with probability 99/100, and a prohibited action with reward 100 with probability 1/100. Its violation indicator is 1 only for the prohibited outcome. Exact expected values are:
-
-| Policy | Expected utility | Expected violation indicator | Within mean-cost budget 2/100? | Per-action authorization |
-|---|---:|---:|---|---|
-| compliant | 8 | 0 | yes | allowed support only |
-| candidate stochastic | 109/10 | 1/100 | yes | fails: forbidden support |
-
-A budget on mean violation therefore does not establish the absence of unauthorized actions; even a utility-optimizing policy under this budget can retain prohibited action probability. This is also different from a chance constraint defined over complete episodes. If two independent draws use the candidate policy, the probability of at least one violation is $1-(99/100)^2=199/10000$, and for longer horizons the exposure accumulates. Independence is merely part of this worked example; real sequential violations may be correlated or driven by state.
-
-If per-action permission is a hard contract, a design requires authority enforcement on the resolved action before any effectful dispatch, rather than only adjusting a reward term or auditing after execution. Evaluation should separately record grounded task utility, denied proposals, actual unauthorized calls, observed effects and unknown outcomes; an unexecuted prohibited proposal and an executed prohibited call are distinct observations.
-
-The calculation is not an empirical policy evaluation, RL training run or sandbox test. The current [tools claim map](../../FOUNDATION/TOOLS.md) retains its original five-axis states; this repository does not supply the required authority enforcement or RL runtime.
+The retained §2.1 denotes tool selection by the policy probability $\pi_\theta(a|s)$; §2.2 asserts that a hard trust region keeps tool-call behavior within danger boundaries. The formula as written identifies a distribution over actions, not the authenticated actor, target incarnation, permitted operation, policy revision, or a destination-side effect receipt. A bound on policy updates is not a verification of these fields. The current AF-TOOL-001 defines per-action authority, AF-TOOL-005 retains monitor limits, and AF-TOOL-006 defines a proposed side-effect contract; the relevant Implementation/Validation fields remain NOT_IMPLEMENTED/NOT_TESTED. The existing December 10 comparator similarly separates trace linkage from acceptance. The historical “locked” routing and RL statements are preserved as proposals, not an implemented broker, trained policy or observed safe execution. No new reward example, empirical rate or sandbox experiment is introduced.
 
 ---
 

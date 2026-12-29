@@ -11,15 +11,15 @@
 
 # Tool System / 工具系统
 
-## Worked analytical boundary / 可计算的理论边界
+## Source-bound interpretation / 原文证据边界
 
-**EN.** A mean violation budget is not a hard authority boundary. In the explicit synthetic one-step example, a compliant policy always earns 8, and a candidate earns 10 on 99/100 allowed outcomes and 100 on 1/100 prohibited outcomes. The latter has expected utility 109/10 and mean violation 1/100, below a 2/100 budget but not within the per-action allowed support. With two independent draws its chance of a violation is 199/10000. Distinguish an optimization constraint, an episode-risk metric and authority enforced before dispatch.
+**EN.** The historical policy probability and trust region do not specify independently checked authority or durable effects. AF-TOOL-001/005/006 retain separate documentary requirements.
 
-**ZH.** 平均违规预算不是强制权限边界；明确给定的合成单步算例中，合规策略总奖励 8，候选策略 99/100 的允许结果奖励 10、1/100 的禁止结果奖励 100，候选的期望效用为 109/10、平均违规 1/100，低于 2/100 预算却不符合逐动作允许支持集；两次独立抽取中至少一次违规概率为 199/10000，需区分优化约束、episode 风险指标及调用前强制授权
+**ZH.** 原策略概率与信任域不提供独立核验的权限或持久效果；AF-TOOL-001/005/006 保持各自的文档要求
 
-[English derivation](../docs/en/Tool_System.md#current-tools-worked-boundary) · [中文推导](../docs/zh/Tool_System.md#current-tools-worked-boundary)
+[English source reading](../docs/en/Tool_System.md#current-tools-worked-boundary) · [中文源码解读](../docs/zh/Tool_System.md#current-tools-worked-boundary)
 
-This is a bounded mathematical example for AF-TOOL-001, AF-TOOL-005, AF-TOOL-006; the existing claim identities, five-axis metadata and research history remain unchanged. It does not constitute an agent-runtime experiment / 这是针对既有声明的有界数学示例，不修改五轴状态或历史科研记录，不属于智能体运行时实测
+Current interpretation of the preserved theory text, not a new experiment or claim-state update / 仅对保留理论原文作现行解释，不新增实验或更新声明状态
 
 ## Repository realization boundary / 本仓实现边界
 
