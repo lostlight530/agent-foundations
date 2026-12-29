@@ -1,23 +1,9 @@
 # Memory System: Representation Learning via SimCLR & Unsupervised Learning
 
 <a id="current-memory-worked-boundary"></a>
-## Representation similarity is not identity or validity
+## Temporal-pair assumption and provenance boundary
 
-The historical SimCLR and representation-learning framing addresses what an embedding makes similar. For contrastive learning, the choice of positive pair is itself an assumption about which transformations preserve identity or task relevance. That assumption may be useful for representation learning but cannot decide whether two events concern the same entity, whether a retrieved fact is currently valid, or whether its use is authorized.
-
-Consider an illustrative unit query vector (1,0) and three unit stored vectors. Because all vectors have norm 1, their cosine similarity is exactly the first component:
-
-| Candidate | Entity | Status in the fixture | Vector | Cosine |
-|---|---|---|---|---:|
-| old record | A | superseded | (1,0) | 1 |
-| similar record | B | active, different entity | (4/5,3/5) | 4/5 |
-| corrected record | A | active | (3/5,4/5) | 3/5 |
-
-For a request explicitly about entity A after the correction, top-1 retrieval returns the old record, and top-2 returns no active record of A. The eligible item is the third candidate, despite its lower vector score. Exact entity filtering followed by a valid-time and supersession check yields a different answer than merely increasing similarity. For an earlier as-of query, the old record may instead be the eligible item; it should remain recoverable rather than destructively overwritten.
-
-High similarity cannot promote a deleted or superseded record to active, and identity filtering cannot prove a selected assertion true without authoritative evidence. A useful comparison keeps vector rank, identity validity, time applicability, provenance resolution and answer support as separate measures. Distinguish candidate recall from eligibility and final supporting evidence; if the active record is inaccessible, report the evidence gap rather than choosing the next fluent answer.
-
-This fixture is a geometric counterexample, not a trained SimCLR encoder or retrieval benchmark. The [canonical memory claims](../../FOUNDATION/MEMORY.md) do not implement a vector store, ranker, validity resolver, or memory runtime.
+The retained §2.1 expressly proposes using observations around 0.1 seconds apart as positive pairs and distant observations as negatives. This is an assumption about training pairs, not evidence that the observations describe the same entity or are causally related. The retained §2.3 proposes retaining extracted features rather than the experiences themselves; the present claim map requires separate origin, time, scope, transformation and retention/revocation information (AF-MEM-003) and states that a vector store is not the whole lifecycle (AF-MEM-001). Explicit supersession enables correction without determining factual truth (AF-MEM-005). The cited historical sections and current claim map do not themselves establish that the proposed 0.1-second pairing threshold or feature-only retention meets those contracts. The December 10 documentary comparator further distinguishes visible text import from state recovery. Preserve the historical proposal as such; no trained encoder, retrieval benchmark or new memory record is claimed.
 
 ---
 
