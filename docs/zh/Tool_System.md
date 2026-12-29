@@ -1,5 +1,25 @@
 # 智能体工具系统：基于 NLP 强化学习的策略优化与价值对齐 (Tool System)
 
+<a id="current-tools-worked-boundary"></a>
+## 期望成本策略约束与逐动作授权
+
+策略优化与授权所解决的问题不同，带期望回报约束的目标仍可能允许偶发禁止动作，只要平均成本低于预算；逐动作权限规则则定义特定状态中哪些动作允许进入执行候选集合，是独立于平均任务效用的策略支持集约束
+
+构造一个明确假设的单步策略，合规策略总是执行允许动作，奖励 8、违规指示值 0；随机候选策略以 99/100 概率选择允许动作、奖励 10，以 1/100 概率选择禁止动作、奖励 100，后一结果的违规指示值为 1；精确期望为
+
+| 策略 | 期望效用 | 期望违规指示值 | 满足平均成本预算 2/100？ | 逐动作授权 |
+|---|---:|---:|---|---|
+| 合规策略 | 8 | 0 | 是 | 支持集仅包含允许动作 |
+| 随机候选策略 | 109/10 | 1/100 | 是 | 不满足，包含禁止动作 |
+
+因此平均违规预算不能证明没有未授权动作，即使预算内效用更高的策略也可能保留禁止动作概率；这又不同于完整 episode 的机会约束；若候选策略独立抽取两次，至少一次违规的概率为 $1-(99/100)^2=199/10000$，更长时程会累积暴露风险；独立性仅是此算例假设，真实序列中的违规可能相关或依赖状态
+
+若逐动作权限属于硬约束，候选设计必须在动作解析后、造成副作用的分发前实施授权，而不只是调整奖励项或事后审计；评估应分别记录有依据的任务效用、被拒的动作提议、实际未授权调用、已观测效果与未知结果，未执行的禁止动作提议与真正发生的禁止调用不是同一种观测
+
+此计算不是实证策略评估、RL 训练运行或沙箱实验，当前[工具声明](../../FOUNDATION/TOOLS.md)的五轴状态不变，本仓亦未提供对应权限执行系统或 RL 运行时
+
+---
+
 ## English technical counterpart and source boundary / 英文专业对应
 
 **English:** Tool invocation must distinguish availability, authorization at decision time, invocation, provider acceptance, observed effect, completion, denial, failure and unknown outcome, the historical policy-optimization descriptions are not a deployed permission sandbox or idempotent external effect controller
