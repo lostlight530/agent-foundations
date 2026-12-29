@@ -76,7 +76,7 @@ No successor memorization task is invented; the owning monthly output retains it
 ## Monthly maintenance ledger
 
 Monthly Maintenance Status: PARTIAL
-Maintenance Coverage: 0 November Native input paths plus exact Nov30 Independent custody and the explicit theory-source gap where applicable
+Maintenance Coverage: 0 separately dated November Native input paths in this path-based inventory; original Native deliveries belong to cumulative bilingual document blocks and PR identities, not this filename count. Exact Nov30 Independent custody is retained; full frozen-November source revalidation remains NOT_EXECUTED.
 Maintenance Change Log: new actual-Dec06 retrospective monthly review, no historical body edits
 Maintenance Validation: exact paths/blobs and declared-state inventory; checker/CI only when separately observed
 Maintenance Unresolved: original monthly execution receipt absent; external/runtime and complete scientific acceptance remain unverified
