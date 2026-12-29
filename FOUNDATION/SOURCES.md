@@ -23,6 +23,17 @@ Canonical rules:
 - explicit `vN` and its version date are provenance fields and must be checked separately when material
 - registration does not establish theorem correctness, formula accuracy, experimental reproduction, or repository implementation
 
+<a id="source-key-predicate-boundary"></a>
+## Source identity key boundary / 来源键判定边界
+
+In the actual [validator](validate.py), `source_blocks` closes a source at the next level-two heading. `canonical_source_keys` scans the block for base arXiv IDs; when any are present it returns the deduplicated base-ID keys and does not also derive the Identifier/URL fallback keys. For non-arXiv entries, the fallback case-folds the identifier; URL normalization case-folds scheme and authority, removes the fragment, and trims trailing path slashes while retaining the path case and query. These deterministic keys catch the specified duplicates but do not establish equivalent content at two different URLs, authenticate an upstream paper, or guarantee that incidental arXiv citations inside a full block describe its owning paper.
+
+Review the owning Identifier, URL, bibliographic identity and version provenance before reusing or adding an S ID, rather than allocating by the date of a revisit. Existing registry entries are unaffected by this interpretation.
+
+源码中 source 区块在下一二级标题处结束，`canonical_source_keys` 先查找区块内全部 arXiv base ID，若存在则返回去重的 base ID 键而不并用 Identifier/URL 回退键；非 arXiv 回退键对 Identifier 进行大小写折叠，URL 规范化处理 scheme 和 authority 的大小写、去除片段与末尾路径斜杠，同时保留路径大小写和 query；这些确定性键只能检查特定重复，不能证明不同 URL 的内容相同、认证上游论文或保证正文中附带的 arXiv 引用一定就是该条目本身
+
+重访或新登记前仍需独立核对归属 Identifier、URL、论文身份和版本溯源，不按日期分配新编号；现有注册项保持不变
+
 ## S01 — NIST AI 600-1
 
 - Type: `E1_PRIMARY_STANDARD`

@@ -83,6 +83,21 @@ The arXiv helper supports bibliographic identity/submission-history checks. It c
 
 It does not prove theorem semantics or experimental validity. A successful fetch or parse does not independently verify a downstream claim.
 
+<a id="helper-probe-predicates"></a>
+### Probe output is a set of checked predicates, not a verified paper / Probe 输出是有限谓词校验
+
+The current helper's `normalize_arxiv_id` separates the base paper ID from a requested version suffix; `api_metadata` nevertheless queries the *base* ID and returns the Atom entry's identifier, title, author list, published timestamp and updated timestamp. The HTML history parser returns version entries separately. The CLI then chooses `--expect-version` if specified, otherwise the requested suffix, and checks that version's presence plus `--expect-date` if supplied. It does not compare an explicitly requested suffix with an overriding expected version.
+
+A concrete offline fixture makes the boundary observable: suppose the requested identifier is `9912.99999v1` and the synthetic metadata payload identifies v2, with submission history showing v1 on 2026-01-01 and v2 on 2026-01-02. A caller specifying `--expect-version 2 --expect-date 2026-01-02` gets `VERIFIED` even though requested_version is 1, because the CLI validates the expectation override. With no suffix or expected date/version, `VERIFIED` does not establish that a particular version was located. A metadata retrieval failure is `ERROR` (exit 2); an unsatisfied version/date predicate is `MISMATCH` (exit 1).
+
+Therefore retain the actual requested value, API-returned ID, explicit expected version/date, returned submission-history entry and comparison result. If the request suffix and expectation disagree, a review must resolve the intended version before interpreting the receipt. None of these checks establishes that the associated theorem or formula was read or reproduced. These are properties of the current [helper source](arxiv_probe.py), not observations of the real synthetic identifier or remote arXiv service.
+
+现有 helper 将 base ID 与请求版本分开规范化，Atom API 以 base ID 查询，返回的版本、作者及 published/updated 时间与 HTML submission history 分开记录；CLI 优先采用显式 `--expect-version`，否则使用请求后缀，并仅在给出相应条件时检查版本存在与日期匹配；不会自动比较原请求版本与显式覆盖版本
+
+离线合成夹具中，请求 `9912.99999v1`，元数据返回 v2，历史表给出 v1 为 2026-01-01、v2 为 2026-01-02；指定 `--expect-version 2 --expect-date 2026-01-02` 会得到 `VERIFIED`，因为被校验的是覆盖后的预期版本，而 requested_version 保持 1；不指定版本与日期时 `VERIFIED` 不证明某个特定版本已经找到；读取失败为 `ERROR`（退出码 2），版本或日期谓词不满足为 `MISMATCH`（退出码 1）
+
+因此需保留原请求、API 返回 ID、显式版本/日期条件、实际历史表条目及比较结果；请求后缀与预期版本冲突时先独立确认目标版本，不能以返回成功替代论文正文、定理或实验核验；此处仅解释[当前 helper 源码](arxiv_probe.py)及离线假设夹具，不宣称合成 ID 对应真实论文或已访问线上 arXiv
+
 ## Canonical source registry / canonical 来源登记
 
 The canonical source registry is `FOUNDATION/SOURCES.md`. The exact current contiguous range must be recovered from current `main`; do not freeze a historical upper bound from an earlier audit into a current maintenance conclusion.
