@@ -68,6 +68,8 @@ Navigation only: retained public research and maintenance evidence, not an opera
 
 ## 6. Execution environments and observed limitations / 执行环境与运行经验
 
+- **Official environment sources / 官方环境来源**：Google Labs历史产品从授权GitHub仓库在Google Cloud任务级虚拟机中执行；ChatGPT Web/Tasks 使用OpenAI托管对话任务与授权连接；Codex Web 使用OpenAI托管隔离项目工作区，用户选择仓库与环境 / Historical Google Labs product: authorized GitHub repository and Google Cloud task VM; ChatGPT Web/Tasks: OpenAI-hosted conversation tasks and authorized connectors; Codex Web: OpenAI-hosted isolated project workspace selected by the user
+- **Independent execution surfaces / 不同执行环境**：ChatGPT Dot使用其云端计算机与授权连接；GitHub Actions使用GitHub托管执行器，上述为第5节官方公开资料中的环境类型，非本仓历史运行的统一证明 / Dot has a cloud computer and authorized connectors; GitHub Actions uses GitHub-hosted runners; these are public environment types referenced in Section 5, not historical execution proof for every task
 - **Web and cloud tasks / 网页与云端任务**：项目群协作经验区分云端网页任务超时与GitHub连接受限，本仓历史超时次数及具体责任归因未证实 / Portfolio collaboration distinguishes cloud Web task timeouts from constrained GitHub connectivity; exact repository-specific timeout counts and attribution remain unverified
 - **Repository access and execution / 仓库连接与实际执行**：10/21与11/28保留外部来源、双语验证、文档递交及部分验证的不同边界 / October 21 and November 28 distinguish external-source revalidation, bilingual verification, documentary delivery and partial verification
 - **Evidence boundary / 证据边界**：浏览器或API可读、远端仓库连接成功、完整运行环境可用、真实执行、PR交付及独立验收并非同一状态；连接不顺或超时不能自动归因于特定平台 / Read access, connectivity, runtime availability, execution, delivery and independent acceptance are distinct; connection problems or timeouts do not establish a product-specific root cause
