@@ -6960,3 +6960,16 @@ NATIVE_MODIFICATION_NOTE: only existing October strategic blueprint owner append
 - Next-month priority: canonical paper identity and stable limited claims, instrumented agent evidence/stop boundaries, and bilingual five-axis parity without inferred implemented outcomes
 - Formal new Verified Core or software capability promotion: **NONE**; source registry and verified-core review required independently
 - Previous daily/weekly/monthly bodies, source registry, implementation, Actions and private producer prompts: UNMODIFIED
+
+## Retrospective delivery identity reconciliation — 2026-12-29
+
+The October evidence record is retained as written. A document-path count is not a count of independent deliveries. The original Daily for October 22 is separately evidenced by [PR #319](https://github.com/lostlight530/agent-foundations/pull/319); no separately identified October 22 independent A1 or A2 delivery was found in the inspected merged-PR history. Its material is included as the N−1 input in October 23 A1 [PR #321](https://github.com/lostlight530/agent-foundations/pull/321) and A2 [PR #322](https://github.com/lostlight530/agent-foundations/pull/322); those remain October 23 deliveries.
+
+| Logical date | Independent delivery | Actual merged identity | Retained owning surface |
+| --- | --- | --- | --- |
+| 2026-10-29 | A1 [PR #354](https://github.com/lostlight530/agent-foundations/pull/354) | [`6047a5865ce1345eef667f4504a179558fae4ff7`](https://github.com/lostlight530/agent-foundations/commit/6047a5865ce1345eef667f4504a179558fae4ff7) | This monthly file, in-place |
+| 2026-10-29 | A2 [PR #355](https://github.com/lostlight530/agent-foundations/pull/355) | [`682b7383bacef94a30ecc614ca9280734c87ed07`](https://github.com/lostlight530/agent-foundations/commit/682b7383bacef94a30ecc614ca9280734c87ed07) | This monthly file, in-place |
+| 2026-10-30 | A1 [PR #358](https://github.com/lostlight530/agent-foundations/pull/358) | [`d901464ee883ef9dcfe454f8d763dc238133ac0f`](https://github.com/lostlight530/agent-foundations/commit/d901464ee883ef9dcfe454f8d763dc238133ac0f) | `historical-audits/2026-10/2026-10-30-a1-native-pr-source-review.md` |
+| 2026-10-30 | A2 [PR #359](https://github.com/lostlight530/agent-foundations/pull/359) | [`ee927506340ecbc1e20f5feb5fcb3892fcaa8300`](https://github.com/lostlight530/agent-foundations/commit/ee927506340ecbc1e20f5feb5fcb3892fcaa8300) | This monthly file, in-place |
+
+The November 1 [successor retention reconciliation](https://github.com/lostlight530/agent-foundations/blob/627bcbae220634c677624cf7a70b60db5bdd8737/historical-audits/01-corrections-and-errata/2026-11-01--a2-successor-retention-and-acceptance--reconciliation.md), including the cleanup recorded in [PR #367](https://github.com/lostlight530/agent-foundations/pull/367), concerns the October 31 original A2 period; it adds no November A2 delivery. This later cross-check establishes documentary delivery identity only, not a replay, new independent observation, or acceptance of historical scientific claims.
