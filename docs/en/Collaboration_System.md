@@ -1,5 +1,32 @@
 # Collaboration System: Distributed Convergence via Pure Decentralized Spectral Graph Optimization (DecDPO)
 
+<a id="current-collaboration-worked-boundary"></a>
+## Spectral contraction and factual error are different observables
+
+A simple consensus update shows why spectral optimization needs a typed objective. Let two scalar estimates form $x_k=(a_k,b_k)^T$, and use the symmetric doubly stochastic matrix
+
+```text
+W = [[3/4, 1/4],
+     [1/4, 3/4]]
+x_(k+1) = W x_k
+```
+
+The eigenvalues of W are 1 and 1/2; the first mode preserves the mean, whereas the second multiplies disagreement by 1/2 on each step. Starting at $x_0=(0,2)^T$, the mean is 1, the first step is (1/2, 3/2), and the second step is (3/4, 5/4). The two estimates converge to agreement on 1. If the independently established reference value is 0, both estimates converge to the wrong answer.
+
+| Step | Estimates | Absolute disagreement | Absolute error of mean |
+|---|---|---:|---:|
+| 0 | 0, 2 | 2 | 1 |
+| 1 | 1/2, 3/2 | 1 | 1 |
+| 2 | 3/4, 5/4 | 1/2 | 1 |
+
+This calculation assumes a fixed, symmetric two-node averaging process with exact arithmetic. Its contraction is not a theorem about changing network topology, adversarial participants, timeout, untrusted messages, or LLM agreement. In particular, the second eigenvalue governs agreement for this update but says nothing about how accurate the preserved mean is.
+
+A collaboration evaluator should therefore keep the consensus subject, disagreement measure, external reference, and source identities separate. Three agents repeating one upstream document are three reported messages but one originating evidence lineage, not three independent confirmations. A proposal for resolving a disagreement can be assessed by comparing the actual communicated records to a separately obtained reference, with missing references reported as unknown.
+
+This is a worked counterexample for the existing [collaboration claims](../../FOUNDATION/COLLABORATION.md); no local consensus implementation, network experiment, or external paper reproduction is represented by it.
+
+---
+
 > **2026-11-15 authoritative research correction.** Claims below that central coordination is universally obsolete, that DecDPO guarantees all-agent agreement, or that coordination algorithms ensure universally correct outcomes are historical theoretical proposals or overgeneralizations. The current [FOUNDATION/COLLABORATION.md](../../FOUNDATION/COLLABORATION.md) specifically retains AF-COLLAB-001 as topology counterevidence and AF-COLLAB-006 as **agreement != factual correctness**. No local multi-agent transport, consensus runtime or distributed correctness test exists.
 
 ## Current research problem: distinguish consensus, state and truth

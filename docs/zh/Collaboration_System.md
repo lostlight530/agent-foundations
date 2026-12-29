@@ -1,5 +1,32 @@
 # 智能体协作系统：基于完全去中心化图谱优化 (DecDPO) 的分布式收敛
 
+<a id="current-collaboration-worked-boundary"></a>
+## 谱收缩与事实误差属于不同观测量
+
+简单一致性迭代展示了谱优化需要明确约定评价对象，令两个标量估计组成 $x_k=(a_k,b_k)^T$，使用对称双随机矩阵
+
+```text
+W = [[3/4, 1/4],
+     [1/4, 3/4]]
+x_(k+1) = W x_k
+```
+
+W 的特征值是 1 与 1/2，第一个模式保留均值，第二个模式使每步分歧乘以 1/2；从 $x_0=(0,2)^T$ 开始，均值为 1，第一步得到 (1/2, 3/2)，第二步得到 (3/4, 5/4)，两个估计最终一致地趋于 1；如果独立确认的参考值为 0，两个估计最终都会收敛到错误答案
+
+| 步骤 | 估计值 | 绝对分歧 | 均值绝对误差 |
+|---|---|---:|---:|
+| 0 | 0, 2 | 2 | 1 |
+| 1 | 1/2, 3/2 | 1 | 1 |
+| 2 | 3/4, 5/4 | 1/2 | 1 |
+
+该计算假设固定对称双节点平均过程和精确算术，收缩性质不构成变化的网络拓扑、对抗参与者、超时、不可信消息或 LLM 一致性的定理；这里第二特征值决定分歧大小，却不能说明被保留的均值有多准确
+
+协作评估器应分别保留共识对象、分歧度量、外部参考和来源身份，三个 Agent 复述同一上游文档只是三条报告消息、一条原始证据谱系，并非三次独立确认；对分歧处理方案可以使用真实通信记录与独立获得的参考进行比较，缺失参考则保留未知
+
+本例是现有[协作声明](../../FOUNDATION/COLLABORATION.md)的可计算反例，不意味着本仓实现共识协议、执行网络实验或复现外部论文
+
+---
+
 ## English technical counterpart and source boundary / 英文专业对应
 
 **English:** Decentralized coordination, message agreement, graph convergence and factual correctness are distinct properties with different oracles, the historical DecDPO proposal and spectral graph analogies do not establish a deployed consensus runtime, guaranteed convergence or independent scientific verification

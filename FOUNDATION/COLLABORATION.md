@@ -11,6 +11,16 @@
 
 # Collaboration System / 协作系统
 
+## Worked analytical boundary / 可计算的理论边界
+
+**EN.** For the symmetric averaging matrix with diagonal 3/4 and off-diagonal 1/4, eigenvalues 1 and 1/2 preserve the mean and halve disagreement. From (0,2) the next two steps are (1/2,3/2) and (3/4,5/4); the mean remains 1, so its error to an independently established reference 0 remains 1. Spectral contraction does not establish factual accuracy. Report disagreement and reference error independently, and distinguish message count from original source lineage.
+
+**ZH.** 对角元素为 3/4、非对角元素为 1/4 的对称平均矩阵有特征值 1 与 1/2，分别保持均值和减半分歧；从 (0,2) 出发的后两步为 (1/2,3/2) 与 (3/4,5/4)，均值始终为 1，故对独立参考值 0 的误差仍为 1；谱收缩不证明事实准确性，需分别记录分歧、参考误差和原始来源谱系，而不是将消息数当作证据数
+
+[English derivation](../docs/en/Collaboration_System.md#current-collaboration-worked-boundary) · [中文推导](../docs/zh/Collaboration_System.md#current-collaboration-worked-boundary)
+
+This is a bounded mathematical example for AF-COLLAB-001, AF-COLLAB-005, AF-COLLAB-006; the existing claim identities, five-axis metadata and research history remain unchanged. It does not constitute an agent-runtime experiment / 这是针对既有声明的有界数学示例，不修改五轴状态或历史科研记录，不属于智能体运行时实测
+
 ## Repository realization boundary / 本仓实现边界
 
 Agent Foundations does **not** implement a multi-agent collaboration runtime, inter-agent transport, consensus protocol, task arbiter, role router, or trajectory-capture service.
