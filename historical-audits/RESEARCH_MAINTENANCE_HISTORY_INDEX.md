@@ -52,3 +52,22 @@ Navigation only: retained public research and maintenance evidence, not an opera
 - 11/01 [successor correction](01-corrections-and-errata/2026-11-01--a2-successor-retention-and-acceptance--reconciliation.md) 归10/31原 A2；11月月报为12月后验，未观测原始月度执行 / The later correction belongs to October; the November monthly review does not establish original execution
 - 10月周度缺口与后续恢复 / October weekly gap and recovery：[Existing register](05-maintenance-and-reconciliation/2026-10-28--october-native-weekly-gap-recovery--register.md)
 - 文件存在、PR合并、工程检查、科研执行、独立验收分别判断；未识别不是未发生，后验恢复不是原次执行 / File presence, merge, engineering check, research execution and independent acceptance are separate; not identified does not imply absent, and later recovery is not original execution
+
+## 5. Historical collaboration and public product references / 历史协作与产品参考
+
+- **Google Labs (Google)** — 2026-10-21长期协作职责退役；2026-02-12至10-21共252个日历日为维护者确认的整体项目群区间，非本仓运行天数；本仓最后已识别的原周期递交为10/20 / The portfolio collaboration role ended on October 21; 252 calendar days is a portfolio interval, not a repository execution count; October 20 is the last identified original-cycle delivery here
+  - [历史产品入口 / Historical product entry](https://jules.google.com/session/readonly)（临时入口，非永久证据 / not durable evidence） · [官方环境与案例 / Official environment and examples](https://blog.google/innovation-and-ai/models-and-research/google-labs/jules/)
+  - [2026-10-29 官方退役公告 / Official retirement notice](https://jules.google/docs/changelog/2026-10-29)：11/11后只读、12/31关闭 / Read-only after November 11, closure December 31; applies to the historical product, not Google Labs as a whole
+- **ChatGPT (OpenAI)** — 10/21起后续科研与维护协作，人类授权、公开递交和实际执行身份分别判断 / Subsequent research and maintenance collaboration from October 21; human authorization, public delivery and actual execution identity remain distinct
+  - [ChatGPT](https://chatgpt.com/) · [官方科研案例 / Official research examples](https://openai.com/academy/research/) · [Tasks / 定时任务](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt)
+  - [ChatGPT Dot](https://openai.com/index/introducing-dots/) · [官方工作与交接案例 / Official work and handoff example](https://developers.openai.com/training/walkthroughs/dots/work-and-codex)；Dot属于ChatGPT，此次导航协作由人授权 / Dot is within ChatGPT; this navigation collaboration is human-authorized
+- **Codex (OpenAI)** — 独立产品与工程协作参考，不自动归因本仓后续递交 / Separate product and engineering collaboration reference, not the assumed executor of subsequent deliveries: [Codex](https://openai.com/codex/) · [官方云端环境 / Official cloud environment](https://help.openai.com/en/articles/20001545-using-codex-cloud) · [官方实际案例 / Official real-world cases](https://openai.com/business/learn/how-openai-uses-codex/)
+- **GitHub Actions** — 独立机器执行环境，真实运行与人工或Agent研究分别判定 / Separate machine-runner environment; actual runs remain distinct from human or agent research: [官方执行环境 / Official environment](https://docs.github.com/en/actions/get-started/understand-github-actions) · [官方 Python 案例 / Official Python example](https://docs.github.com/en/actions/tutorials/build-and-test-code/python)
+
+官方产品案例仅为环境与能力参考，不证明本仓实际使用该案例或完成对应科研 / Vendor examples describe product capabilities, not this repository's execution or research acceptance
+
+## 6. Execution environments and observed limitations / 执行环境与运行经验
+
+- **Web and cloud tasks / 网页与云端任务**：项目群协作经验区分云端网页任务超时与GitHub连接受限，本仓历史超时次数及具体责任归因未证实 / Portfolio collaboration distinguishes cloud Web task timeouts from constrained GitHub connectivity; exact repository-specific timeout counts and attribution remain unverified
+- **Repository access and execution / 仓库连接与实际执行**：10/21与11/28保留外部来源、双语验证、文档递交及部分验证的不同边界 / October 21 and November 28 distinguish external-source revalidation, bilingual verification, documentary delivery and partial verification
+- **Evidence boundary / 证据边界**：浏览器或API可读、远端仓库连接成功、完整运行环境可用、真实执行、PR交付及独立验收并非同一状态；连接不顺或超时不能自动归因于特定平台 / Read access, connectivity, runtime availability, execution, delivery and independent acceptance are distinct; connection problems or timeouts do not establish a product-specific root cause
