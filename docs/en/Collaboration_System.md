@@ -224,6 +224,8 @@ It proves decentralized dynamic tracking of global gradients, eliminating black-
 
 ### Decentralized Stochastic Control & Convergence Bounds
 arXiv:2605.00160v1 "Approximations and Learning for Decentralized Stochastic Control and Near Optimal Finite Window Policies". Perfectly aligns with our DecDPO route removing central servers.
+
+> **2026-12-30 abstract-scope correction:** the [fixed paper](https://arxiv.org/abs/2605.00160v1) analyzes one-step/periodic information sharing and a centralized reduction. It does not establish that decentralized stochastic control universally removes central coordination; the historical design mapping below is not a theorem of that paper.
 The system physically bounds decentralized policy evolution via $J(\gamma)=E^{\gamma}[\sum_{t=0}^{\infty}\beta^{t}c(x_{t},\mathbf{u_{t}})]$, effectively destroying infinite divergence in math.
 
 ### Semiglobal Input-Delay Tolerance Algorithm for Distributed Nonconvex Optimization
