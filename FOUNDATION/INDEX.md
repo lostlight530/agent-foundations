@@ -77,6 +77,12 @@ Neither helper proves theorem meaning, mathematical correctness, experimental re
 
 When validation is claimed, retain exact revision, command, environment, exit status, and relevant output. An unrun checker is `NOT_EXECUTED`.
 
+## Helper receipt interpretation / 辅助校验回执解释
+
+Use [PROVENANCE.md](PROVENANCE.md#helper-probe-predicates) for the precise predicates checked by the arXiv version/date helper, [EVIDENCE.md](EVIDENCE.md#claim-structural-predicate-boundary) for the distinction between a valid source token and explicit proposition support, [SOURCES.md](SOURCES.md#source-key-predicate-boundary) for canonical-key behavior, and [REVIEW.md](REVIEW.md#helper-receipt-review) for the disposition of an actual receipt. These source-backed explanations do not add a source, Claim ID, schema enum or runtime capability.
+
+arXiv 版本日期谓词、结构来源 token、规范来源键和真实审核回执分别由上述长期文档解释，不能相互替代，亦不新增来源身份、声明 ID、Schema 枚举或运行时能力
+
 ## Review and maintenance layer / 评审与维护层
 
 Repository knowledge and repository maintenance are related but distinct:

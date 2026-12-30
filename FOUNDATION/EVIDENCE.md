@@ -177,6 +177,17 @@ Therefore:
 
 `STRUCTURAL_VALIDATOR_PRESENT != CLAIM_SEMANTICS_VERIFIED`.
 
+<a id="claim-structural-predicate-boundary"></a>
+### Structural acceptance and actual semantic predicates / 结构通过与实际语义谓词
+
+The current validator requires the metadata label texts, validates exactly one enumerated value per five axes, and searches `Sxx` tokens across each complete Claim block. The block parser ends at the next canonical Claim heading (or end of the file), not at every generic Markdown level-two heading. Consequently, the presence of a valid registered source token elsewhere in the same block does not by itself show which source supports the proposition, or even prove that the Sources field contains that token. This is a checker-coverage boundary, not evidence of a current malformed Claim. Structural validation also does not evaluate `scope` and `limitations` as separate JSON arrays against the full schema.
+
+A semantic review must independently bind the exact proposition to the contents of its explicit Sources field, the current registered identity and checked text, scope and limitations. Do not cite one structurally valid source token as independent evidence for a different proposition. The source association and version/date checks belong to the provenance and review surfaces.
+
+现有 validator 检查标签存在、每个五轴枚举值恰好一次，并在完整 Claim 区块内搜索注册的 `Sxx` token；区块以下一规范 Claim 标题或文件末尾分界，并非任意二级标题结束；因此区块其他正文存在合法来源 token 不证明该来源支持主张，也不证明 Sources 字段实际包含这一 token；此为校验器覆盖边界，并不说明当前正式 Claim 已有此错误；完整 Schema 中 scope 与 limitations 为字符串数组，当前 Markdown 校验没有将它们逐项转成 JSON 后验证
+
+语义审查仍需将准确主张、显式 Sources 字段、当前来源身份、已读证据、范围与局限独立对应，不能把结构有效的 token 当成另一主张的证据，版本日期与证据表面由溯源及审核文档进一步处理
+
 ## Daily research → verified core SOP
 
 A Daily Research Chunk is historical research input, not automatic verified-core expansion.
