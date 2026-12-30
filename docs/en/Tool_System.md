@@ -1726,3 +1726,10 @@ The useful design principle is to separate the key used for documentary deduplic
 CLAIM=PROPOSED; EVIDENCE=FIXED_LOCAL_SOURCE_AND_BOUNDED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED (Agent action control); VALIDATION=NOT_TESTED (Agent runtime). No verified-core status or external paper claim changed
 
 [Chinese counterpart](../zh/Tool_System.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The locally private contextual bandit study is preserved in Jules-coauthored commit [0def85e](https://github.com/lostlight530/agent-foundations/commit/0def85e368ced66748ad08422fd82f627ab13456). In [S66 v1, Theorem 3.2 and Theorem 4.7](https://arxiv.org/html/2404.09413v1), Algorithm 1 satisfies the paper's local differential privacy definition and its regret statement depends on estimator success conditions. Theorem 4.7 uses specified epoch lengths and layered private linear regression parameters; its explicit bound includes horizon exponent 1/2+2β and depends on privacy parameter α, action count and feature dimension. This is a specific statistical learning problem, not tool-call authorization, secrecy of arbitrary text, prompt-injection prevention or API correctness. Historical ToolChain* S43 author metadata is corrected to eight authors in the registry; S59's exact paper lists Afsharrad, Oftadeh, Moradipari and Lall rather than the two previously listed names. A tool policy needs separately defined authority and action effects; this repository has neither the paper's private estimator nor a real authorization executor.
+
+See the [domain-level source reread](../../FOUNDATION/TOOLS.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.
