@@ -157,3 +157,14 @@ Specify the send projection, delivered projection, receiver binding, authority s
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Collaboration_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Collaboration_System.md#2026-12-10-evidence-boundary)
 
 Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态
+
+
+## 2026-12-30 original theory source reread / 原始理论文献复核
+
+The event-triggered consensus study was delivered in the explicitly Jules-coauthored commit [e411a6d](https://github.com/lostlight530/agent-foundations/commit/e411a6db69457d95d82c14c65e300fec6897ea2a). The reread of [S64 v1, Theorem 1](https://arxiv.org/html/2402.03174v1#Thmtheorem1) describes probabilistic ε-average consensus on a connected undirected graph with stated individual dynamics, a Gaussian-process prior, independent Gaussian measurement noise and event-triggered addition of data pairs. It bounds the probability of asymptotic proximity to an average target by at least 1−Nδ, with δ in (0,1/N); it does not establish exact consensus or correctness of messages. Consequently an experiment using this analogue would need measurable numerical states and dynamics, a defined topology and error model as well as a separate external criterion of whether the agreed proposition is correct. No GP controller or consensus engine is implemented here. [S45 v2](https://arxiv.org/abs/2311.07939v2) was submitted 2024-03-26 rather than 2023-11-14, and [S47 v3](https://arxiv.org/abs/2312.08484v3) uses the Self-Play title, dated 2025-12-19; the source records preserve those metadata corrections without changing the historical theoretical text.
+
+事件触发共识研究见明确记录 Jules 共同作者的提交 [e411a6d](https://github.com/lostlight530/agent-foundations/commit/e411a6db69457d95d82c14c65e300fec6897ea2a)，重读 [S64 v1 定理 1](https://arxiv.org/html/2402.03174v1#Thmtheorem1)，结果要求连通无向图、指定个体动力学、Gaussian Process 先验、独立 Gaussian 测量噪声及事件触发数据增补，给出状态渐近接近平均目标的概率至少为 1−Nδ，其中 δ 属于 (0,1/N)，并非精确共识或消息正确性保证，若将其用于类比实验需定义可测数值状态与动力学、拓扑及误差模型，并独立评价共识对象是否真实，本仓未实现 GP 控制器或共识引擎；[S45 v2](https://arxiv.org/abs/2311.07939v2) 提交于 2024-03-26 而非 2023-11-14，[S47 v3](https://arxiv.org/abs/2312.08484v3) 标题含 Self-Play，版本日期为 2025-12-19，登记字段纠正不改写历史理论原文
+
+The paper's theorem text and assumptions were reread in the fixed-version HTML; no independent theorem derivation, paper experiment reproduction or local runtime validation was performed. Commit coauthorship is historical delivery provenance, not an upstream retrieval receipt. Existing Claim IDs and five-axis statuses are unchanged.
+
+本次读取固定版本 HTML 中的定理正文与假设，未独立推导定理、复现论文实验或验证本仓运行时，共同作者信息仅为历史交付溯源，不代表上游采集回执，既有声明 ID 与五轴状态不变
