@@ -143,3 +143,14 @@ Keep execution owner/run scope alongside call ID, preserve the unjoined case whe
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) · [English analysis](../docs/en/Tool_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Tool_System.md#2026-12-10-evidence-boundary)
 
 Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态
+
+
+## 2026-12-30 original theory source reread / 原始理论文献复核
+
+The locally private contextual bandit study is preserved in Jules-coauthored commit [0def85e](https://github.com/lostlight530/agent-foundations/commit/0def85e368ced66748ad08422fd82f627ab13456). In [S66 v1, Theorem 3.2 and Theorem 4.7](https://arxiv.org/html/2404.09413v1), Algorithm 1 satisfies the paper's local differential privacy definition and its regret statement depends on estimator success conditions. Theorem 4.7 uses specified epoch lengths and layered private linear regression parameters; its explicit bound includes horizon exponent 1/2+2β and depends on privacy parameter α, action count and feature dimension. This is a specific statistical learning problem, not tool-call authorization, secrecy of arbitrary text, prompt-injection prevention or API correctness. Historical ToolChain* S43 author metadata is corrected to eight authors in the registry; S59's exact paper lists Afsharrad, Oftadeh, Moradipari and Lall rather than the two previously listed names. A tool policy needs separately defined authority and action effects; this repository has neither the paper's private estimator nor a real authorization executor.
+
+本地隐私上下文 bandit 研究保留于 Jules 共同署名提交 [0def85e](https://github.com/lostlight530/agent-foundations/commit/0def85e368ced66748ad08422fd82f627ab13456)，[S66 v1 定理 3.2 与定理 4.7](https://arxiv.org/html/2404.09413v1) 中算法 1 满足论文自身的本地差分隐私定义，遗憾界依赖估计器成功条件，定理 4.7 使用指定的 epoch 长度及分层隐私线性回归参数，显式上界包含时间跨度指数 1/2+2β，且依赖隐私参数 α、动作数量与特征维度，这是特定统计学习问题而非工具调用授权、任意文本保密、提示注入防护或 API 正确性；历史 ToolChain* S43 作者字段现已按八位作者纠正，S59 真实论文作者为 Afsharrad、Oftadeh、Moradipari、Lall 而非之前登记的两位作者，工具策略仍需要独立界定授权与动作效果，本仓未实现论文隐私估计器或真实授权执行器
+
+The paper's theorem text and assumptions were reread in the fixed-version HTML; no independent theorem derivation, paper experiment reproduction or local runtime validation was performed. Commit coauthorship is historical delivery provenance, not an upstream retrieval receipt. Existing Claim IDs and five-axis statuses are unchanged.
+
+本次读取固定版本 HTML 中的定理正文与假设，未独立推导定理、复现论文实验或验证本仓运行时，共同作者信息仅为历史交付溯源，不代表上游采集回执，既有声明 ID 与五轴状态不变
