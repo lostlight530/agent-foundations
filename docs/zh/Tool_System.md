@@ -1,5 +1,12 @@
 # 智能体工具系统：基于 NLP 强化学习的策略优化与价值对齐 (Tool System)
 
+<a id="current-tools-worked-boundary"></a>
+## 历史策略目标与授权要求
+
+历史 2.1 用策略概率 $\pi_\theta(a|s)$ 描述工具选择，2.2 将硬信任域与工具行为危险边界联系；该公式描述动作分布，并未提供认证主体、实际目标身份、允许操作、策略版本或目标侧效果回执，限制策略更新也不等于核验这些字段；现行 AF-TOOL-001 定义逐动作授权，AF-TOOL-005 保留监控器局限，AF-TOOL-006 定义候选副作用契约，相关实现与验证保持 NOT_IMPLEMENTED/NOT_TESTED；12 月 10 日既有对照同样区分轨迹关联与效果验收；原有锁定路由及 RL 表述保留为研究提案，不写成权限代理、已训练策略或安全执行事实，本次不引入奖励算例、实证比例或沙箱实验
+
+---
+
 ## English technical counterpart and source boundary / 英文专业对应
 
 **English:** Tool invocation must distinguish availability, authorization at decision time, invocation, provider acceptance, observed effect, completion, denial, failure and unknown outcome, the historical policy-optimization descriptions are not a deployed permission sandbox or idempotent external effect controller
@@ -149,6 +156,8 @@
 ：从试错到绝对可控 (Core Mechanisms)
 ### 因果最小化工具过滤 (CMTF) 与目标推断
 arXiv:2606.16813v1《GIST-CMTF: Goal-State Inference for Causal Minimal Tool Filtering in LLM Agents》；
+
+> **2026-12-30 摘要范围纠正：**[GIST-CMTF v1](https://arxiv.org/abs/2606.16813v1) 研究候选目标推断、歧义澄清，并在七种后端进行评估，不建立剔除所有发散概率路径的保证
 严格锁定后验推断上限 $g^{\star}=\arg\max_{g_{i}}p_{i}$ 以及 $V_{t}=F(s_{t},g,T)$；通过物理因果过滤剔除所有发散的概率路径；
 
 ### 2.1 策略优化 (Policy Optimization)
@@ -174,6 +183,8 @@ arXiv:2606.16813v1《GIST-CMTF: Goal-State Inference for Causal Minimal Tool Fil
 ### 基于策略优化的因果路由工具约束
 System Container: Tool System
 Frontier Source: arXiv:2412.19578 (Shixuan Liu 等人, 2024)
+
+> **2026-12-30 摘要范围纠正：**[所引论文](https://arxiv.org/abs/2412.19578) 将强化学习用于科学变量之间的因果图发现，不是经验证的确定性 Agent 工具路由，也不能据此确认本仓实现
 Deterministic Convergence Mechanism: 该研究通过信任域策略裁剪，建立了一个确定性的因果边界，使得原先基于概率分布的工具选择网络（Agent 的工具箱调用）被强制锁定在严谨的因果数学约束中，避免幻觉滥用；
 
 ###
@@ -1726,3 +1737,10 @@ CPython 3.12.16 内存对照实际执行固定源码，获取字节的 Git Blob 
 CLAIM=PROPOSED；EVIDENCE=FIXED_LOCAL_SOURCE_AND_BOUNDED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED（Agent 动作控制）；VALIDATION=NOT_TESTED（Agent 运行时）；不改变可验证核心状态或外部论文主张
 
 [英文对应](../en/Tool_System.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+本地隐私上下文 bandit 研究保留于 Jules 共同署名提交 [0def85e](https://github.com/lostlight530/agent-foundations/commit/0def85e368ced66748ad08422fd82f627ab13456)，[S66 v1 定理 3.2 与定理 4.7](https://arxiv.org/html/2404.09413v1) 中算法 1 满足论文自身的本地差分隐私定义，遗憾界依赖估计器成功条件，定理 4.7 使用指定的 epoch 长度及分层隐私线性回归参数，显式上界包含时间跨度指数 1/2+2β，且依赖隐私参数 α、动作数量与特征维度，这是特定统计学习问题而非工具调用授权、任意文本保密、提示注入防护或 API 正确性；历史 ToolChain* S43 作者字段现已按八位作者纠正，S59 真实论文作者为 Afsharrad、Oftadeh、Moradipari、Lall 而非之前登记的两位作者，工具策略仍需要独立界定授权与动作效果，本仓未实现论文隐私估计器或真实授权执行器
+
+参见[领域文献复核](../../FOUNDATION/TOOLS.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现

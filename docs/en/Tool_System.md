@@ -1,5 +1,12 @@
 # Tool System: Policy Optimization & Value Alignment via NLP RL
 
+<a id="current-tools-worked-boundary"></a>
+## Historical policy objective and authority requirements
+
+The retained §2.1 denotes tool selection by the policy probability $\pi_\theta(a|s)$; §2.2 asserts that a hard trust region keeps tool-call behavior within danger boundaries. The formula as written identifies a distribution over actions, not the authenticated actor, target incarnation, permitted operation, policy revision, or a destination-side effect receipt. A bound on policy updates is not a verification of these fields. The current AF-TOOL-001 defines per-action authority, AF-TOOL-005 retains monitor limits, and AF-TOOL-006 defines a proposed side-effect contract; the relevant Implementation/Validation fields remain NOT_IMPLEMENTED/NOT_TESTED. The existing December 10 comparator similarly separates trace linkage from acceptance. The historical “locked” routing and RL statements are preserved as proposals, not an implemented broker, trained policy or observed safe execution. No new reward example, empirical rate or sandbox experiment is introduced.
+
+---
+
 > **2026-11-15 authoritative research correction.** The tool-routing RL, safety barriers and "locked" action policies described below are historical proposed mechanisms and analogies. They **do not** demonstrate an implemented permission broker, sandbox, approval system, verified safe tool route or zero-incident deployment. The current source-of-truth claim map is [FOUNDATION/TOOLS.md](../../FOUNDATION/TOOLS.md) (AF-TOOL-001..006). In particular the per-action authority requirement and bounded side-effect design remain documentary; this repository has no tool execution runtime.
 
 ## Current research problem: authority and effect are separate states
@@ -138,6 +145,8 @@ Traditional LLM tool use relies heavily on "In-context Learning" and "Greedy Dec
 : From Trial & Error to Absolute Control
 ### Causal Minimal Tool Filtering (CMTF) & Goal Inference
 arXiv:2606.16813v1 "GIST-CMTF: Goal-State Inference for Causal Minimal Tool Filtering in LLM Agents".
+
+> **2026-12-30 abstract-scope correction:** [GIST-CMTF v1](https://arxiv.org/abs/2606.16813v1) describes candidate goal inference, ambiguity clarification and evaluation on seven backends. It does not establish that every divergent probabilistic path can be eliminated.
 Strictly locks posterior bounds with $g^{\star}=\arg\max_{g_{i}}p_{i}$ and $V_{t}=F(s_{t},g,T)$. Physically filters all divergent probabilistic paths.
 
 ### 2.1 Policy Optimization
@@ -163,6 +172,8 @@ We know that RL in an open universe is extremely fragile and hyper-sensitive to 
 ### Causal Discovery with Policy Optimization for Tool Routing
 System Container: Tool System
 Frontier Source: arXiv:2412.19578 (Shixuan Liu et al., 2024)
+
+> **2026-12-30 abstract-scope correction:** [the cited research](https://arxiv.org/abs/2412.19578) applies reinforcement learning to causal graph discovery among scientific variables. It is not a demonstrated deterministic Agent tool router, and does not verify one in this repository.
 Deterministic Convergence Mechanism: The paper establishes a deterministic clipping policy optimization to guarantee causal routing structure bounded by a trust region, effectively forcing probabilistic tool-selection networks to act within causal mathematical constraints.
 
 ###
@@ -1719,3 +1730,10 @@ The useful design principle is to separate the key used for documentary deduplic
 CLAIM=PROPOSED; EVIDENCE=FIXED_LOCAL_SOURCE_AND_BOUNDED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED (Agent action control); VALIDATION=NOT_TESTED (Agent runtime). No verified-core status or external paper claim changed
 
 [Chinese counterpart](../zh/Tool_System.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The locally private contextual bandit study is preserved in Jules-coauthored commit [0def85e](https://github.com/lostlight530/agent-foundations/commit/0def85e368ced66748ad08422fd82f627ab13456). In [S66 v1, Theorem 3.2 and Theorem 4.7](https://arxiv.org/html/2404.09413v1), Algorithm 1 satisfies the paper's local differential privacy definition and its regret statement depends on estimator success conditions. Theorem 4.7 uses specified epoch lengths and layered private linear regression parameters; its explicit bound includes horizon exponent 1/2+2β and depends on privacy parameter α, action count and feature dimension. This is a specific statistical learning problem, not tool-call authorization, secrecy of arbitrary text, prompt-injection prevention or API correctness. Historical ToolChain* S43 author metadata is corrected to eight authors in the registry; S59's exact paper lists Afsharrad, Oftadeh, Moradipari and Lall rather than the two previously listed names. A tool policy needs separately defined authority and action effects; this repository has neither the paper's private estimator nor a real authorization executor.
+
+See the [domain-level source reread](../../FOUNDATION/TOOLS.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.
