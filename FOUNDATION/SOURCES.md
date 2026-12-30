@@ -201,8 +201,9 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 - v1 date: 2024-07-17
 - URL: https://arxiv.org/abs/2407.12461
 - Use: existence of partial EFX and complete EF1 allocations with `1/2`-of-optimal NSW guarantees under subadditive valuations; the abstract also describes a polynomial transformation from an arbitrary input allocation.
-- Conflict note: during the 2026-08-17 audit, the current arXiv abstract and rendered full-text theorem surface were not treated as automatically interchangeable for the exact polynomial-transformation coefficient. Preserve `PRIMARY_SOURCE_CONFLICT` until versioned TeX/PDF re-verification resolves any discrepancy.
-- Verification boundary: do not state the transformation factor as directly relative to optimal unless the theorem used actually provides that relation.
+- Historical conflict note: during the 2026-08-17 audit, the then-observed abstract and rendered theorem surface were not treated as interchangeable for the exact polynomial-transformation coefficient (`PRIMARY_SOURCE_CONFLICT`).
+- Current fixed-version correction (2026-12-30): [v4 abstract](https://arxiv.org/abs/2407.12461v4), [PDF](https://arxiv.org/pdf/2407.12461v4), and [HTML](https://arxiv.org/html/2407.12461v4) agree. Theorems 1.1 and 4.1–4.2 establish existence of partial EFx and complete EF1 allocations with NSW at least half the globally optimal NSW. Theorems 1.3 and 3.1 give a polynomial-time, value-oracle transformation from an arbitrary input allocation to complete EF1 with NSW at least `1/e^(2/e)` (approximately `1/2.08`) times the input NSW, not necessarily optimal NSW. Theorem 4.3 gives the tight EF1 existence bound for subadditive valuations; the introduction separately discusses tightness of partial EFx under additive valuations.
+- Verification boundary: the three current fixed-v4 primary surfaces agree; the earlier discrepancy remains historical and is not reconstructed or erased. The fixed-version theorem text/comparator was checked, not independently proved or reproduced.
 
 ## S23 — MAC-SQL
 
@@ -594,8 +595,8 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 - URL: https://arxiv.org/abs/2402.03174
 - Use: Daily Research Chunk (Collaboration System)
 - Reason for selection: Addresses decentralized multi-agent learning with unknown dynamics, providing a mathematical event-trigger mechanism to bound prediction errors while proving ultimate convergence bounds (safe consensus) mathematically rather than just empirically.
-- Actually extracted paragraphs or formulas: Extracted the trigger function $\rho(x_i, \bar{x}_i) = \eta_i(x_i) - \max \left\{ c |x_i - \bar{x}_i| - \sqrt{N-1} \underline{\eta} , \underline{\eta} \right\}$ and the consensus error bound $\lim_{t \to \infty}\| \tilde{\bm{x}}(t) \| \le 2 c^{-1} N \underline{\eta}$.
-- Verification boundary: Verified from LaTeX Source. The mathematical mechanism proves that ultimate error bounded tracking is achieved under specific local bounds for unknown models, though limited to a scaling effect proportional to $N$.
+- Actually extracted paragraphs or formulas (historical): Extracted the trigger function $\rho(x_i, \bar{x}_i) = \eta_i(x_i) - \max \left\{ c |x_i - \bar{x}_i| - \sqrt{N-1} \underline{\eta} , \underline{\eta} \right\}$ and the consensus error bound $\lim_{t \to \infty}\| \tilde{\bm{x}}(t) \| \le 2 c^{-1} N \underline{\eta}$; the latter was recorded without its probability qualification.
+- Verification boundary: the historical extraction was labelled `Verified from LaTeX Source`. On 2026-12-30, the [fixed v1 PDF](https://arxiv.org/pdf/2402.03174v1) and [HTML, Theorem 1, Eq (17)](https://arxiv.org/html/2402.03174v1#Thmtheorem1) agree that $\Pr\{\lim_{t\to\infty}\|\bm{x}(t)-\bm{1}_N\bar{x}^*\|\le\epsilon\}\ge 1-N\delta$, with $\epsilon=2c^{-1}N\underline{\eta}$ and $0<\delta<1/N$. This is probabilistic approximate average consensus under the connected undirected topology, controlled dynamics, data and GP assumptions, not unconditional or exact convergence. No local controller implementation or paper experiment reproduction.
 
 
 ## S65 — Adversarial Network Optimization under Bandit Feedback: Maximizing Utility in Non-Stationary Multi-Hop Networks
@@ -619,8 +620,9 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 - URL: http://arxiv.org/abs/2404.09413v1
 - Use: Daily Research Chunk (Tool System)
 - Reason for selection: Provides rigorous regret bounds for linear contextual bandits under local privacy constraints, offering tools for privacy-preserving bounded tool routing.
-- Actually extracted paragraphs or formulas: Extracted Algorithm 2 (RegCB.Elimination) and its cumulative regret bound $O(n_1 + A^2\sum_{t=2}^{t_0} n_t\mathcal{E}_{\alpha,\delta}(n_{t-1}))$.
-- Verification boundary: Verified from LaTeX Source. Guarantees depend strictly on assumptions such as local privacy parameter constraints, finite action spaces, bounded mean absolute deviation (MAD) errors, and non-stationary distribution environments.
+- Actually extracted paragraphs or formulas (historical): the original entry attributed the cumulative regret bound $O(n_1 + A^2\sum_{t=2}^{t_0} n_t\mathcal{E}_{\alpha,\delta}(n_{t-1}))$ to `Algorithm 2 (RegCB.Elimination)`.
+- Current fixed-version correction (2026-12-30): [v1 PDF, Section 3/Theorem 3 and Section 4.7/Theorem 4](https://arxiv.org/pdf/2404.09413v1) and [HTML, Theorems 3.2 and 4.7](https://arxiv.org/html/2404.09413v1) agree on the mechanism despite different theorem numbering. Algorithm 1 is action elimination (simplified RegCB.Elimination); Algorithm 2 is layered private linear regression (LPLR). The former's conditional bound is $O(n_1 + A^2\sum_{\tau=2}^{\tau_0}n_\tau\mathcal{E}_{\alpha,\delta}(n_{\tau-1}))$ when the oracle success conditions hold for all action/epoch oracles. The final stated bound uses the prescribed epoch schedule, LPLR parameters and horizon exponent `1/2+2β`.
+- Verification boundary: the original LaTeX verification label is historical. Section 1.1 specifies finite actions, bounded linear features/rewards and stochastic contexts sampled from a common unknown distribution; the authors explicitly exclude adaptively adversarial contexts in that analysis. The previous reference to non-stationary distribution environments is not supported. Privacy guarantee concerns the paper-defined local differential privacy policy, not arbitrary Agent tool routing, and no implementation or independent experiment is claimed.
 
 ## S67 — Critic as Lyapunov function (CALF): a model-free, stability-ensuring agent
 

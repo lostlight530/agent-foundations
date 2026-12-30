@@ -2017,6 +2017,8 @@ $$ \Omega\left(\frac{\sqrt{A_{\text{local}} T}}{\rho}\right) $$
 
 - **System Container:** Collaboration System
 - **Frontier Source:** *Compatibility of Fairness and Nash Welfare under Subadditive Valuations* (arXiv:2407.12461v4, 2024年7月17日)
+
+> **现行来源纠正（2026-12-30）：**2024-07-17 是 v1 日期，[v4](https://arxiv.org/abs/2407.12461v4) 提交于 2025-11-07，[v4 定理正文](https://arxiv.org/html/2407.12461v4)与 [PDF](https://arxiv.org/pdf/2407.12461v4) 一致，定理 1.3/3.1 将任意输入分配转换为完整 EF1 分配且 NSW 至少为输入 NSW 的 `1/e^(2/e)`，而非最优 NSW；次可加估值下的最优 NSW 二分之一属于独立存在性结果（定理 4.1/4.2），引言中加性估值的紧界针对部分 EFx 而非完整 EF1，下方保留历史原文，参见 [S22](../../FOUNDATION/SOURCES.md#s22--compatibility-of-fairness-and-nash-welfare-under-subadditive-valuations)
 - **原始论文问题:** 该论文解决在代理对不可分割物品具有次可加估值时，如何公平分配物品并最大化纳什社会福利（NSW）的问题，旨在解决公平性（如最多相差一个物品的无嫉妒性，EF1）与效率（帕累托最优或最大化NSW）之间的理论冲突；
 - **核心假设:** 代理对不可分割物品具有次可加估值，即两个不相交物品集合的联合价值最多等于它们各自价值的总和（$v_i(S \cup T) \leq v_i(S) + v_i(T)$ 对于 $S \cap T = \emptyset$）；
 - **数学机制:** 该框架证明了每一个具有次可加估值的公平分配实例，都允许存在一个部分EFX（最多相差任何一个物品的无嫉妒）分配或一个完整的EF1分配，且保证其纳什社会福利至少为最优值的二分之一；
