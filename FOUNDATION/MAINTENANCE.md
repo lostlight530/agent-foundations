@@ -89,7 +89,7 @@ The action-reference checker uses the line-oriented `USES_RE`, on direct `*.y*ml
 
 Run structural checks on the exact proposed HEAD, inspect `git status --porcelain` separately for working-tree changes, and record the actual base and complete return statuses when checking delivery scope. A mocked path test is not a real Git diff; a Pages build is not execution of the Foundation tests
 
-当前 validator、测试与 Schema 各有边界：不提供比较基线时不执行保护路径检查；提供基线时仅检查基线至 HEAD 的三点 Git 差分，显式豁免仅按路径匹配，不检查未提交或未追踪文件；应另行核对工作树状态。现有测试覆盖声明分块、五轴拒绝、来源分块及重复 ID、Action 引用示例、Schema 声明、模拟保护路径和 README 结构，不等于完整 Git 集成、语义验真或实验复现。Workflow 引用扫描为直接目录中匹配行格式的静态检查，亦不等于在线执行；当前 Pages 构建并未运行 Foundation 合同测试，不能用页面发布通过替代对应检查
+当前 validator、测试与 Schema 各有边界：不提供比较基线时不执行保护路径检查；提供基线时仅检查基线至 HEAD 的三点 Git 差分，显式豁免仅按路径匹配，不检查未提交或未追踪文件；应另行核对工作树状态；现有测试覆盖声明分块、五轴拒绝、来源分块及重复 ID、Action 引用示例、Schema 声明、模拟保护路径和 README 结构，不等于完整 Git 集成、语义验真或实验复现；Workflow 引用扫描为直接目录中匹配行格式的静态检查，亦不等于在线执行；当前 Pages 构建并未运行 Foundation 合同测试，不能用页面发布通过替代对应检查
 
 ## Independent maintenance decision / 独立维护判定
 
