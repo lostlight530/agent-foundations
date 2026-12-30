@@ -214,6 +214,8 @@ DECA: Decentralizing Block-Wise Adam for Efficient LLM Full-Parameter Fine-Tunin
 
 ### 去中心化随机控制与收敛边界
 arXiv:2605.00160v1《Approximations and Learning for Decentralized Stochastic Control and Near Optimal Finite Window Policies》；完美契合抛弃中心化参数服务器的 DecDPO 路线；
+
+> **2026-12-30 摘要范围纠正：**[固定论文](https://arxiv.org/abs/2605.00160v1) 讨论单步或周期性信息共享与集中式归约，不支持去中心化随机控制普遍消除集中协调的结论，下文历史架构映射不等于该论文定理
 系统通过惩罚项严格约束了去中心化策略演化：$J(\gamma)=E^{\gamma}[\sum_{t=0}^{\infty}\beta^{t}c(x_{t},\mathbf{u_{t}})]$；从数学层面杜绝了无限散度；
 
 ### 网络化非线性系统的半全局输入延迟容忍去中心化优化
