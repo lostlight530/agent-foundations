@@ -229,6 +229,8 @@ DMF 为每个记忆节点分配一个生存分数 (Survival Score) $\Omega$，�
 
 ### 参数化记忆与代理自我演化
 arXiv:2606.04536v1《Scaling Self-Evolving Agents via Parametric Memory》；抛弃脆弱的外部存储库，将记忆收敛至确定性参数更新的轨迹中；
+
+> **2026-12-30 摘要范围纠正：**[原论文 v1](https://arxiv.org/abs/2606.04536v1) 同时使用显式记忆与快速 LoRA 参数更新，动作由策略分布采样，不能据此推出舍弃显式记忆、确定性策略或行为收敛保证
 演化策略界定在 $a_{t}\sim\pi_{\theta_{0}+\Delta_{t}}(\cdot\mid c_{t}),\qquad c_{t}\in\{(q,h_{t},m_{t}),(q,h_{t},m_{t},d)\}$；通过 $\Delta_t$ 的收敛来保障记忆留存下界；
 
 ### 2.1 表征学习与时序对比 (Representation Learning & Temporal Contrast)
@@ -666,6 +668,8 @@ def synchronize_semantic_slice(
 ### 基于协方差的确定性表征 (Deterministic Representation via Covariance)
 System Container: Memory System
 Frontier Source: Set-Inclusive Uncertainty Modeling for Robust Brain Tumor Segmentation (arXiv:2606.30374)
+
+> **2026-12-30 摘要范围纠正：**[所引论文](https://arxiv.org/abs/2606.30374) 研究多模态 MRI 分割的概率 Gaussian 不确定性建模，不能将协方差机制直接作为通用 Agent 记忆确定性分离或收敛的证据，下方代码属于文档类比，不是经本仓验证的实现
 Deterministic Convergence Mechanism: 系统在隐空间中利用协方差映射，从数学上对不确定性进行了限制；通过显式地追踪参数扰动的协方差 $\mathrm{Cov}_{\epsilon}[\nabla_{\theta}L(\theta;\epsilon)]=\frac{\partial{\mu_{i}}}{\partial\theta}^{\top}\mathrm{Cov}_{\epsilon}[\nabla_{r_{i}}L(\theta;\epsilon)]\ \frac{\partial{\mu_{i}}}{\partial\theta}$，它强制记忆表征将高置信度的确定性特征与随机噪声完全分离开来；
 
 ### Source Code Breakdown
