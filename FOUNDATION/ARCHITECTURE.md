@@ -11,6 +11,16 @@
 
 # Architecture Principles / 架构原则
 
+## Source-bound interpretation / 原文证据边界
+
+**EN.** The historical English gradient-vector description and the Chinese Fisher-spectrum wording do not establish one formal metric; the existing AF-ARCH-002/003/004 states distinguish proposed controls, theorem scope and evaluator evidence.
+
+**ZH.** 历史英文梯度向量场与中文费舍尔谱表述尚未建立统一正式指标；AF-ARCH-002/003/004 分别规定候选控制、定理范围与评估证据
+
+[English source reading](../docs/en/Architecture_Principles.md#current-architecture-worked-boundary) · [中文源码解读](../docs/zh/Architecture_Principles.md#current-architecture-worked-boundary)
+
+Current interpretation of the preserved theory text, not a new experiment or claim-state update / 仅对保留理论原文作现行解释，不新增实验或更新声明状态
+
 ## AF-ARCH-001 — System boundary / 系统边界
 
 - **State / 状态:** `SUPPORTED`
@@ -149,3 +159,14 @@ Under a model-constant comparison, pin the SDK/harness and entry path, resolved 
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Architecture_Principles.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Architecture_Principles.md#2026-12-10-evidence-boundary)
 
 Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态
+
+
+## 2026-12-30 original theory source reread / 原始理论文献复核
+
+The original PIN research chunk was delivered in [8938d1e](https://github.com/lostlight530/agent-foundations/commit/8938d1eba596d899c2161c6489d48e072a6d48d2), whose commit records Jules as coauthor. The present reread of [S60 v1, Theorem 2](https://arxiv.org/html/2410.22820v1#Thmtheorem2) identifies a stationary-distribution result for finite-state pairwise interaction network models on asymptotically totally mixing interaction networks. Its conclusion takes the population-size limit first (liminf), then the perturbation parameter to zero; for every positive threshold the stationary probability of the specified low-dissipation region tends to one. This is not a finite-population trajectory convergence or deterministic safety guarantee. To relate this to an architecture quantitatively one would need an explicit finite state space, transition law, graph family and stationary-measure observable; none is supplied by the documentary validator. Separately, the historical AV-AIVAT entry links to [arXiv:2408.06362v1](https://arxiv.org/abs/2408.06362v1), whose actual title is Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces (26 July 2024). The link therefore cannot support the stated agent-evaluation claim. The existing [August 10 erratum](https://github.com/lostlight530/agent-foundations/blob/a0b264c578708fa1c717675073159a0376be826a/historical-audits/01-corrections-and-errata/2026-08-10--august-source-metadata--errata.md) already identifies the correct [arXiv:2608.06362v1](https://arxiv.org/abs/2608.06362v1), dated 2026-08-06. The present exact-version abstract reread confirms that identity and title, without establishing the original retrieval or independently reproducing the reported result.
+
+原 PIN 研究片段见 [8938d1e](https://github.com/lostlight530/agent-foundations/commit/8938d1eba596d899c2161c6489d48e072a6d48d2)，提交元数据明确记录 Jules 为共同作者，本次重读 [S60 v1 定理 2](https://arxiv.org/html/2410.22820v1#Thmtheorem2)，它研究渐近全混合交互网络上有限状态成对交互网络模型的平稳分布，结论先取群体规模的下极限，再令扰动参数趋零，对任意正阈值，平稳分布落在指定低耗散区域的概率趋于一，不是有限群体轨迹收敛或确定性安全保证，若要定量映射为架构，需要明确定义有限状态空间、转移律、图族与平稳分布观测量，现有文档校验器均不提供；另有历史 AV-AIVAT 条目指向 [arXiv:2408.06362v1](https://arxiv.org/abs/2408.06362v1)，其真实标题为 Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces（2024-07-26），不能支持原智能体评估声明，现有[8 月 10 日勘误](https://github.com/lostlight530/agent-foundations/blob/a0b264c578708fa1c717675073159a0376be826a/historical-audits/01-corrections-and-errata/2026-08-10--august-source-metadata--errata.md) 已明确正确身份为 [arXiv:2608.06362v1](https://arxiv.org/abs/2608.06362v1)，版本日期为 2026-08-06，本次重读固定版本摘要确认题名及身份，不证明历史实际采集或独立复现
+
+The paper's theorem text and assumptions were reread in the fixed-version HTML; no independent theorem derivation, paper experiment reproduction or local runtime validation was performed. Commit coauthorship is historical delivery provenance, not an upstream retrieval receipt. Existing Claim IDs and five-axis statuses are unchanged.
+
+本次读取固定版本 HTML 中的定理正文与假设，未独立推导定理、复现论文实验或验证本仓运行时，共同作者信息仅为历史交付溯源，不代表上游采集回执，既有声明 ID 与五轴状态不变

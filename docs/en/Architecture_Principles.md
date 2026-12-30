@@ -1,5 +1,12 @@
 # Architecture Principles & Gradient Entropy
 
+<a id="current-architecture-worked-boundary"></a>
+## Gradient-entropy definition and implementation boundary
+
+The retained section “2.1 What is Gradient Entropy?” describes the divergence of a gradient vector field; the corresponding Chinese section additionally calls the metric a dynamic entropy mapping of the Fisher information matrix spectrum. Those descriptions do not identify the same probability distribution by themselves. Section 2.2 names the threshold `C_max` and the monitored quantity, but does not establish how the threshold is calibrated or how a gradient-level condition is mapped to an operational agent invariant. Neither a new definition of the metric nor a numerical example can resolve that missing equivalence. The current claim map AF-ARCH-002 marks the deterministic shell as NOT_IMPLEMENTED/NOT_TESTED; AF-ARCH-003 and AF-ARCH-004 retain documentary theorem and evaluation boundaries. The actual repository helper `FOUNDATION/validate.py` checks claim metadata, source registration and protected paths, not gradient entropy or control behavior. Treat these specific historical statements as research proposals pending an explicit metric definition, source-bound derivation and revision-matched implementation evidence. No historical formula is replaced and no external theorem is reproduced.
+
+---
+
 > **2026-11-15 authoritative research correction (current reading, not a new experiment).** The historical narrative below contains language about inevitable convergence, absolute safety, and physically guaranteed agent behavior. Those sentences are **research aspirations, analogies, or unverified generalizations**, not established properties of this repository. The current owning claim map is [FOUNDATION/ARCHITECTURE.md](../../FOUNDATION/ARCHITECTURE.md): in particular AF-ARCH-001 (complete system boundary), AF-ARCH-002 (candidate deterministic shell; NOT_IMPLEMENTED), AF-ARCH-003 (theorem assumptions do not transfer to end-to-end agent behavior), and AF-ARCH-004 (evaluator results are evidence, not truth). The repository does not implement an autonomous agent runtime. Historical prose and formulas are retained for inspectability; **this correction governs present interpretation**.
 
 ## Current research argument: from theorem scope to configured-agent claims
@@ -991,6 +998,8 @@ Imagine you are exploring a massive, unknown maze. Instead of wandering randomly
 **System Container**: Architecture Principles
 **Frontier Source**: AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games (Boning Li, Yu Chen, Longbo Huang)
 **URL**: https://arxiv.org/abs/2408.06362v1
+
+> **2026-12-30 source identity correction:** this URL resolves to a different paper, *Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces*, v1 dated 2024-07-26. The AV-AIVAT title, authors, formulas and reported efficiency below cannot be supported by this identifier. The existing [August 10 erratum](../../historical-audits/01-corrections-and-errata/2026-08-10--august-source-metadata--errata.md) identified the correct [arXiv:2608.06362v1](https://arxiv.org/abs/2608.06362v1); the exact-version abstract reread confirms its title.
 **Version & Date**: v1, 2024-08-06
 **Selection Rationale**: Provides a certified anytime-valid adaptive stopping rule with structural boundary constraints for continuous agent evaluation in high-variance imperfect-information environments.
 
@@ -2211,3 +2220,10 @@ Calendar coverage: seven dated inputs across the retained owner corpus, with Eng
 This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
 
 [Chinese counterpart](../zh/Architecture_Principles.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The original PIN research chunk was delivered in [8938d1e](https://github.com/lostlight530/agent-foundations/commit/8938d1eba596d899c2161c6489d48e072a6d48d2), whose commit records Jules as coauthor. The present reread of [S60 v1, Theorem 2](https://arxiv.org/html/2410.22820v1#Thmtheorem2) identifies a stationary-distribution result for finite-state pairwise interaction network models on asymptotically totally mixing interaction networks. Its conclusion takes the population-size limit first (liminf), then the perturbation parameter to zero; for every positive threshold the stationary probability of the specified low-dissipation region tends to one. This is not a finite-population trajectory convergence or deterministic safety guarantee. To relate this to an architecture quantitatively one would need an explicit finite state space, transition law, graph family and stationary-measure observable; none is supplied by the documentary validator. Separately, the historical AV-AIVAT entry links to [arXiv:2408.06362v1](https://arxiv.org/abs/2408.06362v1), whose actual title is Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces (26 July 2024). The link therefore cannot support the stated agent-evaluation claim. The existing [August 10 erratum](https://github.com/lostlight530/agent-foundations/blob/a0b264c578708fa1c717675073159a0376be826a/historical-audits/01-corrections-and-errata/2026-08-10--august-source-metadata--errata.md) already identifies the correct [arXiv:2608.06362v1](https://arxiv.org/abs/2608.06362v1), dated 2026-08-06. The present exact-version abstract reread confirms that identity and title, without establishing the original retrieval or independently reproducing the reported result.
+
+See the [domain-level source reread](../../FOUNDATION/ARCHITECTURE.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.

@@ -1,5 +1,12 @@
 # 智能体核心架构原则与梯度熵理论 (Architecture Principles & Gradient Entropy)
 
+<a id="current-architecture-worked-boundary"></a>
+## 梯度熵定义与实现边界
+
+原有「2.1 梯度熵」英文段落将该指标描述为梯度向量场发散程度，中文对应段落另称其为费舍尔信息阵谱分布的动态熵映射，这两个表述本身未明确相同概率分布或等价条件；原有 2.2 提到监测量与阈值 C_max，却没有在该处明确阈值标定或由梯度条件映射到 Agent 运行性质的证明；不能用另设指标或人为算例补足原定义；现行 AF-ARCH-002 的确定性外壳为 NOT_IMPLEMENTED/NOT_TESTED，AF-ARCH-003、004 保留定理适用域及评估证据边界；实际 FOUNDATION/validate.py 检查声明元数据、来源注册和保护路径，不计算梯度熵或执行控制；上述原有表述仍为研究提案，需要明确指标、来源关联推导及版本一致的实现证据，本次不替换历史公式、不复现外部定理
+
+---
+
 ## English technical counterpart and source boundary / 英文专业对应
 
 **English:** An external optimization theorem or convergence result applies only within its exact assumptions, and does not automatically establish end-to-end guarantees for a stochastic multi-agent system, the deterministic-shell design is a research mapping, not an implemented universal safety controller
@@ -1003,6 +1010,8 @@ $$ \mathfrak{R}(T)= \mathcal{O}\Biggl(\frac{L\cdot\sqrt{\mathbb{E}[H_0-H_T]}}{1-
 **System Container**: Architecture Principles
 **Frontier Source**: AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games (Boning Li, Yu Chen, Longbo Huang)
 **URL**: https://arxiv.org/abs/2408.06362v1
+
+> **2026-12-30 来源身份纠正：**此 URL 对应另一篇论文 Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces，v1 日期为 2024-07-26，下文 AV-AIVAT 标题、作者、公式及效率声明不能由此标识支持，现有[8 月 10 日勘误](../../historical-audits/01-corrections-and-errata/2026-08-10--august-source-metadata--errata.md) 已明确正确来源 [arXiv:2608.06362v1](https://arxiv.org/abs/2608.06362v1)，本次重读固定版本摘要确认其题名
 **Version & Date**: v1, 2024-08-06
 **Selection Rationale**: 提供了一种具有结构性边界约束且经过认证的随时有效自适应停止规则，适用于高方差不完全信息环境中连续的 Agent 评估；
 
@@ -2229,3 +2238,10 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 本节仅建立关系并保留反例，不新增实际运行、Verified Core 提升或自然月结论，科研验证状态沿用各原始记录
 
 [英文版本](../en/Architecture_Principles.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+原 PIN 研究片段见 [8938d1e](https://github.com/lostlight530/agent-foundations/commit/8938d1eba596d899c2161c6489d48e072a6d48d2)，提交元数据明确记录 Jules 为共同作者，本次重读 [S60 v1 定理 2](https://arxiv.org/html/2410.22820v1#Thmtheorem2)，它研究渐近全混合交互网络上有限状态成对交互网络模型的平稳分布，结论先取群体规模的下极限，再令扰动参数趋零，对任意正阈值，平稳分布落在指定低耗散区域的概率趋于一，不是有限群体轨迹收敛或确定性安全保证，若要定量映射为架构，需要明确定义有限状态空间、转移律、图族与平稳分布观测量，现有文档校验器均不提供；另有历史 AV-AIVAT 条目指向 [arXiv:2408.06362v1](https://arxiv.org/abs/2408.06362v1)，其真实标题为 Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces（2024-07-26），不能支持原智能体评估声明，现有[8 月 10 日勘误](https://github.com/lostlight530/agent-foundations/blob/a0b264c578708fa1c717675073159a0376be826a/historical-audits/01-corrections-and-errata/2026-08-10--august-source-metadata--errata.md) 已明确正确身份为 [arXiv:2608.06362v1](https://arxiv.org/abs/2608.06362v1)，版本日期为 2026-08-06，本次重读固定版本摘要确认题名及身份，不证明历史实际采集或独立复现
+
+参见[领域文献复核](../../FOUNDATION/ARCHITECTURE.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
