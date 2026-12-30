@@ -583,6 +583,8 @@ MONTH_OPEN
   - **Publication Date:** 2024-04-15
   - **Reason for selection:** This paper provides a theoretical foundation for integrating locally private constraints in linear contextual bandits, yielding an optimal regret bound. It allows modeling how to bound exploration regret when agents select tools (actions) in privacy-constrained environments.
   - **Actually extracted paragraphs or formulas:** Algorithm 2 (RegCB.Elimination), bounding cumulative regret by $O(n_1 + A^2\sum_{\tau=2}^{\tau_0} n_\tau\mathcal{E}_{\alpha,\delta}(n_{\tau-1}))$.
+
+> **Current source correction (2026-12-30):** [v1 PDF, Theorems 3/4](https://arxiv.org/pdf/2404.09413v1) and [HTML, Theorems 3.2/4.7](https://arxiv.org/html/2404.09413v1) identify Algorithm 1 as action elimination and Algorithm 2 as the LPLR regression oracle. The quoted epoch regret bound concerns Algorithm 1 conditional on oracle success. Section 1.1 uses stochastic contexts from a common unknown distribution and excludes adversarial context analysis, not general non-stationary environments as stated below. See [S66](../../FOUNDATION/SOURCES.md#s66--on-the-optimal-regret-of-locally-private-linear-contextual-bandit).
 - **Original Problem:** (论文原始问题) Whether a minimax optimal regret of $\tilde{O}(\sqrt{T})$ can be achieved in linear contextual bandit problems under local privacy constraints.
 - **Core Assumptions:** (核心假设) The reward model is linear; local privacy is constrained by parameter $\alpha$; action space is finite and contexts are stochastic; errors from the oracle can be effectively bounded by Mean Absolute Deviation (MAD).
 - **Mathematical Mechanism:** (数学机制)
