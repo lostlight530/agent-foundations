@@ -2218,3 +2218,10 @@ Calendar coverage: seven dated inputs across the retained owner corpus, with Eng
 This documentary synthesis does not add a runtime test, Verified Core promotion or natural-month conclusion. Each original validation state is preserved; December `MONTH_OPEN`.
 
 [Chinese counterpart](../zh/Architecture_Principles.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The original PIN research chunk was delivered in [8938d1e](https://github.com/lostlight530/agent-foundations/commit/8938d1eba596d899c2161c6489d48e072a6d48d2), whose commit records Jules as coauthor. The present reread of [S60 v1, Theorem 2](https://arxiv.org/html/2410.22820v1#Thmtheorem2) identifies a stationary-distribution result for finite-state pairwise interaction network models on asymptotically totally mixing interaction networks. Its conclusion takes the population-size limit first (liminf), then the perturbation parameter to zero; for every positive threshold the stationary probability of the specified low-dissipation region tends to one. This is not a finite-population trajectory convergence or deterministic safety guarantee. To relate this to an architecture quantitatively one would need an explicit finite state space, transition law, graph family and stationary-measure observable; none is supplied by the documentary validator. Separately, the historical AV-AIVAT entry links to [arXiv:2408.06362v1](https://arxiv.org/abs/2408.06362v1), whose actual title is Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces (26 July 2024). The link therefore cannot support the stated agent-evaluation claim; the intended paper identity is unresolved.
+
+See the [domain-level source reread](../../FOUNDATION/ARCHITECTURE.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.
