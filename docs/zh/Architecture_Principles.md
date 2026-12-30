@@ -2236,3 +2236,10 @@ CLAIM=PROPOSED; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATI
 本节仅建立关系并保留反例，不新增实际运行、Verified Core 提升或自然月结论，科研验证状态沿用各原始记录
 
 [英文版本](../en/Architecture_Principles.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+原 PIN 研究片段见 [8938d1e](https://github.com/lostlight530/agent-foundations/commit/8938d1eba596d899c2161c6489d48e072a6d48d2)，提交元数据明确记录 Jules 为共同作者，本次重读 [S60 v1 定理 2](https://arxiv.org/html/2410.22820v1#Thmtheorem2)，它研究渐近全混合交互网络上有限状态成对交互网络模型的平稳分布，结论先取群体规模的下极限，再令扰动参数趋零，对任意正阈值，平稳分布落在指定低耗散区域的概率趋于一，不是有限群体轨迹收敛或确定性安全保证，若要定量映射为架构，需要明确定义有限状态空间、转移律、图族与平稳分布观测量，现有文档校验器均不提供；另有历史 AV-AIVAT 条目指向 [arXiv:2408.06362v1](https://arxiv.org/abs/2408.06362v1)，其真实标题为 Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces（2024-07-26），不能支持原智能体评估声明，目标论文身份尚未确认
+
+参见[领域文献复核](../../FOUNDATION/ARCHITECTURE.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
