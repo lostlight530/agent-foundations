@@ -2070,3 +2070,10 @@ This documentary synthesis does not add a runtime test, Verified Core promotion 
 CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_SOURCE_PLUS_EXECUTED_CONSTRUCTED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed Agent-system guard. No new canonical source ID, Verified Core promotion, W53 settlement or December closure. English and Chinese are one research result.
 
 [Chinese counterpart](../zh/Memory_System.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The predictive-window mechanism entered both theory documents in [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b), explicitly coauthored by Jules. The reread of [canonical S63 v3, Assumptions 1–3 and Theorem 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2) shows that the result depends on smooth, strongly convex, Lipschitz cost terms; a bounded convex feasible set; and bounded approximation error. Equation (12) separates decaying initialization regret from residual smoothing and feasible-set terms. The history length of decisions in the loss and the look-ahead prediction window are distinct mathematical parameters; neither is a token-context window or persistent memory capacity. Separately, [S42 v2](https://arxiv.org/abs/2309.12673v2) has version date 2023-11-29 rather than 2023-09-22, and [S61 v3](https://arxiv.org/abs/2410.19450v3) is by Hai Zhong, Xun Wang, Zhuoran Li and Longbo Huang (2026-03-04). Interpret historical bibliographic labels through the registry correction, not as changed original retrieval metadata. A future memory experiment would have to define its decision cost, comparator and prediction-access regime before importing the bound; no implementation of Algorithm 1 or local benchmark is present.
+
+See the [domain-level source reread](../../FOUNDATION/MEMORY.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.
