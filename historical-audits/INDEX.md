@@ -96,6 +96,10 @@ The preferred links below are for navigation. The retained paths point to the sa
 
 The preserved [August 30 evidence ledger](04-evidence-and-closure-ledgers/2026-08-30--august-01-30--evidence-ledger.md) uses the former relative target `AUGUST_2026_01_27_EVIDENCE_LEDGER.md`; its [current archive location](04-evidence-and-closure-ledgers/2026-08-27--august-01-27--evidence-ledger.md) is recorded here without editing the historical body.
 
+The preserved [August 30 provisional blueprint](../docs/monthly/2026-08-through-30-strategic-blueprint.md) still points to the former `docs/AUGUST_2026_01_30_EVIDENCE_LEDGER.md`; use the [August 1–30 archive ledger](04-evidence-and-closure-ledgers/2026-08-30--august-01-30--evidence-ledger.md) for current navigation, without changing the blueprint.
+
+The preserved [November 6 A2 month-relations record](2026-11/2026-11-06-a2-foundations-month-relations.md) transcribes the relative links at rows `S135` and `S144` from an earlier `docs/en/Monthly_Blueprint_Current.md` blob. Those links were relative to the original source document, not the audit path; use the [October](../docs/monthly/2026-10-strategic-blueprint.md) and [September](../docs/monthly/2026-09-strategic-blueprint.md) blueprint owners for current navigation. These paths do not replace the original captured source revision or its content.
+
 ## Archive filename normalization
 
 Only the paths changed; the historical document bodies and original task records are unchanged.

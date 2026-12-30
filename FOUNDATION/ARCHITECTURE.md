@@ -154,7 +154,7 @@ A single missing component can invalidate a cross-run attribution claim: equal m
 
 Under a model-constant comparison, pin the SDK/harness and entry path, resolved provider and model, explicit budget and counter semantics, stop condition, task inputs, tool policies, and evaluator revision. Report budget exhaustion separately from task failure. If the harness paths account for calls or handoffs differently, retain separate cohorts rather than pooling their scores.
 
-固定模型比较时，也要固定 SDK／harness 与入口、解析后的提供方与模型、实际预算和计数规则、终止条件、任务输入、工具策略及评估器版本；预算耗尽单独记录，不并入任务失败。不同入口若以不同方式统计调用或交接，就分组报告，不合并分数
+固定模型比较时，也要固定 SDK／harness 与入口、解析后的提供方与模型、实际预算和计数规则、终止条件、任务输入、工具策略及评估器版本；预算耗尽单独记录，不并入任务失败；不同入口若以不同方式统计调用或交接，就分组报告，不合并分数
 
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Architecture_Principles.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Architecture_Principles.md#2026-12-10-evidence-boundary)
 

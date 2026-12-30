@@ -138,7 +138,7 @@ A tool appearing in a model's menu means capability **availability**, not a gran
 
 Keep execution owner/run scope alongside call ID, preserve the unjoined case when a projection omits it, and keep start/end linkage distinct from acceptance. For a mutating operation require a destination-side receipt tied to the target incarnation and intended effect, or report an unknown outcome without assuming a retry is safe.
 
-调用 ID 与执行归属及运行作用域绑定；投影省略它时保留未关联状态，并把起止事件关联和效果验收分开。变更操作需关联目标代际与预期效果的接收侧回执，否则报告结果未知，不默认安全重试
+调用 ID 与执行归属及运行作用域绑定；投影省略它时保留未关联状态，并把起止事件关联和效果验收分开；变更操作需关联目标代际与预期效果的接收侧回执，否则报告结果未知，不默认安全重试
 
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) · [English analysis](../docs/en/Tool_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Tool_System.md#2026-12-10-evidence-boundary)
 

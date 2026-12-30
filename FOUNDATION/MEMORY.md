@@ -123,7 +123,7 @@ Each arrow would require a separately specified input, authority and failure out
 
 Keep a receipt for source session and revision, admitted projection, and omitted record classes. Compare visible records by identity and order, then independently check state bindings and present authority. For effects check the authoritative destination, not the imported conversation; a missing receipt stays unknown.
 
-记录来源会话及版本、实际导入的投影、未纳入的记录类别。先按身份和顺序对比可见记录，再独立核对状态绑定与现有授权；外部效果按权威接收侧核对，不从导入对话里推断，缺回执就保留未知
+记录来源会话及版本、实际导入的投影、未纳入的记录类别；先按身份和顺序对比可见记录，再独立核对状态绑定与现有授权；外部效果按权威接收侧核对，不从导入对话里推断，缺回执就保留未知
 
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Memory_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Memory_System.md#2026-12-10-evidence-boundary)
 
