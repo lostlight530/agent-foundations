@@ -74,7 +74,8 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 
 - Type: `E1_PRIMARY_STANDARD`
 - Version: January 2026
-- URL: https://www.anthropic.com/constitution
+- URL (January 2026 v1, fixed publisher edition): https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20260120-constitution.md
+- Live publisher URL: https://www.anthropic.com/constitution (December 2026 v2 on 2026-12-30; not substituted for v1)
 - Use: natural-language constitutions shape intended behavior but are living documents and do not ensure adherence.
 
 ## S07 — Anthropic constitutional classifiers
@@ -307,11 +308,11 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2312.15847v3
 - Source identity date: 2023-12-26 (base arXiv record first submission)
-- Exact v3 date: `VERSION_DATE_NOT_RECERTIFIED_IN_THIS_PASS`
+- Exact v3 date: 2025-05-09T01:41:45Z
 - Authors: Chao Sun, Huiming Zhang, Bo Chen, Li Yu
 - URL: https://arxiv.org/abs/2312.15847
 - Use: distributed optimization without a centralized server under heavy-tailed gradient noise, combining neighbor consensus with gradient clipping / stochastic subgradient projection and a paper-level almost-sure convergence result under stated conditions.
-- Verification boundary: source identity, authors, problem statement, and abstract-level convergence proposition are primary-source supported. Exact v3 submission date and long formula transcription remain separate provenance checks.
+- Verification boundary: source identity, authors, problem statement, and abstract-level convergence proposition are primary-source supported. The exact v3 submission date was reread on 2026-12-30; long formula transcription remains a separate check.
 
 ## S34 — Stability of Multi-Agent Learning in Competitive Networks: Delaying the Onset of Chaos
 
@@ -413,7 +414,7 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2309.12673v2
-- Version date: 2023-09-22
+- Version date: 2023-11-29T22:45:39Z
 - Authors: Jerry Yao-Chieh Hu, Donglin Yang, Dennis Wu, Chenwei Xu, Bo-Yu Chen, Han Liu
 - URL: https://arxiv.org/abs/2309.12673
 - Use: sparsemax-based energy and retrieval dynamics for modern Hopfield networks
@@ -424,7 +425,7 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2310.13227v1
 - Version date: 2023-10-20
-- Authors: Yuchen Zhuang
+- Authors: Yuchen Zhuang, Xiang Chen, Tong Yu, Saayan Mitra, Victor Bursztyn, Ryan A. Rossi, Somdeb Sarkhel, Chao Zhang
 - URL: https://arxiv.org/abs/2310.13227
 - Use: Proposed ToolChain*, an efficient tree search-based planning algorithm incorporating A* search to prune high-cost invalid tool actions, bounding exploration space dynamically.
 - Verification boundary: Guarantees rely strictly on task-specific heuristic function quality from long-term memory and large language model self-consistency/imagination bounds, under specific multi-step API function call environments.
@@ -444,7 +445,7 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 ## S45 — Discretized Distributed Optimization over Dynamic Digraphs
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2311.07939v2
-- Version date: 2023-11-14
+- Version date: 2024-03-26T11:54:27Z
 - Authors: Mohammadreza Doostmohammadian, Wei Jiang, Muwahida Liaquat, Alireza Aghasi, Houman Zarrabi
 - URL: https://arxiv.org/abs/2311.07939
 - Use: Proposed discretized distributed optimization over dynamic networks eliminating the need for real-time bi-stochastic weight redesigns under link removals.
@@ -461,15 +462,15 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 - Use: memory-assisted acceleration of consensus for second-order multi-agent systems, including one-tap and M-tap memory formulations under the paper's control/stability assumptions.
 - Verification boundary: source identity, authors, first-version date, and abstract-level proposition are primary-source supported. The result is specific to the paper's second-order consensus/formation-control model and does not establish a general agent-memory mechanism, LLM-agent memory property, or repository implementation.
 
-## S47 — Q-learners Can Provably Collude in the Iterated Prisoner's Dilemma
+## S47 — Self-Play Q-learners Can Provably Collude in the Iterated Prisoner's Dilemma
 
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2312.08484v3
-- Exact v3 date: `VERSION_DATE_NOT_RECERTIFIED_IN_THIS_PASS`
+- Exact v3 date: 2025-12-19T22:24:49Z
 - Authors: Quentin Bertrand, Juan Duque, Emilio Calvano, Gauthier Gidel
 - URL: https://arxiv.org/abs/2312.08484
 - Use: self-play epsilon-greedy Q-learning dynamics in the iterated prisoner's dilemma, including convergence toward a cooperative Pavlov / win-stay-lose-shift policy under the paper's stated assumptions.
-- Verification boundary: base source identity, authors, and paper-level proposition are primary-source supported. Exact v3 submission date and historical formula transcription were not re-certified in this pass. The result is bounded to the studied game, memory, initialization, learning-rate, discount/exploration assumptions and does not establish generic multi-agent collusion, repository implementation, or real-market behavior.
+- Verification boundary: base source identity, authors, and paper-level proposition are primary-source supported. The exact v3 submission date was reread on 2026-12-30; historical formula transcription remains unchecked in that reread. The result is bounded to the studied game, memory, initialization, learning-rate, discount/exploration assumptions and does not establish generic multi-agent collusion, repository implementation, or real-market behavior.
 
 ## S48 — Distributed Proximal-Correction Algorithm for the Sum of Maximal Monotone Operators in Multi-Agent Network
 
@@ -496,7 +497,7 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2312.12558v3
-- Version date: 2023-12-19
+- Version date: 2024-06-03T06:17:33Z
 - Authors: Meshal Alharbi, Mardavij Roozbehani, Munther Dahleh
 - URL: https://arxiv.org/abs/2312.12558
 - Use: Proposed optimistic Q-learning algorithm that achieves sublinear regret independent of state and action cardinalities by incorporating partial knowledge of additive disturbance models.
@@ -563,8 +564,8 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2410.19450v3
-- Version date: 2024-10-25
-- Authors: Yi Ma, Chenyang Wu, Yunsheng Tian, Guannan Zhang, Jianye Hao
+- Version date: 2026-03-04T16:33:38Z
+- Authors: Hai Zhong, Xun Wang, Zhuoran Li, Longbo Huang
 - URL: https://arxiv.org/abs/2410.19450
 - Use: Daily Research Chunk (Memory System)
 - Reason for selection: Provides Offline Value Function Memory (OVM) mechanism and sequential exploration strategies to preserve offline knowledge and adapt seamlessly to online fine-tuning in MARL settings.
@@ -646,7 +647,7 @@ Do not place a fixed historical upper-bound sentence in the middle of the regist
 - Type: `E4_PREPRINT`
 - Identifier: arXiv:2410.17382v1
 - Version date: 2024-10-22
-- Authors: Amirhossein Reisizadeh, Negar Kiyavash
+- Authors: Amirhossein Afsharrad, Parisa Oftadeh, Ahmadreza Moradipari, Sanjay Lall
 - URL: https://arxiv.org/abs/2410.17382
 - Use: Daily Research Chunk (Tool System)
 - Reason for selection: Provides algorithms for networked constrained linear bandit problems, offering rigorous multi-agent regret bounds for exploration-exploitation phases with communication delays.
@@ -775,3 +776,25 @@ SOURCE_REGISTRATION
 - Preserve original Oct12 and Oct14 sections and PR histories byte-for-byte; this is a dated reconciliation note, not an original-producer rewrite or retrospective S63 registration.
 - Current disposition: SOURCE_ID_COLLISION_OPEN / ORIGINAL_ARXIV_OBJECTS_DISTINCT / NO_NEW_ID_ALLOCATED / CLAIM_TRANSFER_BY_S63_ONLY_BLOCKED.
 - Verification performed: compared current source register and EN/ZH architecture citation strings and original PR source scope; no external math theorem replication or document validation command executed here.
+
+
+## 2026-12-30 exact-version bibliographic reconciliation / 精确版本书目对账
+
+Current observation: an exact-version arXiv abstract-page reread of the 58 versioned canonical records, including their submission-history entries and author lists. The following fields are corrected in their owning registry rows; the old values remain visible here and in the earlier Git revision. This is a later bibliographic review, not a historical Jules retrieval receipt or theorem verification.
+
+本次重新读取 58 项 canonical arXiv 精确版本摘要页及版本历史、作者字段，下表修正现行登记字段，原字段与此前 Git 版本仍可追溯，本次复核不替代 Jules 历史采集回执，也不构成定理复现
+
+| Source / 来源 | Previously recorded / 原登记 | Current exact-version primary surface / 当前一手版本 |
+| --- | --- | --- |
+| S33 | v3 date not recertified | [v3](https://arxiv.org/abs/2312.15847v3), 2025-05-09T01:41:45Z |
+| S42 | 2023-09-22 | [v2](https://arxiv.org/abs/2309.12673v2), 2023-11-29T22:45:39Z |
+| S43 | Yuchen Zhuang only | [v1](https://arxiv.org/abs/2310.13227v1), eight authors listed in the corrected row |
+| S45 | 2023-11-14 | [v2](https://arxiv.org/abs/2311.07939v2), 2024-03-26T11:54:27Z |
+| S47 | title omitted Self-Play; v3 date not recertified | [v3](https://arxiv.org/abs/2312.08484v3), 2025-12-19T22:24:49Z |
+| S50 | 2023-12-19 | [v3](https://arxiv.org/abs/2312.12558v3), 2024-06-03T06:17:33Z |
+| S59 | Amirhossein Reisizadeh, Negar Kiyavash | [v1](https://arxiv.org/abs/2410.17382v1), Amirhossein Afsharrad, Parisa Oftadeh, Ahmadreza Moradipari, Sanjay Lall |
+| S61 | 2024-10-25; Yi Ma, Chenyang Wu, Yunsheng Tian, Guannan Zhang, Jianye Hao | [v3](https://arxiv.org/abs/2410.19450v3), 2026-03-04T16:33:38Z; Hai Zhong, Xun Wang, Zhuoran Li, Longbo Huang |
+
+All canonical IDs, historic study text, source-use boundaries and implementation/validation statuses are preserved. This review is restricted to bibliographic identity, authors and version chronology; it does not resolve the S22 theorem-surface conflict or the historical S63 label collision.
+
+The S06 live URL now presents December 2026 v2, whereas its registered edition is January 2026 v1. Both publisher files are retained at [fixed upstream revision](https://github.com/anthropics/claude-constitution/tree/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6), with [publisher changelog](https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/CHANGELOG.md); this pins v1 without promoting v2 evidence. The historical noncanonical S63 alias points to [arXiv:2312.12861v3](https://arxiv.org/abs/2312.12861v3), dated 2025-10-19T00:00:39Z, by Murad Dawood, Sicong Pan, Nils Dengler, Siqi Zhou, Angela P. Schoellig and Maren Bennewitz. It remains distinct from canonical S63; no new ID is assigned.
