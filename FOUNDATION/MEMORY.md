@@ -128,3 +128,14 @@ Keep a receipt for source session and revision, admitted projection, and omitted
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Memory_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Memory_System.md#2026-12-10-evidence-boundary)
 
 Source-bounded interpretation only; no claim-map status, runtime boundary or verification status changed / 仅作有界文献解释，不变更声明图谱、运行时或验证状态
+
+
+## 2026-12-30 original theory source reread / 原始理论文献复核
+
+The predictive-window mechanism entered both theory documents in [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b), explicitly coauthored by Jules. The reread of [canonical S63 v3, Assumptions 1–3 and Theorem 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2) shows that the result depends on smooth, strongly convex, Lipschitz cost terms; a bounded convex feasible set; and bounded approximation error. Equation (12) separates decaying initialization regret from residual smoothing and feasible-set terms. The history length of decisions in the loss and the look-ahead prediction window are distinct mathematical parameters; neither is a token-context window or persistent memory capacity. Separately, [S42 v2](https://arxiv.org/abs/2309.12673v2) has version date 2023-11-29 rather than 2023-09-22, and [S61 v3](https://arxiv.org/abs/2410.19450v3) is by Hai Zhong, Xun Wang, Zhuoran Li and Longbo Huang (2026-03-04). Interpret historical bibliographic labels through the registry correction, not as changed original retrieval metadata. A future memory experiment would have to define its decision cost, comparator and prediction-access regime before importing the bound; no implementation of Algorithm 1 or local benchmark is present.
+
+预测窗口机制于 [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b) 同时进入双语理论文档，提交明确记录 Jules 为共同作者，重读 [canonical S63 v3 假设 1–3 与定理 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2)，该结果依赖光滑、强凸、Lipschitz 成本函数，有界凸可行域以及有界近似误差，式（12）区分随预测长度衰减的初始化遗憾与平滑、可行域残余项，损失中的历史决策长度与前瞻预测窗口是不同数学参数，均不等于 token 上下文窗口或持久记忆容量；此外 [S42 v2](https://arxiv.org/abs/2309.12673v2) 版本日期为 2023-11-29 而非 2023-09-22，[S61 v3](https://arxiv.org/abs/2410.19450v3) 作者为 Hai Zhong、Xun Wang、Zhuoran Li、Longbo Huang，版本日期 2026-03-04，历史字段应依登记表纠正解释而非回写为当时采集事实，未来若检验记忆设计需先定义决策成本、比较对象及预测获取条件，本仓未实现算法 1 或对应基准
+
+The paper's theorem text and assumptions were reread in the fixed-version HTML; no independent theorem derivation, paper experiment reproduction or local runtime validation was performed. Commit coauthorship is historical delivery provenance, not an upstream retrieval receipt. Existing Claim IDs and five-axis statuses are unchanged.
+
+本次读取固定版本 HTML 中的定理正文与假设，未独立推导定理、复现论文实验或验证本仓运行时，共同作者信息仅为历史交付溯源，不代表上游采集回执，既有声明 ID 与五轴状态不变
