@@ -1,5 +1,12 @@
 # Memory System: Representation Learning via SimCLR & Unsupervised Learning
 
+<a id="current-memory-worked-boundary"></a>
+## Temporal-pair assumption and provenance boundary
+
+The retained §2.1 expressly proposes using observations around 0.1 seconds apart as positive pairs and distant observations as negatives. This is an assumption about training pairs, not evidence that the observations describe the same entity or are causally related. The retained §2.3 proposes retaining extracted features rather than the experiences themselves; the present claim map requires separate origin, time, scope, transformation and retention/revocation information (AF-MEM-003) and states that a vector store is not the whole lifecycle (AF-MEM-001). Explicit supersession enables correction without determining factual truth (AF-MEM-005). The cited historical sections and current claim map do not themselves establish that the proposed 0.1-second pairing threshold or feature-only retention meets those contracts. The December 10 documentary comparator further distinguishes visible text import from state recovery. Preserve the historical proposal as such; no trained encoder, retrieval benchmark or new memory record is claimed.
+
+---
+
 ## 2026-11-19 GPT Native Daily Research — bitemporal memory resolution is a governed answer decision
 
 **Task, period, custody.** `foundations/research/daily`, Memory System; logical date 2026-11-19 Asia/Shanghai; producer GPT-6 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY; research identity `foundations/research/daily/2026-11-19/discern-bitemporal-commit-gates-01`. Fresh main `4e8f2eb456739f5560b5f70e0d178e3f24c9a63f`; this prospective English block and its Chinese counterpart are **one research unit** and one source lineage, not two independent experiments.
@@ -208,6 +215,8 @@ The theory establishes a Deterministic Causal Structure (DCS) guaranteed by a mi
 
 ### Parametric Memory & Self-Evolving Agents
 arXiv:2606.04536v1 "Scaling Self-Evolving Agents via Parametric Memory". Discards brittle external datastores, absorbing memory into deterministic parametric shifts.
+
+> **2026-12-30 abstract-scope correction:** the [fixed paper](https://arxiv.org/abs/2606.04536v1) combines explicit memory with fast LoRA updates, and actions are sampled from a policy distribution. It does not establish elimination of explicit memory, a deterministic policy, or behavioral convergence.
 Evolution bounds are defined via $a_{t}\sim\pi_{\theta_{0}+\Delta_{t}}(\cdot\mid c_{t}),\qquad c_{t}\in\{(q,h_{t},m_{t}),(q,h_{t},m_{t},d)\}$. Convergence of $\Delta_t$ ensures a strict behavioral lower bound.
 
 ### 2.1 Representation Learning & Temporal Contrast
@@ -643,6 +652,8 @@ Imagine your memory is a crowded library. Instead of throwing out old books (cat
 ### Deterministic Representation via Covariance
 System Container: Memory System
 Frontier Source: Set-Inclusive Uncertainty Modeling for Robust Brain Tumor Segmentation (arXiv:2606.30374)
+
+> **2026-12-30 abstract-scope correction:** [the cited paper](https://arxiv.org/abs/2606.30374) addresses probabilistic Gaussian uncertainty modeling for multimodal MRI segmentation. Its covariance mechanism is not evidence of deterministic separation or convergence in general agent memory; the code below is a documentary analogy, not a verified repository implementation.
 Deterministic Convergence Mechanism: The system mathematically bounds uncertainty using covariance mapping in the latent space. By explicitly tracking the covariance of parameter perturbations $\mathrm{Cov}_{\epsilon}[\nabla_{\theta}L(\theta;\epsilon)]=\frac{\partial{\mu_{i}}}{\partial\theta}^{\top}\mathrm{Cov}_{\epsilon}[\nabla_{r_{i}}L(\theta;\epsilon)]\ \frac{\partial{\mu_{i}}}{\partial\theta}$, it forces the memory representation to separate confident deterministic features from random noise.
 
 ### Source Code Breakdown
@@ -2063,3 +2074,10 @@ This documentary synthesis does not add a runtime test, Verified Core promotion 
 CLAIM=PROPOSED; EVIDENCE=PINNED_PRIMARY_SOURCE_PLUS_EXECUTED_CONSTRUCTED_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for the proposed Agent-system guard. No new canonical source ID, Verified Core promotion, W53 settlement or December closure. English and Chinese are one research result.
 
 [Chinese counterpart](../zh/Memory_System.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The predictive-window mechanism entered both theory documents in [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b), explicitly coauthored by Jules. The reread of [canonical S63 v3, Assumptions 1–3 and Theorem 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2) shows that the result depends on smooth, strongly convex, Lipschitz cost terms; a bounded convex feasible set; and bounded approximation error. Equation (12) separates decaying initialization regret from residual smoothing and feasible-set terms. The history length of decisions in the loss and the look-ahead prediction window are distinct mathematical parameters; neither is a token-context window or persistent memory capacity. Separately, [S42 v2](https://arxiv.org/abs/2309.12673v2) has version date 2023-11-29 rather than 2023-09-22, and [S61 v3](https://arxiv.org/abs/2410.19450v3) is by Hai Zhong, Xun Wang, Zhuoran Li and Longbo Huang (2026-03-04). Interpret historical bibliographic labels through the registry correction, not as changed original retrieval metadata. A future memory experiment would have to define its decision cost, comparator and prediction-access regime before importing the bound; no implementation of Algorithm 1 or local benchmark is present.
+
+See the [domain-level source reread](../../FOUNDATION/MEMORY.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.

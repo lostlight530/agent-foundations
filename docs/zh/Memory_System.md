@@ -1,5 +1,12 @@
 # 智能体记忆系统：基于 SimCLR 与无监督学习的表示学习 (Memory System)
 
+<a id="current-memory-worked-boundary"></a>
+## 时序配对假设与来源边界
+
+历史 2.1 明确提出将相差约 0.1 秒的观察作为正样本对、远距离观察作为负样本，这是训练样本配对假设，不是两次观察属于同一实体或具有因果关系的证据；历史 2.3 又提出只保留抽取特征而非经历本身，现行 AF-MEM-003 要求另行保留来源、时间、作用域、变换及保留撤销状态，AF-MEM-001 区分向量库存储与完整生命周期，AF-MEM-005 将明确替代与事实正确性分开；上述历史段落与现行声明本身未证实所提 0.1 秒阈值或仅特征保留满足这些契约，12 月 10 日既有文献对照亦区分可见文本导入与状态恢复；保留原历史研究提案，不宣称训练编码器、检索基准或新增记忆记录
+
+---
+
 ## 2026-11-19 GPT Native Daily Research — 双时间记忆解析与最终回答承诺必须分别验证
 
 **任务、周期与身份。** Canonical ID `foundations/research/daily`，Memory System，逻辑日 2026-11-19 Asia/Shanghai，GPT-6 / GPT_NATIVE / HUMAN_REQUESTED / NOT_JULES_REPLAY；研究身份 `foundations/research/daily/2026-11-19/discern-bitemporal-commit-gates-01`，冷启动 main `4e8f2eb456739f5560b5f70e0d178e3f24c9a63f`。中英两份是**同一研究 unit、同一来源**，不能计为两次独立复现。
@@ -222,6 +229,8 @@ DMF 为每个记忆节点分配一个生存分数 (Survival Score) $\Omega$，�
 
 ### 参数化记忆与代理自我演化
 arXiv:2606.04536v1《Scaling Self-Evolving Agents via Parametric Memory》；抛弃脆弱的外部存储库，将记忆收敛至确定性参数更新的轨迹中；
+
+> **2026-12-30 摘要范围纠正：**[原论文 v1](https://arxiv.org/abs/2606.04536v1) 同时使用显式记忆与快速 LoRA 参数更新，动作由策略分布采样，不能据此推出舍弃显式记忆、确定性策略或行为收敛保证
 演化策略界定在 $a_{t}\sim\pi_{\theta_{0}+\Delta_{t}}(\cdot\mid c_{t}),\qquad c_{t}\in\{(q,h_{t},m_{t}),(q,h_{t},m_{t},d)\}$；通过 $\Delta_t$ 的收敛来保障记忆留存下界；
 
 ### 2.1 表征学习与时序对比 (Representation Learning & Temporal Contrast)
@@ -659,6 +668,8 @@ def synchronize_semantic_slice(
 ### 基于协方差的确定性表征 (Deterministic Representation via Covariance)
 System Container: Memory System
 Frontier Source: Set-Inclusive Uncertainty Modeling for Robust Brain Tumor Segmentation (arXiv:2606.30374)
+
+> **2026-12-30 摘要范围纠正：**[所引论文](https://arxiv.org/abs/2606.30374) 研究多模态 MRI 分割的概率 Gaussian 不确定性建模，不能将协方差机制直接作为通用 Agent 记忆确定性分离或收敛的证据，下方代码属于文档类比，不是经本仓验证的实现
 Deterministic Convergence Mechanism: 系统在隐空间中利用协方差映射，从数学上对不确定性进行了限制；通过显式地追踪参数扰动的协方差 $\mathrm{Cov}_{\epsilon}[\nabla_{\theta}L(\theta;\epsilon)]=\frac{\partial{\mu_{i}}}{\partial\theta}^{\top}\mathrm{Cov}_{\epsilon}[\nabla_{r_{i}}L(\theta;\epsilon)]\ \frac{\partial{\mu_{i}}}{\partial\theta}$，它强制记忆表征将高置信度的确定性特征与随机噪声完全分离开来；
 
 ### Source Code Breakdown
@@ -2085,3 +2096,10 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIG
 CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SOURCE_PLUS_EXECUTED_CONSTRUCTED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（所提 Agent 系统门）；不新增 canonical source ID，不晋升 Verified Core，不收口 W53 或十二月；中英为同一科研结果
 
 [英文对应](../en/Memory_System.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+预测窗口机制于 [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b) 同时进入双语理论文档，提交明确记录 Jules 为共同作者，重读 [canonical S63 v3 假设 1–3 与定理 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2)，该结果依赖光滑、强凸、Lipschitz 成本函数，有界凸可行域以及有界近似误差，式（12）区分随预测长度衰减的初始化遗憾与平滑、可行域残余项，损失中的历史决策长度与前瞻预测窗口是不同数学参数，均不等于 token 上下文窗口或持久记忆容量；此外 [S42 v2](https://arxiv.org/abs/2309.12673v2) 版本日期为 2023-11-29 而非 2023-09-22，[S61 v3](https://arxiv.org/abs/2410.19450v3) 作者为 Hai Zhong、Xun Wang、Zhuoran Li、Longbo Huang，版本日期 2026-03-04，历史字段应依登记表纠正解释而非回写为当时采集事实，未来若检验记忆设计需先定义决策成本、比较对象及预测获取条件，本仓未实现算法 1 或对应基准
+
+参见[领域文献复核](../../FOUNDATION/MEMORY.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
