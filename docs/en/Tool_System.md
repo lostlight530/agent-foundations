@@ -145,6 +145,8 @@ Traditional LLM tool use relies heavily on "In-context Learning" and "Greedy Dec
 : From Trial & Error to Absolute Control
 ### Causal Minimal Tool Filtering (CMTF) & Goal Inference
 arXiv:2606.16813v1 "GIST-CMTF: Goal-State Inference for Causal Minimal Tool Filtering in LLM Agents".
+
+> **2026-12-30 abstract-scope correction:** [GIST-CMTF v1](https://arxiv.org/abs/2606.16813v1) describes candidate goal inference, ambiguity clarification and evaluation on seven backends. It does not establish that every divergent probabilistic path can be eliminated.
 Strictly locks posterior bounds with $g^{\star}=\arg\max_{g_{i}}p_{i}$ and $V_{t}=F(s_{t},g,T)$. Physically filters all divergent probabilistic paths.
 
 ### 2.1 Policy Optimization
@@ -170,6 +172,8 @@ We know that RL in an open universe is extremely fragile and hyper-sensitive to 
 ### Causal Discovery with Policy Optimization for Tool Routing
 System Container: Tool System
 Frontier Source: arXiv:2412.19578 (Shixuan Liu et al., 2024)
+
+> **2026-12-30 abstract-scope correction:** [the cited research](https://arxiv.org/abs/2412.19578) applies reinforcement learning to causal graph discovery among scientific variables. It is not a demonstrated deterministic Agent tool router, and does not verify one in this repository.
 Deterministic Convergence Mechanism: The paper establishes a deterministic clipping policy optimization to guarantee causal routing structure bounded by a trust region, effectively forcing probabilistic tool-selection networks to act within causal mathematical constraints.
 
 ###
