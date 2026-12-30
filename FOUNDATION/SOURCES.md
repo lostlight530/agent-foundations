@@ -74,7 +74,8 @@ Review the owning Identifier, URL, bibliographic identity and version provenance
 
 - Type: `E1_PRIMARY_STANDARD`
 - Version: January 2026
-- URL (January 2026 v1, fixed publisher edition): https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20260120-constitution.md
+- URL: https://github.com/anthropics/claude-constitution/blob/6ac324c75ae4c1e52c222b0a4c7ad10a2269a6f6/20260120-constitution.md
+- Fixed publisher edition: January 2026 v1.
 - Live publisher URL: https://www.anthropic.com/constitution (December 2026 v2 on 2026-12-30; not substituted for v1)
 - Use: natural-language constitutions shape intended behavior but are living documents and do not ensure adherence.
 
