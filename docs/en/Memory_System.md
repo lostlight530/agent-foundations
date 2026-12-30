@@ -215,6 +215,8 @@ The theory establishes a Deterministic Causal Structure (DCS) guaranteed by a mi
 
 ### Parametric Memory & Self-Evolving Agents
 arXiv:2606.04536v1 "Scaling Self-Evolving Agents via Parametric Memory". Discards brittle external datastores, absorbing memory into deterministic parametric shifts.
+
+> **2026-12-30 abstract-scope correction:** the [fixed paper](https://arxiv.org/abs/2606.04536v1) combines explicit memory with fast LoRA updates, and actions are sampled from a policy distribution. It does not establish elimination of explicit memory, a deterministic policy, or behavioral convergence.
 Evolution bounds are defined via $a_{t}\sim\pi_{\theta_{0}+\Delta_{t}}(\cdot\mid c_{t}),\qquad c_{t}\in\{(q,h_{t},m_{t}),(q,h_{t},m_{t},d)\}$. Convergence of $\Delta_t$ ensures a strict behavioral lower bound.
 
 ### 2.1 Representation Learning & Temporal Contrast
@@ -650,6 +652,8 @@ Imagine your memory is a crowded library. Instead of throwing out old books (cat
 ### Deterministic Representation via Covariance
 System Container: Memory System
 Frontier Source: Set-Inclusive Uncertainty Modeling for Robust Brain Tumor Segmentation (arXiv:2606.30374)
+
+> **2026-12-30 abstract-scope correction:** [the cited paper](https://arxiv.org/abs/2606.30374) addresses probabilistic Gaussian uncertainty modeling for multimodal MRI segmentation. Its covariance mechanism is not evidence of deterministic separation or convergence in general agent memory; the code below is a documentary analogy, not a verified repository implementation.
 Deterministic Convergence Mechanism: The system mathematically bounds uncertainty using covariance mapping in the latent space. By explicitly tracking the covariance of parameter perturbations $\mathrm{Cov}_{\epsilon}[\nabla_{\theta}L(\theta;\epsilon)]=\frac{\partial{\mu_{i}}}{\partial\theta}^{\top}\mathrm{Cov}_{\epsilon}[\nabla_{r_{i}}L(\theta;\epsilon)]\ \frac{\partial{\mu_{i}}}{\partial\theta}$, it forces the memory representation to separate confident deterministic features from random noise.
 
 ### Source Code Breakdown
