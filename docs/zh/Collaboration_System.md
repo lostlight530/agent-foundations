@@ -3416,3 +3416,10 @@ CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD_AND_CONSTRUCTED_FINITE_CONTROL（Dail
 三项断言全部通过，退出码0，得到本地实际反例：请求结果与取消终态不是同一观测量；任务身份、取消次数、实际终态及效果回执需要分别核验；取消不自动补偿外部效果、不自动撤销权限，也不证明外部任务已回滚；此为构造的本地控制，不是生产失败率统计
 
 CLAIM=PROPOSED；EVIDENCE=PRIMARY_SOURCE_AND_EXECUTED_LOCAL_RUNTIME_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（真实 Agent 系统组合），未运行外部 Agent，未改变权限、登记新来源 ID、提升 Verified Core、改写 W52 或收口十二月，[英文版本](../en/Collaboration_System.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+事件触发共识研究见明确记录 Jules 共同作者的提交 [e411a6d](https://github.com/lostlight530/agent-foundations/commit/e411a6db69457d95d82c14c65e300fec6897ea2a)，重读 [S64 v1 定理 1](https://arxiv.org/html/2402.03174v1#Thmtheorem1)，结果要求连通无向图、指定个体动力学、Gaussian Process 先验、独立 Gaussian 测量噪声及事件触发数据增补，给出状态渐近接近平均目标的概率至少为 1−Nδ，其中 δ 属于 (0,1/N)，并非精确共识或消息正确性保证，若将其用于类比实验需定义可测数值状态与动力学、拓扑及误差模型，并独立评价共识对象是否真实，本仓未实现 GP 控制器或共识引擎；[S45 v2](https://arxiv.org/abs/2311.07939v2) 提交于 2024-03-26 而非 2023-11-14，[S47 v3](https://arxiv.org/abs/2312.08484v3) 标题含 Self-Play，版本日期为 2025-12-19，登记字段纠正不改写历史理论原文
+
+参见[领域文献复核](../../FOUNDATION/COLLABORATION.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
