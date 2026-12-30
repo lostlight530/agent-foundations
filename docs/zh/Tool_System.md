@@ -156,6 +156,8 @@
 ：从试错到绝对可控 (Core Mechanisms)
 ### 因果最小化工具过滤 (CMTF) 与目标推断
 arXiv:2606.16813v1《GIST-CMTF: Goal-State Inference for Causal Minimal Tool Filtering in LLM Agents》；
+
+> **2026-12-30 摘要范围纠正：**[GIST-CMTF v1](https://arxiv.org/abs/2606.16813v1) 研究候选目标推断、歧义澄清，并在七种后端进行评估，不建立剔除所有发散概率路径的保证
 严格锁定后验推断上限 $g^{\star}=\arg\max_{g_{i}}p_{i}$ 以及 $V_{t}=F(s_{t},g,T)$；通过物理因果过滤剔除所有发散的概率路径；
 
 ### 2.1 策略优化 (Policy Optimization)
@@ -181,6 +183,8 @@ arXiv:2606.16813v1《GIST-CMTF: Goal-State Inference for Causal Minimal Tool Fil
 ### 基于策略优化的因果路由工具约束
 System Container: Tool System
 Frontier Source: arXiv:2412.19578 (Shixuan Liu 等人, 2024)
+
+> **2026-12-30 摘要范围纠正：**[所引论文](https://arxiv.org/abs/2412.19578) 将强化学习用于科学变量之间的因果图发现，不是经验证的确定性 Agent 工具路由，也不能据此确认本仓实现
 Deterministic Convergence Mechanism: 该研究通过信任域策略裁剪，建立了一个确定性的因果边界，使得原先基于概率分布的工具选择网络（Agent 的工具箱调用）被强制锁定在严谨的因果数学约束中，避免幻觉滥用；
 
 ###
