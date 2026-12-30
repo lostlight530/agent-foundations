@@ -2092,3 +2092,10 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_SOURCE_PLUS_CONSTRUCTED_CONTROL；MAPPING=DESIG
 CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SOURCE_PLUS_EXECUTED_CONSTRUCTED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（所提 Agent 系统门）；不新增 canonical source ID，不晋升 Verified Core，不收口 W53 或十二月；中英为同一科研结果
 
 [英文对应](../en/Memory_System.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+预测窗口机制于 [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b) 同时进入双语理论文档，提交明确记录 Jules 为共同作者，重读 [canonical S63 v3 假设 1–3 与定理 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2)，该结果依赖光滑、强凸、Lipschitz 成本函数，有界凸可行域以及有界近似误差，式（12）区分随预测长度衰减的初始化遗憾与平滑、可行域残余项，损失中的历史决策长度与前瞻预测窗口是不同数学参数，均不等于 token 上下文窗口或持久记忆容量；此外 [S42 v2](https://arxiv.org/abs/2309.12673v2) 版本日期为 2023-11-29 而非 2023-09-22，[S61 v3](https://arxiv.org/abs/2410.19450v3) 作者为 Hai Zhong、Xun Wang、Zhuoran Li、Longbo Huang，版本日期 2026-03-04，历史字段应依登记表纠正解释而非回写为当时采集事实，未来若检验记忆设计需先定义决策成本、比较对象及预测获取条件，本仓未实现算法 1 或对应基准
+
+参见[领域文献复核](../../FOUNDATION/MEMORY.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
