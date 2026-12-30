@@ -998,6 +998,8 @@ Imagine you are exploring a massive, unknown maze. Instead of wandering randomly
 **System Container**: Architecture Principles
 **Frontier Source**: AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games (Boning Li, Yu Chen, Longbo Huang)
 **URL**: https://arxiv.org/abs/2408.06362v1
+
+> **2026-12-30 source identity correction:** this URL resolves to a different paper, *Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces*, v1 dated 2024-07-26. The AV-AIVAT title, authors, formulas and reported efficiency below cannot be supported by this identifier; their intended source is unresolved.
 **Version & Date**: v1, 2024-08-06
 **Selection Rationale**: Provides a certified anytime-valid adaptive stopping rule with structural boundary constraints for continuous agent evaluation in high-variance imperfect-information environments.
 
