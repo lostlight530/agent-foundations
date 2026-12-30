@@ -1,5 +1,12 @@
 # Collaboration System: Distributed Convergence via Pure Decentralized Spectral Graph Optimization (DecDPO)
 
+<a id="current-collaboration-worked-boundary"></a>
+## The historical mixing matrix and consensus subject
+
+The retained §2.1 defines W through row and column sums equal to one and an averaging update; §2.2 then describes a spectral gap and claims convergence to a global optimum. Under the stated averaging update, the column-sum condition preserves the sum of the iterated states, but does not identify that sum or its mean with an independently defined optimization objective or factual reference. The row/column conditions by themselves do not establish the convergence rate asserted for arbitrary graph or update choices. The existing AF-COLLAB-005 is a proposed typed-consensus requirement; AF-COLLAB-006 remains REFERENCE_ONLY/NOT_TESTED, mapped to S57 (the fixed registry entry describes the source's semantic magnetisation/cohesion formulas). AF-COLLAB-001 retains CHMAS as the distinct topology counterexample. Do not read the historical W formula or S57's documented cohesion statistic as an implemented transport, an optimum certificate, or proof of factual accuracy. No external paper, consensus service or topology benchmark was reproduced.
+
+---
+
 > **2026-11-15 authoritative research correction.** Claims below that central coordination is universally obsolete, that DecDPO guarantees all-agent agreement, or that coordination algorithms ensure universally correct outcomes are historical theoretical proposals or overgeneralizations. The current [FOUNDATION/COLLABORATION.md](../../FOUNDATION/COLLABORATION.md) specifically retains AF-COLLAB-001 as topology counterevidence and AF-COLLAB-006 as **agreement != factual correctness**. No local multi-agent transport, consensus runtime or distributed correctness test exists.
 
 ## Current research problem: distinguish consensus, state and truth
@@ -217,6 +224,8 @@ It proves decentralized dynamic tracking of global gradients, eliminating black-
 
 ### Decentralized Stochastic Control & Convergence Bounds
 arXiv:2605.00160v1 "Approximations and Learning for Decentralized Stochastic Control and Near Optimal Finite Window Policies". Perfectly aligns with our DecDPO route removing central servers.
+
+> **2026-12-30 abstract-scope correction:** the [fixed paper](https://arxiv.org/abs/2605.00160v1) analyzes one-step/periodic information sharing and a centralized reduction. It does not establish that decentralized stochastic control universally removes central coordination; the historical design mapping below is not a theorem of that paper.
 The system physically bounds decentralized policy evolution via $J(\gamma)=E^{\gamma}[\sum_{t=0}^{\infty}\beta^{t}c(x_{t},\mathbf{u_{t}})]$, effectively destroying infinite divergence in math.
 
 ### Semiglobal Input-Delay Tolerance Algorithm for Distributed Nonconvex Optimization
@@ -3564,3 +3573,10 @@ Actual CPython 3.12.16 experiment at UTC 2026-12-27T17:04:41Z: synchronize three
 All three assertions passed, exit 0. This local counterexample demonstrates that the request result and terminal cancelled category are different observations. A task identity, actual terminal state, cancellation count and effect receipts require separate custody; cancellation is not itself compensation, permission revocation or evidence of external task rollback. These are authored local controls, not estimates of deployment failures.
 
 CLAIM=PROPOSED; EVIDENCE=PRIMARY_SOURCE_AND_EXECUTED_LOCAL_RUNTIME_CONTROL; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED for Agent system composition. No external agent, permission changes, new canonical source ID, Verified Core promotion, W52 rewrite or December closure. [Chinese counterpart](../zh/Collaboration_System.md)
+
+
+## 2026-12-30 original paper reread — current interpretation
+
+The event-triggered consensus study was delivered in the explicitly Jules-coauthored commit [e411a6d](https://github.com/lostlight530/agent-foundations/commit/e411a6db69457d95d82c14c65e300fec6897ea2a). The reread of [S64 v1, Theorem 1](https://arxiv.org/html/2402.03174v1#Thmtheorem1) describes probabilistic ε-average consensus on a connected undirected graph with stated individual dynamics, a Gaussian-process prior, independent Gaussian measurement noise and event-triggered addition of data pairs. It bounds the probability of asymptotic proximity to an average target by at least 1−Nδ, with δ in (0,1/N); it does not establish exact consensus or correctness of messages. Consequently an experiment using this analogue would need measurable numerical states and dynamics, a defined topology and error model as well as a separate external criterion of whether the agreed proposition is correct. No GP controller or consensus engine is implemented here. [S45 v2](https://arxiv.org/abs/2311.07939v2) was submitted 2024-03-26 rather than 2023-11-14, and [S47 v3](https://arxiv.org/abs/2312.08484v3) uses the Self-Play title, dated 2025-12-19; the source records preserve those metadata corrections without changing the historical theoretical text.
+
+See the [domain-level source reread](../../FOUNDATION/COLLABORATION.md) and [current source registry](../../FOUNDATION/SOURCES.md). The original research paragraphs remain as delivered; this section is a later source check, not a new historical execution or local implementation.
