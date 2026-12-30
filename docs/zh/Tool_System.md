@@ -1733,3 +1733,10 @@ CPython 3.12.16 内存对照实际执行固定源码，获取字节的 Git Blob 
 CLAIM=PROPOSED；EVIDENCE=FIXED_LOCAL_SOURCE_AND_BOUNDED_CONTROL；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED（Agent 动作控制）；VALIDATION=NOT_TESTED（Agent 运行时）；不改变可验证核心状态或外部论文主张
 
 [英文对应](../en/Tool_System.md)
+
+
+## 2026-12-30 原始论文重读｜当前解释
+
+本地隐私上下文 bandit 研究保留于 Jules 共同署名提交 [0def85e](https://github.com/lostlight530/agent-foundations/commit/0def85e368ced66748ad08422fd82f627ab13456)，[S66 v1 定理 3.2 与定理 4.7](https://arxiv.org/html/2404.09413v1) 中算法 1 满足论文自身的本地差分隐私定义，遗憾界依赖估计器成功条件，定理 4.7 使用指定的 epoch 长度及分层隐私线性回归参数，显式上界包含时间跨度指数 1/2+2β，且依赖隐私参数 α、动作数量与特征维度，这是特定统计学习问题而非工具调用授权、任意文本保密、提示注入防护或 API 正确性；历史 ToolChain* S43 作者字段现已按八位作者纠正，S59 真实论文作者为 Afsharrad、Oftadeh、Moradipari、Lall 而非之前登记的两位作者，工具策略仍需要独立界定授权与动作效果，本仓未实现论文隐私估计器或真实授权执行器
+
+参见[领域文献复核](../../FOUNDATION/TOOLS.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
