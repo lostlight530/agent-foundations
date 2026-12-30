@@ -1010,6 +1010,8 @@ $$ \mathfrak{R}(T)= \mathcal{O}\Biggl(\frac{L\cdot\sqrt{\mathbb{E}[H_0-H_T]}}{1-
 **System Container**: Architecture Principles
 **Frontier Source**: AV-AIVAT: 74x Cheaper Agent Evaluation with Certified Anytime-Valid Stopping in Imperfect-Information Games (Boning Li, Yu Chen, Longbo Huang)
 **URL**: https://arxiv.org/abs/2408.06362v1
+
+> **2026-12-30 来源身份纠正：**此 URL 对应另一篇论文 Certain Aspects of Deferred Statistical Convergence of Sequences in Probabilistic Normed Spaces，v1 日期为 2024-07-26，下文 AV-AIVAT 标题、作者、公式及效率声明不能由此标识支持，目标来源尚未确认
 **Version & Date**: v1, 2024-08-06
 **Selection Rationale**: 提供了一种具有结构性边界约束且经过认证的随时有效自适应停止规则，适用于高方差不完全信息环境中连续的 Agent 评估；
 
