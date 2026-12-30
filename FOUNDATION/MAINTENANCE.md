@@ -10,7 +10,7 @@ This contract governs the verified-core maintenance/control plane: native produc
 
 It does not by itself authorize changes to historical `docs/**`, domain claim maps, sources, schemas, runtime/dependency surfaces, `.github/**`, private producer-side task controls, or generated research content. Those surfaces may be read as evidence and changed only when the current owning repository authority or maintainer explicitly makes them part of a repair.
 
-本契约负责可验证核心的维护/控制平面：当前 GPT Native 与历史 Jules 等原生生产者的研究产物均作为带独立来源身份的仓库证据，核心准入、独立审核、Independent GPT 恢复/修复、周期解释、验证器职责、并发和交付纪律仍分别适用，本契约不授权改写历史研究流或重建私有生产者控制。
+本契约负责可验证核心的维护/控制平面：当前 GPT Native 与历史 Jules 等原生生产者的研究产物均作为带独立来源身份的仓库证据，核心准入、独立审核、Independent GPT 恢复/修复、周期解释、验证器职责、并发和交付纪律仍分别适用，本契约不授权改写历史研究流或重建私有生产者控制
 
 ## Research cadence and admission / 科研周期与准入
 

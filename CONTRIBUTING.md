@@ -92,7 +92,7 @@ For on-demand work on a claim or source record, name the owning surface and pinn
 
 For review, pin the revision actually examined. Use public role labels and put only traceable, permitted evidence in the PR; same-producer checks and independent review are distinct
 
-按需更新说明归属文件及固定版本的公开证据，不代替既有周期交付。评审标明实际核对的版本，使用可公开的角色称谓；同一产出者的自查不等于独立核验
+按需更新说明归属文件及固定版本的公开证据，不代替既有周期交付；评审标明实际核对的版本，使用可公开的角色称谓；同一产出者的自查不等于独立核验
 
 ## Security, privacy, license, and attribution
 

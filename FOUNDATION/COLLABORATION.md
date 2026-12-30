@@ -152,7 +152,7 @@ No one proposition logically follows from another without additional premises. C
 
 Specify the send projection, delivered projection, receiver binding, authority scope, and task/oracle separately. Compare whether a decision cites an included source, whether the receiver is authorized, and whether the externally scored outcome is correct as independent outcomes, not as a single collaboration success score.
 
-分别记录发送投影、实际投递投影、接收方绑定、权限范围与任务／评估基准。决定是否引用实际收到的来源、接收者是否有权行动、外部评定的结果是否正确，这三项独立判定，不压成一个协作成功分数
+分别记录发送投影、实际投递投影、接收方绑定、权限范围与任务／评估基准；决定是否引用实际收到的来源、接收者是否有权行动、外部评定的结果是否正确，这三项独立判定，不压成一个协作成功分数
 
 [Versioned external source](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) · [English analysis](../docs/en/Collaboration_System.md#2026-12-10-evidence-boundary) · [中文论证](../docs/zh/Collaboration_System.md#2026-12-10-evidence-boundary)
 
