@@ -2103,3 +2103,16 @@ CLAIM=PROPOSED；EVIDENCE=PINNED_PRIMARY_SOURCE_PLUS_EXECUTED_CONSTRUCTED_CONTRO
 预测窗口机制于 [5041cce](https://github.com/lostlight530/agent-foundations/commit/5041ccefb9777cc6214a11374c35ce510e01622b) 同时进入双语理论文档，提交明确记录 Jules 为共同作者，重读 [canonical S63 v3 假设 1–3 与定理 2](https://arxiv.org/html/2410.23574v3#Thmtheorem2)，该结果依赖光滑、强凸、Lipschitz 成本函数，有界凸可行域以及有界近似误差，式（12）区分随预测长度衰减的初始化遗憾与平滑、可行域残余项，损失中的历史决策长度与前瞻预测窗口是不同数学参数，均不等于 token 上下文窗口或持久记忆容量；此外 [S42 v2](https://arxiv.org/abs/2309.12673v2) 版本日期为 2023-11-29 而非 2023-09-22，[S61 v3](https://arxiv.org/abs/2410.19450v3) 作者为 Hai Zhong、Xun Wang、Zhuoran Li、Longbo Huang，版本日期 2026-03-04，历史字段应依登记表纠正解释而非回写为当时采集事实，未来若检验记忆设计需先定义决策成本、比较对象及预测获取条件，本仓未实现算法 1 或对应基准
 
 参见[领域文献复核](../../FOUNDATION/MEMORY.md)与[现行来源登记](../../FOUNDATION/SOURCES.md)，原研究段落保持原始交付状态，本节是后续文献复核，不是历史执行或本地实现
+
+
+## 2026-12-31 Native Daily — 缓存证据年龄不等于外部世界现态
+
+科研身份：foundations/research/daily/2026-12-31/cache-evidence-freshness · 北京时间逻辑日期 2026-12-31 · 原文复核 2026-12-30T16:21:45Z UTC
+
+一手规范：Fielding、Nottingham、Reschke（编者），[RFC 9111 HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111.txt)，2022 年 6 月，Internet Standards Track（STD 98），§§4.2、4.2.3–4.3.4；本次取回并阅读官方全文，是既有规范的新文献核对，不是新发表成果或 HTTP 服务实验
+
+规范区分表示内容的新鲜度寿命与累计年龄；§4.2.3 的年龄估计可纳入响应传输时间和此前提供的 Age 值，再增加响应接收后的驻留时间；若路径中旧中间缓存可能不正确插入 Age，还有纳入 Date 推导表观年龄的保守方法；§4.2.4 对过期表示的使用施加明确限制，失联不会自动解除禁止条款；§4.3.3 中 304 允许更新已保留响应的元数据并按适用范围复用，完整响应替换不再适用的存储表示，5xx 后的过期复用或重试仍受相应条件约束
+
+记忆系统映射：不可变来源字节身份、最初观测时间、表示复核时间、适用缓存键及允许复用的条件彼此独立；已留存内容仍可作历史证据，却可能不够新鲜以支撑当前决策；表示校验成功不能验证另一外部事实、改写首次观测时间或授予行动权限；每次决策应将来源版本、采集和复核结果与所需证据时效分开保留；复核失败后保留原证据及其范围，并区分当前状态未知与新观测；这是对 12 月 29 日记忆身份与行动身份分离的延伸：匹配键说明选择了哪一个条目，不说明其证据年龄满足问题要求
+
+CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（Agent 系统）；未执行真实缓存、工具、Agent 或外部服务测试，不新增规范来源 ID，不晋级 Verified Core；W53 与 12 月自然月结仍未到期，[英文对应](../en/Memory_System.md)
