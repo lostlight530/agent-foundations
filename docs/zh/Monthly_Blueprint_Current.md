@@ -1,5 +1,12 @@
 # 月度战略蓝图 — 当前状态
 
+## 当前入口校准 — 2026-12-31 / 十二月 MONTH_OPEN
+
+- Native [#643](https://github.com/lostlight530/agent-foundations/pull/643) 合并于 [`2721298`](https://github.com/lostlight530/agent-foundations/commit/2721298ab19fe80d94ce91438c8645b7bd7d99a9)；一项双语 Memory 文献核对身份 `foundations/research/daily/2026-12-31/cache-evidence-freshness`（[英文 owner](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/en/Memory_System.md)、[中文 owner](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/zh/Memory_System.md)）；实际一手来源读取 `2026-12-30T16:21:45Z` UTC，核对 RFC 9111 §§4.2, 4.2.3–4.3.4 的表示年龄、新鲜度与复用约束，未执行缓存或 Agent 运行时实验，未晋升 Verified Core
+- 独立 [A1 #644](https://github.com/lostlight530/agent-foundations/pull/644) 覆盖12月1–30日，实际观察 `2026-12-30T16:24:59Z` UTC，99个来源对象，先合并于 [`1b1f0e5`](https://github.com/lostlight530/agent-foundations/commit/1b1f0e583733ea3597774e3af007de69e0bdb99c)，再执行 [A2 #645](https://github.com/lostlight530/agent-foundations/pull/645)，实际观察 `2026-12-30T16:26:19Z` UTC（上海12月31日部分日），覆盖12月1–31日，100条关系；[固定 A1](https://github.com/lostlight530/agent-foundations/blob/1b1f0e583733ea3597774e3af007de69e0bdb99c/historical-audits/2026-12/2026-12-31-a1-source-content-review.md) · [固定 A2](https://github.com/lostlight530/agent-foundations/blob/2a0975bbed48686a87a5ff795fcfacb8cc3e5aa2/historical-audits/2026-12/2026-12-31-a2-month-content-review.md)；A2 接收时99个 A1 路径、Blob 与长度完全相符，已验收 A1 本身为第100条关系；D30 保留60个原始交付身份，本次60个当前来源 Blob 匹配不是再次扫取远端 PR 元数据或60次新增观测
+- 该日文档核验固定 [`2a0975b`](https://github.com/lostlight530/agent-foundations/commit/2a0975bbed48686a87a5ff795fcfacb8cc3e5aa2)；W52保留，W53和十二月保持 OPEN，自然月及年度 FINAL NOT_DUE；仅校准当前导航，不新增 Native、独立科研、科研验收或周期结算，下方早期入口保留各自实际截点
+
+
 ## 当前入口校准 — 2026-12-30 / 十二月 MONTH_OPEN
 
 - Native [#631](https://github.com/lostlight530/agent-foundations/pull/631) 新增一个双语 Tools 科研身份 `foundations/research/daily/2026-12-30/source-key-equivalence`（[英文 owner](https://github.com/lostlight530/agent-foundations/blob/f8a767ae901560a81d2c6192462291a5086afcc1/docs/en/Tool_System.md)、[中文 owner](https://github.com/lostlight530/agent-foundations/blob/f8a767ae901560a81d2c6192462291a5086afcc1/docs/zh/Tool_System.md)）；六个构造输入、四项实际源码函数断言，将此前29日保留文档序列扩展一个当前部分日身份，不推断 Agent Runtime 验证或 Verified Core 晋升
