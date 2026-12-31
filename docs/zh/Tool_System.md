@@ -1762,6 +1762,6 @@ ISO自然周12月28日至1月3日仍为 OPEN；截至实际部分日截点 2026-
 
 **有限反例** CPython 3.12.16 在 UTC 16:17:52–53Z 使用两个构造基准 URI `https://api.example.test/foo/bar/123` 与 `https://api.example.test/widget/456`，`urllib.parse.urljoin` 将同一相对拼写 `problem-type` 分别解析为 `.../foo/bar/problem-type` 与 `.../widget/problem-type`；绝对类型 URI `https://api.example.test/types/outcome-unknown` 两处解析相同；根相对实例 `/instances/a` 两处相同，而 `/instances/b` 不同；四项比较断言通过，退出码 0；仅为自定义 URI 输入，无 HTTP 请求、实际外部故障或工具效果测量
 
-**系统映射** 分别保留请求及尝试身份、传输回执、有效基准 URI、解析后问题类型、可取得的实例身份及独立动作效果状态；同一问题类型或实例 URI 都不能证明动作实际失败或当前重试已授权；应通过明确尝试与实例关联，再用目标效果回执核对，缺少权威终态仍维持 UNKNOWN；延伸已有 Tools 中响应接受与真实结果的区别，错误分类不等于效果验收；是 AF-TOOL-001/003/004/005 的候选映射，不是已经部署的解析器或核心 Schema 变更
+**系统映射** 分别保留请求及尝试身份、传输回执、有效基准 URI、解析后问题类型、可取得的实例身份及独立动作效果状态；同一问题类型或实例 URI 都不能证明动作实际失败或当前重试已授权；应通过明确尝试与实例关联，再用目标效果回执核对，缺少权威终态仍维持 UNKNOWN；延伸已有 Tools 中响应接受与真实结果的区别，错误分类不等于效果验收；是 AF-TOOL-001/004/006 的候选映射，不是已经部署的解析器或核心 Schema 变更
 
 CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（Agent 系统）；有限 Python URI 控制不能验证 Agent Runtime；仓库验证器退出码 0，首轮只读测试因不可用临时目录出现 2 个子测试错误（15 个命名测试），UTC 16:18:07Z 隔离可写环境重跑 15/15，退出码 0；不新增规范 Sxx 或 Verified Core 晋升，不新增调度执行，不关闭 W53 或一月自然月，[英文对应](../en/Tool_System.md)
