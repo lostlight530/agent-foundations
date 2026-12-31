@@ -1752,3 +1752,16 @@ ISO自然周12月28日至1月3日仍为 OPEN；截至实际部分日截点 2026-
 **继承日期输入：** [12月28日协作](https://github.com/lostlight530/agent-foundations/blob/eb48123ffd5032000c317ce34978a7f309318743/docs/zh/Collaboration_System.md) · [12月29日记忆](https://github.com/lostlight530/agent-foundations/blob/a302a6324707321d16496d7ddc544b77be4d5dec/docs/zh/Memory_System.md) · [12月30日工具](https://github.com/lostlight530/agent-foundations/blob/f8a767ae901560a81d2c6192462291a5086afcc1/docs/zh/Tool_System.md) · [12月31日记忆](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/zh/Memory_System.md)；**关系：** 12月30日固定 `canonical_source_keys` 实际函数、六组构造输入及四项断言仅支持有界文档规范化控制。arXiv 论文键忽略版本，URL fragment 被去除，而不同 query 参数仍保留不同 URL 键；不因此确定行动回执或有效权限。28日取消观测与31日新鲜度区分同样把协议/查找判断与实际效果分离，应分别保留原来源版本与锚点、操作与执行主体身份、当前权限、独立观测终态与效果状态
 
 原声明及证据状态保留；不新增运行时测试、生产执行、外部复现或 Verified Core 晋升；十二月 `MONTH_OPEN`，2027年度侧1月1日至3日排除，完整 W53 结论 NOT_DUE；[十二月战略蓝图](../monthly/2026-12-strategic-blueprint.md) · [英文对应](../en/Tool_System.md)
+
+
+## 2027-01-01 Native Daily — 问题类型、发生实例与实际动作效果的身份分离
+
+**任务与证据** `foundations/research/daily/2027-01-01/problem-type-occurrence-effect`，北京时间 1 月 1 日，一手来源实际读取 UTC 2026-12-31T16:17–16:18Z，基线 main `c763ac8576664e5fad52b3eff346a6a57ba867b0`，Tree `d1cceea8c58f146f75492b0f9a09d61fca4cdca2`，中英两份是同一来源核对身份，不计作两次复现；经授权的前瞻 Native 文档研究，不是历史调度任务
+
+**一手规范** M. Nottingham、E. Wilde、S. Dalal，[RFC 9457 — Problem Details for HTTP APIs](https://www.rfc-editor.org/rfc/rfc9457.html)，2023 年 7 月，Standards Track，替代 RFC 7807；实读官方 HTML §§3.1.1–3.1.5 与 3.2：解析后的 URI 标识问题类别，实例 URI 用于标识某次具体问题；对象内状态字段供参考，实际 HTTP 响应仍是协议观测；人类可读 detail 并非稳定机器身份字段，未知扩展字段应忽略，相对 URI 的解析取决于文档基准位置；这些是接口语义，不规范工具动作实际效果、重试授权或事务回滚
+
+**有限反例** CPython 3.12.16 在 UTC 16:17:52–53Z 使用两个构造基准 URI `https://api.example.test/foo/bar/123` 与 `https://api.example.test/widget/456`，`urllib.parse.urljoin` 将同一相对拼写 `problem-type` 分别解析为 `.../foo/bar/problem-type` 与 `.../widget/problem-type`；绝对类型 URI `https://api.example.test/types/outcome-unknown` 两处解析相同；根相对实例 `/instances/a` 两处相同，而 `/instances/b` 不同；四项比较断言通过，退出码 0；仅为自定义 URI 输入，无 HTTP 请求、实际外部故障或工具效果测量
+
+**系统映射** 分别保留请求及尝试身份、传输回执、有效基准 URI、解析后问题类型、可取得的实例身份及独立动作效果状态；同一问题类型或实例 URI 都不能证明动作实际失败或当前重试已授权；应通过明确尝试与实例关联，再用目标效果回执核对，缺少权威终态仍维持 UNKNOWN；延伸已有 Tools 中响应接受与真实结果的区别，错误分类不等于效果验收；是 AF-TOOL-001/004/006 的候选映射，不是已经部署的解析器或核心 Schema 变更
+
+CLAIM=PROPOSED；EVIDENCE=PRIMARY_STANDARD；MAPPING=DESIGN_ANALOGY；IMPLEMENTATION=NOT_IMPLEMENTED；VALIDATION=NOT_TESTED（Agent 系统）；有限 Python URI 控制不能验证 Agent Runtime；仓库验证器退出码 0，首轮只读测试因不可用临时目录出现 2 个子测试错误（15 个命名测试），UTC 16:18:07Z 隔离可写环境重跑 15/15，退出码 0；不新增规范 Sxx 或 Verified Core 晋升，不新增调度执行，不关闭 W53 或一月自然月，[英文对应](../en/Tool_System.md)
