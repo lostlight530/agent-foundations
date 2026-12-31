@@ -222,13 +222,13 @@ INDEX only; original bodies/paths unchanged; no A1/A2 additions or new audit cre
 
 ## December 2026 — AS_OF navigation
 
-[December independent audit directory](2026-12/) · [Current EN blueprint](../docs/en/Monthly_Blueprint_Current.md) · [中文当前蓝图](../docs/zh/Monthly_Blueprint_Current.md). December remains MONTH_OPEN and W53 remains WEEK_IN_PROGRESS; the February–November historical navigation is a fixed earlier edition, not a December closure.
+[December independent audit directory](2026-12/) · [Current EN blueprint](../docs/en/Monthly_Blueprint_Current.md) · [中文当前蓝图](../docs/zh/Monthly_Blueprint_Current.md). December: MONTH_OPEN · W53: WEEK_IN_PROGRESS.
 
 ## 2026-12-31 — December 19 A2 paired-object custody clarification
 
-The [December 19 A2 source register](2026-12/2026-12-19-a2-month-content-review.md) contains 25 two-link relationship rows with one blob column. The [December 20 correction #582](https://github.com/lostlight530/agent-foundations/pull/582) changed that column to the **first linked object's** blob, not both objects. The original register remains intact. At its fixed source commit [`2ebaf4970546255d0a87a052d1b1848514fcbdaf`](https://github.com/lostlight530/agent-foundations/tree/2ebaf4970546255d0a87a052d1b1848514fcbdaf), both link targets were independently resolved on December 31; all 25 first-object hashes match the corrected register, and all 25 second-object hashes differ. Interpret these as ordered relationships, not two equivalent Git objects or two independently verified runs.
+The [December 19 A2 source register](2026-12/2026-12-19-a2-month-content-review.md) contains 25 two-link relationship rows with one blob column. The [December 20 correction #582](https://github.com/lostlight530/agent-foundations/pull/582) changed that column to the **first linked object's** blob. At its fixed source commit [`2ebaf4970546255d0a87a052d1b1848514fcbdaf`](https://github.com/lostlight530/agent-foundations/tree/2ebaf4970546255d0a87a052d1b1848514fcbdaf), both targets were resolved on December 31: 25/25 first-object hashes match the corrected register and 25/25 second-object hashes differ.
 
-25个双链接关系行的单一Blob列属于首链接对象，第二对象以同一原始固定树的以下实测OID为准；不改写原始递交、修正或科研结论，不增加12月原始任务数量
+25行单一Blob列属于首链接对象，第二对象的准确OID见下表，全部来自同一固定树
 
 <details>
 <summary>Exact second-target custody / 第二端准确对象保管</summary>
@@ -263,4 +263,3 @@ The [December 19 A2 source register](2026-12/2026-12-19-a2-month-content-review.
 
 </details>
 
-This is a December-only documentary clarification. Original #575/#582 identities, numeric acceptance, source observations and historical execution status remain unchanged; no new Native or A1/A2 receipt, D-series run or natural-month finalization.
