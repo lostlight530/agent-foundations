@@ -219,3 +219,44 @@ INDEX only; original bodies/paths unchanged; no A1/A2 additions or new audit cre
 - Tracked transient-artifact inspection: PASS_SCOPED; no confirmed disposable cache, build, temporary or debug path requiring removal under the inspected name/extension rules. No deletion or rename justified; this is not an inspection of ignored/untracked files on the user's machine.
 - Observed main check runs at the preceding post-merge review: 2 success, 0 skipped, zero failed; skipped is not PASS. Native reruns and local full-suite reproduction not performed by this cloud review.
 - Final cloud delivery / archive-navigation / tracked-artifact disposition: PASS_SCOPED / NO_CHANGE_REQUIRED to underlying content. Original historical PARTIAL, FAILED, BLOCKED, UNKNOWN, NOT_DUE and numeric gates retain their recorded scope and clock. Whole-corpus semantic coverage and original A1/A2 acceptance are not promoted: the local delivery PR recorded IN_PROGRESS, and a complete final coverage receipt has not been established here. No new cadence, schema, scientific claim or historical task credit.
+
+## 2026-12-31 — December 19 A2 paired-object custody clarification
+
+The [December 19 A2 source register](2026-12/2026-12-19-a2-month-content-review.md) contains 25 two-link relationship rows with one blob column. The [December 20 correction #582](https://github.com/lostlight530/agent-foundations/pull/582) changed that column to the **first linked object's** blob, not both objects. The original register remains intact. At its fixed source commit [`2ebaf4970546255d0a87a052d1b1848514fcbdaf`](https://github.com/lostlight530/agent-foundations/tree/2ebaf4970546255d0a87a052d1b1848514fcbdaf), both link targets were independently resolved on December 31; all 25 first-object hashes match the corrected register, and all 25 second-object hashes differ. Interpret these as ordered relationships, not two equivalent Git objects or two independently verified runs.
+
+25个双链接关系行的单一Blob列属于首链接对象，第二对象以同一原始固定树的以下实测OID为准；不改写原始递交、修正或科研结论，不增加12月原始任务数量
+
+<details>
+<summary>Exact second-target custody / 第二端准确对象保管</summary>
+
+| Second linked path (same fixed source tree) | Corrected first-object blob | Actual second-object blob |
+| --- | --- | --- |
+| `docs/zh/Architecture_Principles.md` | `a166af2eb3af8e20becc812005ed36ca3c4d3240` | `f3058611e80647d2273c6dc74bdfd9cae803ada0` |
+| `docs/zh/Collaboration_System.md` | `e1ca9cd4a2b3dacf9bfc20d3d187ae50552cf905` | `9573bec1e8301945e5d822f754d32c23e377c818` |
+| `docs/zh/Memory_System.md` | `1403891b3ed9bd544f7fba21363f71a0feade423` | `b479e46614357602e2d567fa9e30eeb77d71054d` |
+| `docs/zh/Monthly_Blueprint_Current.md` | `0479110bebd13579bd41c8ff1a36b0ffc3b43205` | `c45e21ca41e6e8381d29ec090a46eb957aeb865d` |
+| `docs/zh/README.md` | `0d2055dabee796da078c52c5687d031a3a188ae1` | `e1a673022fdf56c745e64bca915e44181bb375ff` |
+| `docs/zh/TAPE_2026-09-10_CORRECTION.md` | `676758aad5b4ed0445aa5d70f3406828c2cc639b` | `6c6158bae3921373623cd46438f7abffee4874db` |
+| `docs/zh/Tool_System.md` | `acd9ddfb003f1dd0877703671f6af0165fa41b4b` | `760e37ee05a68a01a31f2e3d407b1768490fa961` |
+| `historical-audits/2026-12/2026-12-01-a1-month-start-source-custody.md` | `ce6b54a67b293dfbffa2f1ffaaed11964161ec0b` | `3f591f82d76d9d60313cb3e30fe177852b5c6c9f` |
+| `historical-audits/2026-12/2026-12-02-a1-source-content-review.md` | `081ed44b7435a254ddb1eba8e9983715106934f5` | `1fd55845edec3b3e7580cf5be37040587279abef` |
+| `historical-audits/2026-12/2026-12-03-a1-source-content-review.md` | `d173cdfbca3760eb1a25f1566b1c7ef340f6f5fd` | `e5ba4aac6462d022dc92857fe89054fca41107d2` |
+| `historical-audits/2026-12/2026-12-04-a1-source-content-review.md` | `1609b661ee5accabf82e097a6a7e88407c7998ba` | `9034817c426393e21ea5e054c4ad448a01005f7f` |
+| `historical-audits/2026-12/2026-12-05-a1-source-content-review.md` | `88ac232d5a80aa9998f567c888c717d74a76a521` | `29a0f22e9f3fdc983b3e9f8fff37a2c6a335548a` |
+| `historical-audits/2026-12/2026-12-06-a1-source-content-review.md` | `19762294873f6270f19d6885c3f632f45151049d` | `5b8268bf2dd82383505a477c4a37339cfc95a2bf` |
+| `historical-audits/2026-12/2026-12-07-a1-source-content-review.md` | `e63d58ed2b7867b297fd7f506f591024c82b2449` | `63bac04a8b69fe69fc9e57b126f7fff638cc8beb` |
+| `historical-audits/2026-12/2026-12-08-a1-source-content-review.md` | `3c9045b09138da73e46bd8bad3e08338066503bc` | `3b697b5fd827d90574168100ed026e5ad7082e75` |
+| `historical-audits/2026-12/2026-12-09-a1-source-content-review.md` | `a674f7809253fae552398bd42e1a5f2cee6ce903` | `ec1f967d3905932fd08beeeb3a36604dc0f79ab8` |
+| `historical-audits/2026-12/2026-12-10-a1-source-content-review.md` | `93e066fe3634ae95b784b0f2c7ff1410778b5d77` | `38b408c64fd45348880ad3c0cf87f0ab7f2f8b28` |
+| `historical-audits/2026-12/2026-12-11-a1-source-content-review.md` | `4975273afe5ceb2ed5a9b60ed46dc33fd740b8a1` | `1f99521a3afe46a69dfbaefb38fca1bc66da5df7` |
+| `historical-audits/2026-12/2026-12-12-a1-source-content-review.md` | `3963a06614fbae48fa1160754dfaf005d89e14ac` | `340d21d5bde650cf005a3ec01aa90e7b76654280` |
+| `historical-audits/2026-12/2026-12-13-a1-source-content-review.md` | `522c9cc2ae68f3c42fedee5f77a6bb4d001478e9` | `073c1499617de161615fd0a313f9dd40a9e19f09` |
+| `historical-audits/2026-12/2026-12-14-a1-source-content-review.md` | `5e80c058a3c7226c1a49a66cc511e8c08f06abc0` | `17d4c768f68937bda1140da5e9e3e6dae8505950` |
+| `historical-audits/2026-12/2026-12-15-a1-source-content-review.md` | `bc5f4e48ee65877ae147a701a233a12d17bece04` | `191ff5b0449567c6ab99a007c9252e3b5e8be977` |
+| `historical-audits/2026-12/2026-12-16-a1-source-content-review.md` | `d0e3bbf52b9ebc2feeedb54db0b19bcaf3430f68` | `322117b50e8b8a8ac8fe49f2f65cd25153a5d6b2` |
+| `historical-audits/2026-12/2026-12-17-a1-source-content-review.md` | `826b5cc1d3fb5f6afb8cbd2dd504fe2f7b9b940e` | `60909824696f5c60b8e653a43bb378f8bd00a94b` |
+| `historical-audits/2026-12/2026-12-18-a1-source-content-review.md` | `fe2453530c5dc421d1ef3b40628329f14168979e` | `083cf79db17b0b82f7f20cffef869802500548ca` |
+
+</details>
+
+This is a December-only documentary clarification. Original #575/#582 identities, numeric acceptance, source observations and historical execution status remain unchanged; no new Native or A1/A2 receipt, D-series run or natural-month finalization.
