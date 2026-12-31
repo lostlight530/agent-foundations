@@ -317,7 +317,6 @@ def calculate_fts(J_t_t_prime, delta_theta_t, delta_theta_t_prime):
 #### 核心假设 (Core Assumptions)
 离线数据集必须足以构建一个相当准确的基线值函数，且状态转移动态必须支持退火记忆系数 $\lambda_{\text{memory}}$，以将依赖平滑地从离线目标转移到在线时序差分目标，而不会发生灾难性遗忘；
 
-#
 
 ## 4. 源码解析与架构伪代码 (Source Code Breakdown)
 ### Code for 基于互动计数的确定性指数衰减记忆生存定律 (Deterministic Exponential Decay for Memory Survival)
@@ -606,7 +605,6 @@ NOT_TESTED
 ### Weaved Integrations
 
 想象一位图书管理员试图将一堆乱七八糟的书（代表原始记忆）重新整理，使其完美符合一个理想的分类方案（目标分布 $\rho^*$）；传统的AI方法只是随机洗牌（添加噪声）；我们的系统使用了一个数学证明的“Wasserstein约束”，它就像一条严格的轨道；每一次整理动作（时间步 $h$）都能保证书堆以精确计算的幅度，在结构上无限逼近完美，确保最终得到一个确定性的完美图书馆，没有任何随机的盲目猜测；
-### Analogy for
 
 ### Analogy for 基于互动计数的确定性指数衰减记忆生存定律 (Deterministic Exponential Decay for Memory Survival)
 想象一下，你的大脑像一个有着固定大小的“收纳盒”；在这个收纳盒里，每放入一个新的记忆片段（比如“客人喜欢喝冰美式”），大脑就会给它贴上一个“重要性标签”（Survival Score $\Omega$）；

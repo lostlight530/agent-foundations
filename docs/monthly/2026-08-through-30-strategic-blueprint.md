@@ -20,7 +20,7 @@ Agent Foundations is a theory, evidence, provenance, and documentary architectur
 - Canonical source range: `S01–S37`
 - Natural-month date not represented: 08-31
 
-The [01–30 evidence ledger](../AUGUST_2026_01_30_EVIDENCE_LEDGER.md) is the day-level authority. Earlier errata and reconciliations retain precedence for affected claims.
+The [01–30 evidence ledger](../../historical-audits/04-evidence-and-closure-ledgers/2026-08-30--august-01-30--evidence-ledger.md) is the day-level authority. Earlier errata and reconciliations retain precedence for affected claims.
 
 ## Days 28–30
 

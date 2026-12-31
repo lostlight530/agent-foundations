@@ -7,7 +7,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22791169.svg)](https://doi.org/10.5281/zenodo.22791169)
 
-[Open Research / 开放科研](./OPEN_RESEARCH.md) · [Research Template / 科研模板](./RESEARCH_TEMPLATE.md)
+[Read-only web overview / 只读网页](https://lostlight530.github.io/agent-foundations/) · [Open Research / 开放科研](./OPEN_RESEARCH.md) · [Research Template / 科研模板](./RESEARCH_TEMPLATE.md)
 
 Agent Foundations is a bilingual theory, evidence, and architecture-decision base for reasoning about agent systems. It is not an implemented autonomous-agent runtime. Claims are bounded by named evidence, assumptions, mapping state, implementation state, and validation state.
 
@@ -39,9 +39,9 @@ Recommended reading order / 建议阅读顺序：
 9. [Review / 审查](FOUNDATION/REVIEW.md) — review disposition and evidence calibration / 审查结论与证据校准；
 10. [Maintenance / 长期维护](FOUNDATION/MAINTENANCE.md) — verified-core maintenance and correction policy / 可验证核心维护与纠错规则；
 
-Historical ledgers and audit records under `historical-audits/` remain point-in-time evidence. They are not part of the current verified-core reading order and must not be treated as current status merely because they remain accessible.
+Historical ledgers and audit records are accessible from the [historical audit index](historical-audits/INDEX.md) and remain point-in-time evidence. They are not part of the current verified-core reading order and must not be treated as current status merely because they remain accessible.
 
-`historical-audits/` 下的总账与审计记录属于时间点证据，不属于当前 verified-core 阅读顺序；文件仍可访问并不代表其中状态仍是当前状态；
+[历史审计索引](historical-audits/INDEX.md) 下的总账与审计记录属于时间点证据，不属于当前 verified-core 阅读顺序；文件仍可访问并不代表其中状态仍是当前状态；
 
 ## Evidence model / 证据模型
 
@@ -104,9 +104,9 @@ These checks cover repository contracts such as required files, Claim IDs, sourc
 
 ## Publication, source, and revision identity / 出版、来源与版本身份
 
-The DOI above identifies an archived Agent Foundations software publication. It is repository-publication provenance, not an `Sxx` external scientific source and not direct support for a Foundation Claim.
+The DOI above identifies the Agent Foundations software family (concept DOI). It does not identify one archived version or a moving `main`; cite the exact version DOI and tag/commit from [Release and Archival Policy](RELEASE_POLICY.md) when needed. The concept DOI is publication provenance, not an `Sxx` external scientific source or direct support for a Foundation Claim.
 
-上方 DOI 标识一个已归档的 Agent Foundations 软件出版对象；它属于仓库出版溯源，不是 `Sxx` 外部科研来源，也不会直接支持某个 Foundation Claim；
+上方 DOI 标识 Agent Foundations 软件家族（concept DOI），不代表某一具体归档版本或不断变化的 `main`；需精确引用时按[发布与归档政策](RELEASE_POLICY.md)选择对应 version DOI 和 tag/commit；concept DOI 属于仓库出版溯源，不是 `Sxx` 外部科研来源，也不会直接支持某个 Foundation Claim；
 
 Keep these identities separate:
 
@@ -125,6 +125,8 @@ When reproducibility depends on implementation state, record the exact Git revis
 `FOUNDATION/` is the independently maintained verified core. `docs/` and historical research streams may supply inputs and research history, but they are not silently promoted into verified-core evidence merely by existing in the repository.
 
 `FOUNDATION/` 是独立维护的可验证核心；`docs/` 与历史研究流可以提供输入和研究历史，但不会因为存在于仓库中就自动升级为 verified-core 证据；
+
+Current monthly research navigation: [English blueprint](docs/en/Monthly_Blueprint_Current.md) · [中文战略蓝图](docs/zh/Monthly_Blueprint_Current.md). These are documentary projections and not additional verified-core claims.
 
 A later correction changes current interpretation without pretending that the corrected statement existed at the earlier observation time.
 

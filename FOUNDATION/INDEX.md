@@ -108,11 +108,11 @@ Those materials remain useful evidence inputs and historical records. They do no
 
 ## Scholarly publication identity / 学术软件出版身份
 
-Agent Foundations has a public software publication DOI: `10.5281/zenodo.22791169`, publication date 2026-09-16.
+Agent Foundations has a software-family concept DOI: `10.5281/zenodo.22791169`, with its first archived publication dated 2026-09-16.
 
-That DOI identifies an archived publication object. It is not an `Sxx` external source, does not independently support an `AF-*` claim, does not prove validator execution, and does not make a later `main` revision semantically identical to the archive.
+That DOI identifies the software family, not one immutable archive or moving `main`. For a specific archived version, use the version DOI and corresponding tag/commit in [RELEASE_POLICY.md](../RELEASE_POLICY.md). The concept DOI is not an `Sxx` external source, does not independently support an `AF-*` claim, and does not prove validator execution.
 
-Use `CITATION.cff`, `codemeta.json`, and `RELEASE_POLICY.md` for repository publication/citation metadata; use `SOURCES.md` for external scientific/source identity.
+Use [CITATION.cff](../CITATION.cff) and [codemeta.json](../codemeta.json) for software-family citation metadata; use [SOURCES.md](SOURCES.md) for external scientific/source identity.
 
 ## Current authority precedence / 当前解释优先级
 
@@ -132,12 +132,12 @@ For maintenance state, use current merged repository truth and the most specific
 For the repository's subject matter:
 
 1. [EVIDENCE.md](./EVIDENCE.md)
-2. [ARCHITECTURE.md](./ARCHITECTURE.md)
-3. [MEMORY.md](./MEMORY.md)
-4. [TOOLS.md](./TOOLS.md)
-5. [COLLABORATION.md](./COLLABORATION.md)
-6. [SOURCES.md](./SOURCES.md)
-7. [PROVENANCE.md](./PROVENANCE.md)
+2. [SOURCES.md](./SOURCES.md)
+3. [PROVENANCE.md](./PROVENANCE.md)
+4. [ARCHITECTURE.md](./ARCHITECTURE.md)
+5. [MEMORY.md](./MEMORY.md)
+6. [TOOLS.md](./TOOLS.md)
+7. [COLLABORATION.md](./COLLABORATION.md)
 
 For review/maintenance work, continue with [REVIEW.md](./REVIEW.md), [MAINTENANCE.md](./MAINTENANCE.md), and the independent recovery guide only as needed.
 
