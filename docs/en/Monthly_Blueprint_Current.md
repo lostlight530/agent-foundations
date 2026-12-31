@@ -1,5 +1,12 @@
 # Monthly Strategic Blueprint — Current
 
+## 2027-01-01 directory handoff | Navigation only
+
+- The [December 2026 blueprint](../monthly/2026-12-strategic-blueprint.md) remains the last retained monthly owner at this handoff, with its own AS_OF cutoff; no January monthly record has been produced here
+- Keep Daily and Weekly evidence in the existing paired theory owners. ISO 2026-W53 spans January 1–3 and remains the same cascade until legitimately closed; do not create a second week or promote evidence state
+- Route newly earned independent A1/A2 and D-series artifacts to [January archive](../../historical-audits/2027-01/README.md), retaining original task identities and cutoffs. This navigation is not research execution or period settlement
+
+
 ## Current routing — 2026-12-31 14:37 Shanghai / YEAR_SIDE_AS_OF / MONTH_OPEN
 
 - [December strategic blueprint](../monthly/2026-12-strategic-blueprint.md): provisional current owner, fixed review base `5c889339b1ff858e2fe6fcdedd581c53ee194375`, exact 31 dated merged Native delivery identities and 62 original A1/A2 delivery identities retained. Current day partial; not a final natural-month or annual task.

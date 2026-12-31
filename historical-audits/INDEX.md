@@ -1,5 +1,14 @@
 # Historical Independent Audit Archive
 
+## 2027 archive routing | 2027 年档案接续
+
+[January 2027 audit routing](2027-01/README.md) · [December 2026 independent archive](2026-12/) · [2026 fixed release](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-31-evidence-snapshot)
+
+The January directory is prepared for future independently evidenced A1/A2 and D-series records; it creates no task result and preserves all earlier paths and cutoffs. ISO 2026-W53 still runs through 2027-01-03 Asia/Shanghai; a calendar-year boundary does not close that week or alter the December as-of records.
+
+一月入口只接续目录与导航，既有档案、周身份和证据时点不变，不新增运行、闭合或验收记录
+
+
 This directory archives historical External Independent GPT audit, correction, evidence-accounting, reconciliation, and maintenance records for Agent Foundations. Archived bodies are moved with their original Git blobs; archive placement does not rewrite their historical observations or verification state.
 
 ## Scope boundaries
