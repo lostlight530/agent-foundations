@@ -187,7 +187,6 @@ Frontier Source: arXiv:2412.19578 (Shixuan Liu 等人, 2024)
 > **2026-12-30 摘要范围纠正：**[所引论文](https://arxiv.org/abs/2412.19578) 将强化学习用于科学变量之间的因果图发现，不是经验证的确定性 Agent 工具路由，也不能据此确认本仓实现
 Deterministic Convergence Mechanism: 该研究通过信任域策略裁剪，建立了一个确定性的因果边界，使得原先基于概率分布的工具选择网络（Agent 的工具箱调用）被强制锁定在严谨的因果数学约束中，避免幻觉滥用；
 
-###
 
 
 ### 2.4 多智能体协作工具路由 (MAC-SQL)
@@ -222,7 +221,6 @@ Deterministic Convergence Mechanism: 该研究通过信任域策略裁剪，建�
   - Repository Test Status: NOT_TESTED
 
 ## 3. 源码解析与架构伪代码 (Source Code Breakdown)
-### Code for
 
 ### Code for 因果最小化工具过滤 (CMTF) 与目标推断
 ```python
@@ -363,7 +361,6 @@ def distill_probabilistic_policy_to_dag(rl_policy_network, confidence_threshold=
 ### Weaved Integrations
 
 想象一个赛车手（智能体）在一个充满不可预见漏油（随机不确定性）的赛道上疾驰；一个基础的AI可能会尝试每秒计算一次撞车的概率并祈祷好运；我们的控制屏障函数 (CBF) 在数学上沿着赛道边缘建立了一堵看不见、牢不可破的墙；在赛车手踩下油门执行工具动作之前，系统会计算绝对极限（上限）；如果一个动作哪怕有一丝可能将赛车推向屏障之外，引擎就会自动切断动力——保证 100% 的安全；
-### Analogy for
 
 ### Analogy for 因果最小化工具过滤 (CMTF) 与目标推断
 工具选择被装上了“因果条形码扫描仪”；每次执行前物理扫描目标匹配度，锁死最精确的唯一工具，彻底杜绝试错破坏；

@@ -379,13 +379,9 @@ Deterministic Convergence Mechanism: 该研究严格证明了一种去中心化�
 ### 分布式时变优化的全局渐近收敛 (Distributed Adaptive Time-Varying Optimization)
 对于系统目标随时间漂移的场景，传统的追踪算法往往无法收敛；最新的机制通过引入严格的李雅普诺夫（Lyapunov）函数边界，为连续时间优化建立了自适应收敛的数学保证；通过控制 \displaystyle\dot{V}_{1}+\dot{V}_{2}\leq-l_{1}|\tilde{x}|^{2}-l_{2}|e|^{2}+W_{3}+m\epsilon_{1}N^{2}\bar{\beta}\eta_{t}, 并确保 \displaystyle-b_{8}\int_{0}^{\infty}\bar{s}^{2}(t)\,dt-\int_{0}^{\infty}W_{3}\,dt\leq V(0)+m\epsilon_{1}N^{2}\bar{\beta}/c<\infty.，该系统能够使网络误差随时间稳定递减，实现全局渐近收敛，保证没有任何智能体会发生永久性的轨道偏离；
 
-###
 
-###
 
-###
 
-###
 
 ### 全局约束的去中心化优化 (Globally-Constrained Decentralized Optimization)
 🔬 选型依据与学术脉络
@@ -540,13 +536,9 @@ $$ \nabla_{\theta_i} J(\pi) \approx \mathbb{E}_{\pi} \left[ \nabla_{\theta_i} \l
 其中 $Q^{\pi}_{i}$ 是一个局部的动作价值函数，以从拓扑图中的相邻智能体收到的消息 $m_{\mathcal{N}_i}$ 为条件；
 
 
-### Code for
 
-### Code for
 
-### Code for
 
-### Code for
 
 ### Code for 去中心化随机梯度追踪 (DSGT)
 ```python
@@ -1508,13 +1500,9 @@ $$
 现在的机制是：每个中心只管算自己的进度并发出广播（`x_{n}(t+1)=\sum_{m=1}^{N}W_{nm}x_{m}(t)`），并且给本地的延迟数据加一个特定的收缩系数进行衰减缓冲；底层的数学机制（谱界收敛 $\left\lVert W^{\tau_{g}}-W^{\infty}\right\rVert_{2}^{2}\leq C\rho^{\tau_{g}}\coloneqq 1-c<1$）保证了，只要信息还在流动，大家互相拉扯产生的误差上限被死死锁住（被误差边界公式限制在常数范围内），最终各中心手里的路线图一定会逐渐一致，绝不会因为延迟而彻底崩溃解体；
 
 想象一下很多家分店（节点 $\mathbf{x}_k$）一起决定每天的菜价（优化目标）；如果每家店只看自己当天的客流量调整价格，全网价格会波动很大（方差大）；Gradient Tracking 就像是不仅看自己的客流，还记录并且交流全网的趋势（$\mathbf{y}_k$）；每个分店不仅参考周围分店的价格进行加权混合（$\textbf{Z}_{1}^{n_{c}}\textbf{x}_{k}$），还会根据周围分店传递的趋势进行联合调整（$\alpha\,\textbf{Z}_{2}^{n_{c}}\textbf{y}_{k}$）；这样即使没有总店，大家也能保证价格稳定并逼近最优解，数学上保证了单点故障不会导致整个连锁系统崩溃；
-### Analogy for
 
-### Analogy for
 
-### Analogy for
 
-### Analogy for
 
 ### Analogy for 去中心化随机梯度追踪 (DSGT)
 想象一家没有 CEO 的巨型企业（完全去中心化），每个部门（节点）都在试图优化同一个全公司的大项目；

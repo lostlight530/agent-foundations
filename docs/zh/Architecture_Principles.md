@@ -297,11 +297,8 @@ Deterministic Convergence Mechanism: 该研究将物理信息边界（Physics-In
 
 **Deterministic Convergence Mechanism:** 基于理论上界 $\max|F_{\theta}^{N}(\bm{x}_{t-1},\mathbf{u}_{t})-F_{\theta}^{N}(\bm{x}_{t-1}+\varepsilon,\mathbf{u}_{t}+\varepsilon)|\in\mathcal{O}(\varepsilon\exp{(N\zeta)})$ （其中 $\zeta\leq 0$），证明了由于李雅普诺夫指数（Lyapunov exponents）被限制，由混合精度微调等引入的微小输入偏差在离散时间序列内呈指数级非增长（即稳定收敛）；
 
-###
 
-###
 
-###
 
 ### 广义速度刚性与宏观运动模式 (Generalized Velocity Rigidity for Macroscopic Motion)
 - **Frontier Source:** Macroscopic Motion Patterns from Generalized Velocity Rigidity in Multi-Agent Networks (arXiv:2609.18276v1, 2026-09-16)
@@ -480,11 +477,8 @@ def abstract_lyapunov_optimizer_step(V_y_n, V_y_next, dot_V_y, eta_n, lambda_par
 
     return True
 ```
-### Code for
 
-### Code for
 
-### Code for
 
 ### Code for 免训练自适应停止机制 (TASR)
 ```python

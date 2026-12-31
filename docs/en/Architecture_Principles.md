@@ -287,11 +287,8 @@ Deterministic Convergence Mechanism: The paper applies Physics-Informed bounds i
 
 **Deterministic Convergence Mechanism:** The theoretical bound $\max|F_{\theta}^{N}(\bm{x}_{t-1},\mathbf{u}_{t})-F_{\theta}^{N}(\bm{x}_{t-1}+\varepsilon,\mathbf{u}_{t}+\varepsilon)|\in\mathcal{O}(\varepsilon\exp{(N\zeta)})$ where $\zeta\leq 0$, demonstrating that small input deviations (e.g. from Mixed-Precision Fine-Tuning) are exponentially non-increasing over discrete-time due to bounded Lyapunov exponents.
 
-###
 
-###
 
-###
 
 ### Generalized Velocity Rigidity for Macroscopic Motion
 - **Frontier Source:** Macroscopic Motion Patterns from Generalized Velocity Rigidity in Multi-Agent Networks (arXiv:2609.18276v1, 2026-09-16)
@@ -488,11 +485,8 @@ def abstract_lyapunov_optimizer_step(V_y_n, V_y_next, dot_V_y, eta_n, lambda_par
 
     return True
 ```
-### Code for
 
-### Code for
 
-### Code for
 
 ### Code for Training-Free Adaptive Stopping (TASR)
 ```python

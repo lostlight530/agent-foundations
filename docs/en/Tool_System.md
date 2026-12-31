@@ -176,7 +176,6 @@ Frontier Source: arXiv:2412.19578 (Shixuan Liu et al., 2024)
 > **2026-12-30 abstract-scope correction:** [the cited research](https://arxiv.org/abs/2412.19578) applies reinforcement learning to causal graph discovery among scientific variables. It is not a demonstrated deterministic Agent tool router, and does not verify one in this repository.
 Deterministic Convergence Mechanism: The paper establishes a deterministic clipping policy optimization to guarantee causal routing structure bounded by a trust region, effectively forcing probabilistic tool-selection networks to act within causal mathematical constraints.
 
-###
 
 
 ### 2.4 Multi-Agent Collaborative Tool Routing (MAC-SQL)
@@ -227,7 +226,6 @@ def check_safety_bound(M, h_x_0, gamma, phi, theta, K):
         raise SafetyException("Tool sequence strictly halted to prevent uncertainty violation.")
     return True
 ```
-### Code for
 
 ### Code for Causal Minimal Tool Filtering (CMTF) & Goal Inference
 ```python
@@ -366,7 +364,6 @@ def distill_probabilistic_policy_to_dag(rl_policy_network, confidence_threshold=
 ### Weaved Integrations
 
 Imagine a race car driver (the agent) zooming around a track filled with unexpected oil spills (stochastic uncertainty). A basic AI might try to calculate the odds of crashing every second and hope for the best. Our Control Barrier Function (CBF) mathematically builds an invisible, unbreakable wall around the edge of the track. Before the driver even touches the gas pedal for a tool action, the system calculates the absolute limit (the upper bound). If a move could even remotely push the car beyond the barrier, the engine automatically cuts off—guaranteeing 100% safety.
-### Analogy for
 
 ### Analogy for Causal Minimal Tool Filtering (CMTF) & Goal Inference
 Before using a tool, it passes through a physical "causal barcode scanner". It exclusively locks onto the one exact tool needed, mathematically preventing trial-and-error damage.

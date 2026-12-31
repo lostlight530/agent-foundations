@@ -590,7 +590,6 @@ Imagine trying to pick the best stock advisor out of thousands. If you have infi
 ### Weaved Integrations
 
 Imagine a librarian trying to reorganize a messy pile of books (representing raw memory) to perfectly match an ideal sorting scheme (the target distribution $\rho^*$). Traditional AI approaches just randomly shuffle things (adding noise). Our system uses a mathematically proven "Wasserstein constraint" that acts like a strict rail track. Every single sorting move (time step $h$) guarantees the pile gets structurally closer to perfection by a precise calculated amount, ensuring a deterministic, flawless library without any random guesswork.
-### Analogy for
 
 ### Analogy for Deterministic Exponential Decay for Memory Survival based on Interaction Count
 Imagine your brain is a storage box with a fixed size. Every time you place a new memory fragment inside (e.g., "The customer likes iced Americano"), your brain attaches an "importance tag" (Survival Score $\Omega$) to it.

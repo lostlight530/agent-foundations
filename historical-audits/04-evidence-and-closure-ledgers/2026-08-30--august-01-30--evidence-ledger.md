@@ -6,7 +6,7 @@ Cutoff: 2026-08-30 23:59:59 UTC
 
 Monthly status: `MONTH_OPEN`
 
-This ledger extends the [01–27 ledger](AUGUST_2026_01_27_EVIDENCE_LEDGER.md). SHAs identify original Daily research commits. Absence is retained, not backfilled. Generated research success does not imply verified-core admission.
+This ledger extends the [01–27 ledger](2026-08-27--august-01-27--evidence-ledger.md). SHAs identify original Daily research commits. Absence is retained, not backfilled. Generated research success does not imply verified-core admission.
 
 | Date | Commit | Research/source identity | Current five-axis disposition |
 | --- | --- | --- | --- |
