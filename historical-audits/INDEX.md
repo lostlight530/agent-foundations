@@ -220,6 +220,10 @@ INDEX only; original bodies/paths unchanged; no A1/A2 additions or new audit cre
 - Observed main check runs at the preceding post-merge review: 2 success, 0 skipped, zero failed; skipped is not PASS. Native reruns and local full-suite reproduction not performed by this cloud review.
 - Final cloud delivery / archive-navigation / tracked-artifact disposition: PASS_SCOPED / NO_CHANGE_REQUIRED to underlying content. Original historical PARTIAL, FAILED, BLOCKED, UNKNOWN, NOT_DUE and numeric gates retain their recorded scope and clock. Whole-corpus semantic coverage and original A1/A2 acceptance are not promoted: the local delivery PR recorded IN_PROGRESS, and a complete final coverage receipt has not been established here. No new cadence, schema, scientific claim or historical task credit.
 
+## December 2026 — AS_OF navigation
+
+[December independent audit directory](2026-12/) · [Current EN blueprint](../docs/en/Monthly_Blueprint_Current.md) · [中文当前蓝图](../docs/zh/Monthly_Blueprint_Current.md). December remains MONTH_OPEN and W53 remains WEEK_IN_PROGRESS; the February–November historical navigation is a fixed earlier edition, not a December closure.
+
 ## 2026-12-31 — December 19 A2 paired-object custody clarification
 
 The [December 19 A2 source register](2026-12/2026-12-19-a2-month-content-review.md) contains 25 two-link relationship rows with one blob column. The [December 20 correction #582](https://github.com/lostlight530/agent-foundations/pull/582) changed that column to the **first linked object's** blob, not both objects. The original register remains intact. At its fixed source commit [`2ebaf4970546255d0a87a052d1b1848514fcbdaf`](https://github.com/lostlight530/agent-foundations/tree/2ebaf4970546255d0a87a052d1b1848514fcbdaf), both link targets were independently resolved on December 31; all 25 first-object hashes match the corrected register, and all 25 second-object hashes differ. Interpret these as ordered relationships, not two equivalent Git objects or two independently verified runs.
