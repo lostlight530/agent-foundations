@@ -226,7 +226,7 @@ Weekly/monthly synthesis may aggregate and calibrate research history but must n
 
 At the 2026-08-27 cutoff the August month was still `OPEN`.
 
-Current natural-month authority after the 2026-09-01 reconciliation is `docs/AUGUST_2026_01_31_EVIDENCE_LEDGER.md`: August is closed with the 08-06 missing Daily date retained and W36 still open.
+Current natural-month authority after the 2026-09-01 reconciliation is the [archived August final evidence ledger](../historical-audits/04-evidence-and-closure-ledgers/2026-08-31--august-01-31--evidence-ledger.md) (original path `docs/AUGUST_2026_01_31_EVIDENCE_LEDGER.md`): August is closed with the 08-06 missing Daily date retained and W36 still open.
 
 ## Historical and temporal interpretation / 历史与时间解释
 
