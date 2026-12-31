@@ -1,5 +1,12 @@
 # Monthly Strategic Blueprint — Current
 
+## Current routing — 2026-12-31 14:37 Shanghai / YEAR_SIDE_AS_OF / MONTH_OPEN
+
+- [December strategic blueprint](../monthly/2026-12-strategic-blueprint.md): provisional current owner, fixed review base `5c889339b1ff858e2fe6fcdedd581c53ee194375`, exact 31 dated merged Native delivery identities and 62 original A1/A2 delivery identities retained. Current day partial; not a final natural-month or annual task.
+- W49–W52 prior closed documentary syntheses retained; W53 2026-side Dec28–31 weaving appended to eight existing paired theory owners. ISO W53 remains OPEN, Jan01–03 outside 2026 scope, full-week and month FINAL NOT_DUE.
+- Scope-bounded documentary synthesis only; no runtime/experimental reproduction, source promotion, historical rewrite or new scheduled task. Earlier dated routing blocks preserve their own evidence clocks.
+
+
 ## Current routing — 2026-12-31 / December MONTH_OPEN
 
 - Native [#643](https://github.com/lostlight530/agent-foundations/pull/643) was merged at [`2721298`](https://github.com/lostlight530/agent-foundations/commit/2721298ab19fe80d94ce91438c8645b7bd7d99a9); one bilingual Memory source-review identity `foundations/research/daily/2026-12-31/cache-evidence-freshness` ([EN owner](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/en/Memory_System.md), [ZH owner](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/zh/Memory_System.md)). The actual primary-source retrieval `2026-12-30T16:21:45Z` UTC examined RFC 9111 §§4.2, 4.2.3–4.3.4: representation age, freshness and reuse constraints; no cache or Agent runtime experiment or Verified Core admission.

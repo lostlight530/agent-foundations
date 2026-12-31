@@ -1,5 +1,12 @@
 # 月度战略蓝图 — 当前状态
 
+## 当前入口校准 — 2026-12-31 上海 14:37 / YEAR_SIDE_AS_OF / MONTH_OPEN
+
+- [十二月战略蓝图](../monthly/2026-12-strategic-blueprint.md)：当前暂定owner，固定核对基线 `5c889339b1ff858e2fe6fcdedd581c53ee194375`，保留31个日期的原始 Native 合并交付身份及62项 A1/A2 原始交付身份；当前末日仍为部分日，不作为自然月最终结算或独立年度任务
+- 此前 W49–W52 闭合文档综合保留；W53 2026年度侧12月28–31日编织附加于现有八个双语理论owner，ISO W53保持 OPEN，1月1–3日不纳入年度侧，完整周与自然月 FINAL NOT_DUE
+- 仅有界文档综合；无新增运行时实验复现、来源晋升、历史改写或调度任务；早期入口保留各自证据时钟
+
+
 ## 当前入口校准 — 2026-12-31 / 十二月 MONTH_OPEN
 
 - Native [#643](https://github.com/lostlight530/agent-foundations/pull/643) 合并于 [`2721298`](https://github.com/lostlight530/agent-foundations/commit/2721298ab19fe80d94ce91438c8645b7bd7d99a9)；一项双语 Memory 文献核对身份 `foundations/research/daily/2026-12-31/cache-evidence-freshness`（[英文 owner](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/en/Memory_System.md)、[中文 owner](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/zh/Memory_System.md)）；实际一手来源读取 `2026-12-30T16:21:45Z` UTC，核对 RFC 9111 §§4.2, 4.2.3–4.3.4 的表示年龄、新鲜度与复用约束，未执行缓存或 Agent 运行时实验，未晋升 Verified Core
