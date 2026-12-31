@@ -22,11 +22,11 @@ For current repository truth, follow the repository's native implementation, evi
 
 The repository has a public Zenodo software publication dated **2026-09-16**.
 
-- DOI: `10.5281/zenodo.22791169`
-- DOI resolver: `https://doi.org/10.5281/zenodo.22791169`
+- Software-family concept DOI: [10.5281/zenodo.22791169](https://doi.org/10.5281/zenodo.22791169)
+- Initial archived version DOI: [10.5281/zenodo.22791170](https://doi.org/10.5281/zenodo.22791170) (`v2026.09-open-research-baseline`)
 - Code repository: `https://github.com/lostlight530/agent-foundations`
 
-This DOI is an archival publication identifier, not a moving identifier for every later `main` revision. Later repository changes must not be represented as part of the archived publication unless a new archival release explicitly includes them.
+The concept DOI identifies the software family; the version DOI identifies the September 16 archived release. Neither identifies every later `main` revision. Later changes belong to a specific archive only when that archive explicitly includes them.
 
 A future archived release should preserve this record as point-in-time publication history and use its own confirmed release metadata. DOI presence, citation metadata, or archival availability does not by itself establish claim support, implementation status, validation status, scientific validity, or reproduction.
 
@@ -79,3 +79,17 @@ The November 10 archived repository snapshot is `v2026.11-ten-day-evidence-check
 - Software-family concept DOI: [10.5281/zenodo.22791169](https://doi.org/10.5281/zenodo.22791169)
 
 The Zenodo version record identifies the exact GitHub tag as its source reference. This is an immutable 2026-11-10 snapshot; subsequent changes on `main` are not part of this archive. The concept DOI remains the software-family identifier and is intentionally distinct from the version DOI.
+
+## Additional verified release lineage — 2026-12-31 AS_OF
+
+The [DataCite concept record](https://api.datacite.org/dois/10.5281/zenodo.22791169) returned ten `HasVersion` relations. All ten version records were retrieved individually and each returned the matching `IsVersionOf` family DOI, version tag and `IsSupplementTo` GitHub tag URL; all ten GitHub release publication times and tag commit refs were resolved. The 5 previously unlisted version records below complete the earlier dated lineage without replacing the original historical entries. The archive issue date comes from DataCite; the release timestamp and commit come from GitHub.
+
+| Archived version tag | DataCite issued date | GitHub published UTC | Tagged commit | Exact version DOI |
+| --- | --- | --- | --- | --- |
+| [`v2026.10-30-evidence-snapshot`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.10-30-evidence-snapshot) | 2026-10-30 | `2026-10-30T15:44:25Z` | [`ee927506340ecbc1e20f5feb5fcb3892fcaa8300`](https://github.com/lostlight530/agent-foundations/commit/ee927506340ecbc1e20f5feb5fcb3892fcaa8300) | [10.5281/zenodo.23811389](https://doi.org/10.5281/zenodo.23811389) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.23811389)) |
+| [`v2026.11-twenty-day-evidence-checkpoint`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.11-twenty-day-evidence-checkpoint) | 2026-11-20 | `2026-11-20T04:55:47Z` | [`1c58bebddb57288d7988ba0f3c65ec0ad6f35abc`](https://github.com/lostlight530/agent-foundations/commit/1c58bebddb57288d7988ba0f3c65ec0ad6f35abc) | [10.5281/zenodo.24387219](https://doi.org/10.5281/zenodo.24387219) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.24387219)) |
+| [`v2026.11-30-evidence-checkpoint`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.11-30-evidence-checkpoint) | 2026-11-30 | `2026-11-30T12:15:19Z` | [`62ea52303eae9e4751c367ca13c73b420e73c081`](https://github.com/lostlight530/agent-foundations/commit/62ea52303eae9e4751c367ca13c73b420e73c081) | [10.5281/zenodo.24683516](https://doi.org/10.5281/zenodo.24683516) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.24683516)) |
+| [`v2026.12-10-d10-as-of-evidence-checkpoint`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-10-d10-as-of-evidence-checkpoint) | 2026-12-10 | `2026-12-10T07:51:12Z` | [`19767fedba22ed8966abbcb41db19e61b7f4529d`](https://github.com/lostlight530/agent-foundations/commit/19767fedba22ed8966abbcb41db19e61b7f4529d) | [10.5281/zenodo.25039109](https://doi.org/10.5281/zenodo.25039109) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.25039109)) |
+| [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | `2026-12-20T06:06:16Z` | [`75f94b32bed57add549a4ee3202b26e2b2e1ad56`](https://github.com/lostlight530/agent-foundations/commit/75f94b32bed57add549a4ee3202b26e2b2e1ad56) | [10.5281/zenodo.25440813](https://doi.org/10.5281/zenodo.25440813) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.25440813)) |
+
+This readback identifies the published metadata and GitHub tag targets as of December 31; the archived ZIP contents were not compared byte for byte with Git. No new release, DOI, annual closure, independent scientific validation, runtime receipt or adoption claim is created. The family fields in `CITATION.cff` and `codemeta.json` retain their existing concept DOI and September 16 baseline date.
