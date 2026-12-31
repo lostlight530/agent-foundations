@@ -12,6 +12,14 @@ This is a navigation and archive-routing document, not an A1/A2, D-series, Nativ
 - Independent A1/A2 and D-series: dated records belong in this directory when actually produced under the [independent-maintenance guide](../../FOUNDATION/independent-gpt/README.md) and [maintenance contract](../../FOUNDATION/MAINTENANCE.md); existing task IDs, dependencies, cutoff rules and producer identities remain unchanged
 - [Historical archive index](../INDEX.md) · [December 2026 archive](../2026-12/) · [2026 fixed release](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-31-evidence-snapshot)
 
+## January 1 retained records | 1 月 1 日已留存记录
+
+- Native Tools Native Daily: [English owner](../../docs/en/Tool_System.md) · [中文 owner](../../docs/zh/Tool_System.md) — locate the dated January 1 section in each cumulative owner; the bilingual pair is one research identity
+- Independent [A1 source-content review](2027-01-01-a1-source-content-review.md) · [A2 month-content review](2027-01-01-a2-month-content-review.md)
+- Current links identify retained records, not an additional execution or closure; their own evidence and cutoff govern interpretation
+
+本节仅链接实际留存的 Native 与独立 A1/A2，研究身份、观察时点和验收边界仍以对应记录为准，不计新增运行或周期闭合
+
 ## Evidence cutoff | 证据边界
 
 The 2026 release is an immutable software/evidence snapshot, not proof that all calendar-period work has closed. Preserve the actual 2026 execution, release and retrieval cutoffs; the new January route does not move, rewrite, or relabel those records. Any later December closure or W53 completion belongs to its original canonical period owner and requires actual evidence.

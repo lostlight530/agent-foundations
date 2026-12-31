@@ -93,3 +93,13 @@ The [DataCite concept record](https://api.datacite.org/dois/10.5281/zenodo.22791
 | [`v2026.12-20-d20-as-of-evidence-checkpoint`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-20-d20-as-of-evidence-checkpoint) | 2026-12-20 | `2026-12-20T06:06:16Z` | [`75f94b32bed57add549a4ee3202b26e2b2e1ad56`](https://github.com/lostlight530/agent-foundations/commit/75f94b32bed57add549a4ee3202b26e2b2e1ad56) | [10.5281/zenodo.25440813](https://doi.org/10.5281/zenodo.25440813) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.25440813)) |
 
 This readback identifies the published metadata and GitHub tag targets as of December 31; the archived ZIP contents were not compared byte for byte with Git. No new release, DOI, annual closure, independent scientific validation, runtime receipt or adoption claim is created. The family fields in `CITATION.cff` and `codemeta.json` retain their existing concept DOI and September 16 baseline date.
+
+## Verified year-end release continuation — 2027-01-01
+
+The December 31 archival snapshot is separately identified by its published Git tag and version DOI. The earlier dated lineage above retains its original inspection cutoff; the existing software-family concept DOI and release tags are unchanged.
+
+| Version | GitHub publication (UTC) | Tagged commit | Version DOI |
+| --- | --- | --- | --- |
+| [`v2026.12-31-evidence-snapshot`](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-31-evidence-snapshot) | `2026-12-31T08:15:07Z` | [`37cfd58b8d080e55dea56c0e7259fb5874f81192`](https://github.com/lostlight530/agent-foundations/commit/37cfd58b8d080e55dea56c0e7259fb5874f81192) | [10.5281/zenodo.25826918](https://doi.org/10.5281/zenodo.25826918) ([DataCite](https://api.datacite.org/dois/10.5281/zenodo.25826918)) |
+
+The DataCite record declares the exact version tag, the repository-tag URL as `IsSupplementTo`, and the existing concept DOI as `IsVersionOf`; the concept record independently lists this version in `HasVersion`. The snapshot does not establish a closed natural week or month, or a new research task.
