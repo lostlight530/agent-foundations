@@ -4,9 +4,9 @@
 
 [January 2027 audit routing](2027-01/README.md) · [December 2026 independent archive](2026-12/) · [2026 fixed release](https://github.com/lostlight530/agent-foundations/releases/tag/v2026.12-31-evidence-snapshot)
 
-The January directory is prepared for future independently evidenced A1/A2 and D-series records; it creates no task result and preserves all earlier paths and cutoffs. ISO 2026-W53 still runs through 2027-01-03 Asia/Shanghai; a calendar-year boundary does not close that week or alter the December as-of records.
+The January directory retains the actual January 1 [A1 source-content review](2027-01/2027-01-01-a1-source-content-review.md) and [A2 month-content review](2027-01/2027-01-01-a2-month-content-review.md). Later independently evidenced A1/A2 and D-series records belong here when produced. This navigation creates no task result and preserves all earlier paths and cutoffs. ISO 2026-W53 still runs through 2027-01-03 Asia/Shanghai; a calendar-year boundary does not close that week or alter the December as-of records.
 
-一月入口只接续目录与导航，既有档案、周身份和证据时点不变，不新增运行、闭合或验收记录
+一月入口链接已留存的一月一日 A1/A2 原始记录，后续按实际证据归档；本页仅为导航，既有档案、周身份和证据时点不变，不新增运行、闭合或验收记录
 
 
 This directory archives historical External Independent GPT audit, correction, evidence-accounting, reconciliation, and maintenance records for Agent Foundations. Archived bodies are moved with their original Git blobs; archive placement does not rewrite their historical observations or verification state.
@@ -53,9 +53,9 @@ Not archived here:
 | November 8 A1/A2 post-merge quality reconciliation | `05-maintenance-and-reconciliation/2026-11-08-a1a2-postmerge-quality-reconciliation.md` | `historical-audits/2026-11/2026-11-08-a1a2-postmerge-quality-reconciliation.md` |
 | November 10 Foundations A1/A2 source adjudication | `05-maintenance-and-reconciliation/2026-11-10-strict-nov08-nov09-foundations-a1a2-source-adjudication.md` | `historical-audits/2026-11/2026-11-10-strict-nov08-nov09-foundations-a1a2-source-adjudication.md` |
 
-## Current recovery note
+## Historical recovery checkpoint — 2026-09-15
 
-As of 2026-09-15, `05-maintenance-and-reconciliation/2026-09-13--sep-01-13--maintenance-reconciliation.md` is the latest completed independent maintenance record preserved in this archive. Its internal `CURRENT_MAINTENANCE_RECORD` label is the record's write-time role, not a live path under `docs/`.
+At the 2026-09-15 checkpoint, `05-maintenance-and-reconciliation/2026-09-13--sep-01-13--maintenance-reconciliation.md` was the latest completed independent maintenance record preserved in this archive. Its internal `CURRENT_MAINTENANCE_RECORD` label is the record's write-time role, not a live path under `docs/`.
 
 Current repository authority remains with the active `FOUNDATION/` evidence, provenance, review, source-registry, and maintenance contracts together with current repository evidence. The archive preserves point-in-time interpretation and does not replace those current surfaces.
 
@@ -66,7 +66,7 @@ The old paths remain recoverable through Git history. The archive is historical 
 
 - `05-maintenance-and-reconciliation/2026-09-19--sep-19--maintenance-reconciliation.md` — 2026-09-19 S49 source/state reconciliation
 
-As of 2026-09-19 this is the latest completed independent periodic-maintenance record in the archive. Current FOUNDATION contracts, source registry and current repository evidence remain higher authority for present interpretation.
+At the 2026-09-19 checkpoint this was the latest completed independent periodic-maintenance record in the archive. Current FOUNDATION contracts, source registry and current repository evidence remain higher authority for present interpretation.
 
 ## 2026-10-29 forward status-scope erratum
 
