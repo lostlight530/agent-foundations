@@ -742,6 +742,19 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
 #evidence-contract [style*="color:#f87171"]{color:#ffadad!important}
 @media(max-width:680px){.af-evidence-links{grid-template-columns:repeat(auto-fit,minmax(142px,1fr))}}
 
+/* Five independent document-reading axes; no axes are scored or connected by implication. */
+.af-axis-guide{font-size:.85rem;line-height:1.6;color:#d7c89d;margin:0 0 15px}
+.af-axis-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:start;margin:14px 0 19px}
+.af-axis{border:1px solid #63583d;background:#171711;border-radius:6px;padding:0;min-width:0}
+.af-axis summary{list-style:none;cursor:pointer;padding:11px;display:grid;grid-template-columns:1fr auto;gap:7px;align-items:center;color:var(--axis-accent);min-height:114px;outline-offset:3px}
+.af-axis summary::-webkit-details-marker{display:none}.af-axis summary svg{grid-column:1/-1;display:block}
+.af-axis .axis-name{min-width:0;overflow-wrap:anywhere;font-size:.88rem;line-height:1.35}.af-axis small{display:block;font:10px var(--font-mono);letter-spacing:.06em;margin-bottom:6px;opacity:.85}
+.af-axis[open]{border-color:var(--axis-accent)}.af-axis[open] .axis-mark{font-size:0}.af-axis[open] .axis-mark:after{content:"−";font-size:1.1rem}
+.af-axis summary:focus-visible{outline:2px solid var(--axis-accent)}.af-axis .axis-reading{border-top:1px solid #3d3728;padding:11px;font-size:.82rem;line-height:1.55;color:#d6ceb8}
+.af-axis .axis-reading p{margin:0 0 9px}.af-axis .axis-reading ul{display:grid;gap:5px;list-style:none;margin:0 0 11px;padding:0}.af-axis code{display:block;font-size:.69rem;color:var(--axis-accent);overflow-wrap:anywhere;background:#10100d;padding:5px;border-left:2px solid var(--axis-accent)}
+.af-axis .axis-reading .axis-limit{border-top:1px solid #3d3728;padding-top:8px;margin:0}
+@media(max-width:900px){.af-axis-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.af-axis summary{min-height:82px}}@media(max-width:520px){.af-axis-grid{grid-template-columns:1fr}.af-axis summary{min-height:64px;grid-template-columns:38px 1fr auto}.af-axis summary svg{grid-column:auto}}
+
 </style>
 </head>
 <body>
@@ -839,17 +852,33 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
   <div style="text-align:center; margin-top:12px; font-family:var(--font-ui); font-size:10px; color:var(--text-dim); letter-spacing:2px;">
     <!-- Evidence Contract -->
   </div>
-  <div id="evidence-contract" style="max-width:720px; margin:0 auto 2rem; padding:1.2rem 1.5rem; border:1px solid var(--gold); border-radius:12px; background:rgba(199,154,54,0.04);">
+  <div id="evidence-contract" style="max-width:100%; margin:0 auto 2rem; padding:1.2rem 1.5rem; border:1px solid var(--gold); border-radius:12px; background:rgba(199,154,54,0.04);">
     <div style="font-family:var(--font-ui); font-size:10px; letter-spacing:2px; color:var(--gold); text-transform:uppercase; margin-bottom:10px;">
       <span lang="en">Evidence Contract</span>
       <span lang="zh">证据合同</span>
     </div>
-    <div style="display:flex; flex-wrap:wrap; gap:8px 16px; font-family:var(--font-mono); font-size:11px;">
-      <span style="color:#22c55e;">◉ Claim State / 声明状态</span>
-      <span style="color:#a78bfa;">◉ Evidence Level / 证据等级</span>
-      <span style="color:#facc15;">◉ Mapping State / 映射状态</span>
-      <span style="color:#94a3b8;">◉ Implementation State / 实现状态</span>
-      <span style="color:#f87171;">◉ Validation State / 验证状态</span>
+    <p class="af-axis-guide"><span lang="en">Open each axis independently to read its exact schema vocabulary. Multiple axes may remain open; no score is computed.</span><span lang="zh">独立展开五个证据轴，阅读对应 Schema 的原始合法词汇；可以同时展开多个证据轴，不计算综合评分</span></p>
+    <div class="af-axis-grid">
+      <details class="af-axis" style="--axis-accent:#86cda4" open>
+        <summary><svg viewBox="0 0 38 26" width="38" height="26" aria-hidden="true"><path d="M3 13h32" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="13" r="3" fill="none" stroke="currentColor"/><circle cx="19" cy="13" r="4" fill="none" stroke="currentColor"/><circle cx="31" cy="13" r="3" fill="none" stroke="currentColor"/></svg><span class="axis-name"><small>01 / STATE</small><span lang="en">Claim state</span><span lang="zh">声明状态</span></span><span class="axis-mark" aria-hidden="true">+</span></summary>
+        <div class="axis-reading"><p><span lang="en">How the scoped proposition is currently recorded</span><span lang="zh">指定范围中的主张如何记录</span></p><ul><li><code>OBSERVED</code></li><li><code>SUPPORTED</code></li><li><code>PROPOSED</code></li><li><code>HYPOTHESIS</code></li><li><code>CONTESTED</code></li><li><code>RETIRED</code></li></ul><p class="axis-limit"><span lang="en">SUPPORTED is bounded by the cited assumptions, data, configuration, metric and source version</span><span lang="zh">SUPPORTED 仅在所引假设、数据、配置、指标与来源版本范围内成立</span></p></div>
+      </details>
+      <details class="af-axis" style="--axis-accent:#baa9e8">
+        <summary><svg viewBox="0 0 38 26" width="38" height="26" aria-hidden="true"><path d="M3 13h32" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="13" r="3" fill="none" stroke="currentColor"/><circle cx="19" cy="13" r="4" fill="none" stroke="currentColor"/><circle cx="31" cy="13" r="3" fill="none" stroke="currentColor"/></svg><span class="axis-name"><small>02 / EVIDENCE</small><span lang="en">Evidence level</span><span lang="zh">证据等级</span></span><span class="axis-mark" aria-hidden="true">+</span></summary>
+        <div class="axis-reading"><p><span lang="en">Which type of evidence object is cited</span><span lang="zh">所引用的证据对象属于哪一类</span></p><ul><li><code>E0_REPOSITORY_TEST</code></li><li><code>E1_PRIMARY_STANDARD</code></li><li><code>E2_PEER_REVIEWED</code></li><li><code>E3_REPRODUCIBLE_PREPRINT</code></li><li><code>E4_PREPRINT</code></li><li><code>E5_BACKGROUND</code></li><li><code>E6_UNVERIFIED</code></li></ul><p class="axis-limit"><span lang="en">Evidence class does not determine local implementation or truth</span><span lang="zh">证据分类不能自动决定本地实现或真值</span></p></div>
+      </details>
+      <details class="af-axis" style="--axis-accent:#eac981">
+        <summary><svg viewBox="0 0 38 26" width="38" height="26" aria-hidden="true"><path d="M3 13h32" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="13" r="3" fill="none" stroke="currentColor"/><circle cx="19" cy="13" r="4" fill="none" stroke="currentColor"/><circle cx="31" cy="13" r="3" fill="none" stroke="currentColor"/></svg><span class="axis-name"><small>03 / MAPPING</small><span lang="en">Mapping state</span><span lang="zh">映射状态</span></span><span class="axis-mark" aria-hidden="true">+</span></summary>
+        <div class="axis-reading"><p><span lang="en">How a source relates to the design or proposition</span><span lang="zh">来源与设计或研究声明之间的关系</span></p><ul><li><code>DIRECT_REQUIREMENT</code></li><li><code>DESIGN_ANALOGY</code></li><li><code>CANDIDATE_MECHANISM</code></li><li><code>COUNTEREVIDENCE</code></li><li><code>OUT_OF_SCOPE</code></li></ul><p class="axis-limit"><span lang="en">Documentary interpretation is not implementation</span><span lang="zh">文档层解释不等于运行时实现</span></p></div>
+      </details>
+      <details class="af-axis" style="--axis-accent:#abc1d9">
+        <summary><svg viewBox="0 0 38 26" width="38" height="26" aria-hidden="true"><path d="M3 13h32" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="13" r="3" fill="none" stroke="currentColor"/><circle cx="19" cy="13" r="4" fill="none" stroke="currentColor"/><circle cx="31" cy="13" r="3" fill="none" stroke="currentColor"/></svg><span class="axis-name"><small>04 / IMPLEMENTATION</small><span lang="en">Implementation state</span><span lang="zh">实现状态</span></span><span class="axis-mark" aria-hidden="true">+</span></summary>
+        <div class="axis-reading"><p><span lang="en">Whether a corresponding artifact implements the behavior</span><span lang="zh">是否存在实现该行为的对应产物</span></p><ul><li><code>NOT_IMPLEMENTED</code></li><li><code>REFERENCE_ONLY</code></li><li><code>PARTIAL_PROTOTYPE</code></li><li><code>IMPLEMENTED</code></li></ul><p class="axis-limit"><span lang="en">IMPLEMENTED requires a concrete repository artifact, not citation alone</span><span lang="zh">IMPLEMENTED 需要具体仓库产物，不能仅凭引用</span></p></div>
+      </details>
+      <details class="af-axis" style="--axis-accent:#e1a39a">
+        <summary><svg viewBox="0 0 38 26" width="38" height="26" aria-hidden="true"><path d="M3 13h32" stroke="currentColor" stroke-width="1.5"/><circle cx="7" cy="13" r="3" fill="none" stroke="currentColor"/><circle cx="19" cy="13" r="4" fill="none" stroke="currentColor"/><circle cx="31" cy="13" r="3" fill="none" stroke="currentColor"/></svg><span class="axis-name"><small>05 / VALIDATION</small><span lang="en">Validation state</span><span lang="zh">验证状态</span></span><span class="axis-mark" aria-hidden="true">+</span></summary>
+        <div class="axis-reading"><p><span lang="en">What kind of verification was actually performed</span><span lang="zh">实际进行了哪类验证</span></p><ul><li><code>NOT_TESTED</code></li><li><code>STATIC_CHECKED</code></li><li><code>EXPERIMENTALLY_TESTED</code></li><li><code>REPRODUCED</code></li><li><code>EXTERNALLY_REVIEWED</code></li></ul><p class="axis-limit"><span lang="en">A static documentary check is not a runtime experiment</span><span lang="zh">静态文档检查不是运行时实验</span></p></div>
+      </details>
     </div>
     <p style="font-family:var(--font-ui); font-size:11px; color:var(--text-dim); margin-top:8px; line-height:1.5;">
       <span lang="en">Five orthogonal axes are recorded independently, not five alternative evidence statuses. A supported paper may remain a design analogy, reference-only and not tested locally. Canonical vocabulary: <a href="https://github.com/lostlight530/agent-foundations/blob/main/FOUNDATION/EVIDENCE.md">FOUNDATION/EVIDENCE.md</a>; allowed values: <a href="https://github.com/lostlight530/agent-foundations/blob/main/FOUNDATION/claim.schema.json">claim.schema.json</a>. Missing metadata does not imply verification.</span>
@@ -1217,9 +1246,6 @@ body.show-zh .af-nav [lang="zh"]{display:inline}
     '.section-label, .triple-card, #evidence-contract, .matrix-table, .repo-item, .timeline-item, .anomaly-item, .footer'
   )]
 
-  document.querySelectorAll('#evidence-contract > div:nth-of-type(2) > span').forEach(node => {
-    node.classList.add('evidence-axis')
-  })
 
   if (!reduced && typeof IntersectionObserver === 'function') {
     const observer = new IntersectionObserver((entries, io) => {
