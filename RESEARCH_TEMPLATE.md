@@ -79,7 +79,7 @@ Use `UNKNOWN`, `NOT_APPLICABLE`, `NOT_EXECUTED`, or `NOT_OBSERVED` instead of in
 
 Use public roles rather than personal identifiers. Label document inspection, executed checks and independent reproduction separately. If a source or validation record is restricted, give only a permitted stable reference or mark it unavailable; do not publish the payload or upgrade the verification level. Analytical updates do not satisfy a periodic obligation unless the owning workflow accepts them
 
-只记可公开的角色，不抄个人身份。文献核对、实际运行和独立复现分开写；受限来源只提供获准公开的定位信息，否则标为不可获取，不公开原始内容、不提高核验等级。按需补充不自动抵扣周期任务
+只记可公开的角色，不抄个人身份；文献核对、实际运行和独立复现分开写；受限来源只提供获准公开的定位信息，否则标为不可获取，不公开原始内容、不提高核验等级；按需补充不自动抵扣周期任务
 
 ## Research question / 研究问题
 
