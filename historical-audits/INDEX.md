@@ -272,3 +272,6 @@ The [December 19 A2 source register](2026-12/2026-12-19-a2-month-content-review.
 
 </details>
 
+## Directory-local navigation
+
+The archive-class directories and retained 2026 month directories contain local navigation pages, separate from original evidence. They identify source and relation records without adding an audit identity. The existing January routing remains the current period entrance; historical files retain their original bodies and cutoffs.
