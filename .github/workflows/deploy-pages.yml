@@ -4,13 +4,23 @@ on:
   push:
     branches:
       - main
+  pull_request:
+    paths:
+      - 'index.html'
+      - 'README.md'
+      - 'docs/PAGES_MAINTENANCE.md'
+      - 'FOUNDATION/claim.schema.json'
+      - 'FOUNDATION/test_contract.py'
+      - 'FOUNDATION/validate.py'
+      - '.github/workflows/deploy-pages.yml'
+      - '.github/workflows/README.md'
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: ${{ github.event_name == 'pull_request' && github.ref || 'pages' }}
   cancel-in-progress: false
 
 jobs:
@@ -20,8 +30,12 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Configure Pages
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Verify static evidence reader
+        run: python3 -m unittest FOUNDATION.test_contract.PagesReaderTests
       - name: Prepare artifact directory
+        if: github.event_name != 'pull_request'
         shell: bash
         run: |
           set -euo pipefail
@@ -29,11 +43,13 @@ jobs:
           cp index.html public/
           cp -R docs public/
       - name: Upload Pages artifact
+        if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
           path: public
 
   deploy:
+    if: github.event_name != 'pull_request'
     needs: build
     permissions:
       pages: write

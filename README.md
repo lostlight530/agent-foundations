@@ -9,6 +9,8 @@
 
 [Read-only web overview / 只读网页](https://lostlight530.github.io/agent-foundations/) · [Five-axis evidence reader / 五轴证据导读](https://lostlight530.github.io/agent-foundations/#evidence-contract) · [Open Research / 开放科研](./OPEN_RESEARCH.md) · [Research Template / 科研模板](./RESEARCH_TEMPLATE.md)
 
+The Pages build checks the five-axis static reader against the canonical schema before packaging; this is a presentation regression, not scientific validation. / Pages 构建在打包前检查五轴静态导读与规范 Schema 的一致性；此项仅为展示层回归，不是科学验证
+
 Agent Foundations is a bilingual theory, evidence, and architecture-decision base for reasoning about agent systems. It is not an implemented autonomous-agent runtime. Claims are bounded by named evidence, assumptions, mapping state, implementation state, and validation state.
 
 Agent Foundations 是用于研究智能体系统的双语理论、证据与架构决策基础，不是已实现的自治智能体运行时；本仓库的声明受明确证据、假设、映射状态、实现状态与验证状态约束；

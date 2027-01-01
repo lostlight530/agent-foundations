@@ -5,6 +5,8 @@ import json
 import unittest
 import tempfile
 from pathlib import Path
+from html.parser import HTMLParser
+from collections import Counter
 from unittest.mock import patch
 
 
@@ -194,6 +196,77 @@ class ReadmeNarrativeTests(unittest.TestCase):
         for heading in level_two_headings:
             with self.subTest(heading=heading):
                 self.assertIn(" / ", heading)
+
+
+class EvidenceReaderParser(HTMLParser):
+    """Inspect static schema projections independently of scientific validation."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.axes = {}
+        self.current = None
+        self.code = None
+        self.ids = []
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if "id" in a:
+            self.ids.append(a["id"])
+        if tag == "a" and "href" in a:
+            self.links.append(a["href"])
+        if tag == "details" and "af-axis" in a.get("class", "").split():
+            key = a.get("data-evidence-axis")
+            if not key or key in self.axes:
+                raise ValueError("missing or duplicate evidence axis")
+            self.current = {"values": [], "summaries": 0, "figures": 0, "languages": set()}
+            self.axes[key] = self.current
+        if self.current is not None:
+            if tag == "summary":
+                self.current["summaries"] += 1
+            if tag == "svg" and a.get("aria-hidden") == "true":
+                self.current["figures"] += 1
+            if a.get("lang") in {"en", "zh"}:
+                self.current["languages"].add(a["lang"])
+            if tag == "code":
+                self.code = []
+
+    def handle_data(self, data):
+        if self.code is not None:
+            self.code.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "code" and self.code is not None:
+            self.current["values"].append("".join(self.code).strip())
+            self.code = None
+        if tag == "details":
+            self.current = None
+
+
+class PagesReaderTests(unittest.TestCase):
+    def test_five_independent_evidence_axes(self):
+        root = MODULE_PATH.parents[1]
+        page = (root / "index.html").read_text(encoding="utf-8")
+        schema = json.loads(MODULE_PATH.with_name("claim.schema.json").read_text(encoding="utf-8"))
+        keys = ("state", "evidence", "mapping", "implementation", "validation")
+        parsed = EvidenceReaderParser()
+        parsed.feed(page)
+        parsed.close()
+        self.assertEqual(set(parsed.axes), set(keys))
+        self.assertFalse([item for item, count in Counter(parsed.ids).items() if count > 1])
+        for key in keys:
+            axis = parsed.axes[key]
+            self.assertEqual(axis["values"], schema["properties"][key]["enum"], key)
+            self.assertEqual(axis["summaries"], 1)
+            self.assertEqual(axis["figures"], 1)
+            self.assertEqual(axis["languages"], {"en", "zh"})
+        self.assertIn("evidence-contract", parsed.ids)
+        self.assertIn("#evidence-contract", parsed.links)
+        for path in ("EVIDENCE.md", "claim.schema.json"):
+            self.assertIn(f"https://github.com/lostlight530/agent-foundations/blob/main/FOUNDATION/{path}", parsed.links)
+        self.assertNotIn("\u3002", page)
+        self.assertIn("https://lostlight530.github.io/agent-foundations/#evidence-contract", README_TEXT)
+        self.assertIn("native disclosure controls", (root / "docs/PAGES_MAINTENANCE.md").read_text(encoding="utf-8"))
+
 
 if __name__ == "__main__":
     unittest.main()
