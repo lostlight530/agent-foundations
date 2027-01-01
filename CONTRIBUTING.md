@@ -99,3 +99,7 @@ For review, pin the revision actually examined. Use public role labels and put o
 Follow `SECURITY.md` for sensitive reports. Do not publish credentials, private data, or exploit details requiring coordinated disclosure.
 
 Contributions to repository-owned work are submitted under the current `LICENSE`. Third-party sources retain their own attribution and licensing. Git/PR history remains the source of contribution attribution.
+
+## Repository infrastructure
+
+See the [GitHub contribution and automation index](.github/INDEX.md) for the local template, workflow and maintenance boundaries. The repository-root README remains the public project entry point.
