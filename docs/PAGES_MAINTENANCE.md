@@ -4,7 +4,7 @@ The deployed static source is root `index.html`; the Pages workflow `.github/wor
 
 ## Current vs historical
 
-- **Current**: evidence-first bilingual reading interface; interpret research claims through the index, evidence vocabulary, source register, provenance and independently recorded implementation/validation axes
+- **Current**: evidence-first bilingual reading interface; the five native disclosure controls at [`#evidence-contract`](https://lostlight530.github.io/agent-foundations/#evidence-contract) expose independently selectable claim, evidence, mapping, implementation and validation vocabularies drawn from `FOUNDATION/claim.schema.json`. Read their limits in `FOUNDATION/EVIDENCE.md`, then follow the index, source register and provenance. The controls work with keyboard input and without JavaScript, do not score evidence and do not change claim metadata
 - **Archived versions**: earlier root homepage at main `15a61191ac7166762493b13a0ea25cc9bb7cf999`, and the frontend before this repair at `41a1b029f57fc0cbb5dfed3e2ce33ff6b16f1f95`, both recoverable through Git history
 - The four-domain research history, dated timeline and canonical `FOUNDATION/**` research files remain separate from current verified-document claims
 
