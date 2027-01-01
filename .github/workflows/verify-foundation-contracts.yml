@@ -1,0 +1,61 @@
+name: Verify Foundation documentary contracts
+
+on:
+  pull_request:
+    paths:
+      - 'FOUNDATION/ARCHITECTURE.md'
+      - 'FOUNDATION/COLLABORATION.md'
+      - 'FOUNDATION/MEMORY.md'
+      - 'FOUNDATION/TOOLS.md'
+      - 'FOUNDATION/INDEX.md'
+      - 'FOUNDATION/EVIDENCE.md'
+      - 'FOUNDATION/SOURCES.md'
+      - 'FOUNDATION/PROVENANCE.md'
+      - 'FOUNDATION/REVIEW.md'
+      - 'FOUNDATION/MAINTENANCE.md'
+      - 'FOUNDATION/claim.schema.json'
+      - 'FOUNDATION/validate.py'
+      - 'FOUNDATION/test_contract.py'
+      - 'README.md'
+      - 'index.html'
+      - 'docs/PAGES_MAINTENANCE.md'
+      - '.github/workflows/*.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'FOUNDATION/ARCHITECTURE.md'
+      - 'FOUNDATION/COLLABORATION.md'
+      - 'FOUNDATION/MEMORY.md'
+      - 'FOUNDATION/TOOLS.md'
+      - 'FOUNDATION/INDEX.md'
+      - 'FOUNDATION/EVIDENCE.md'
+      - 'FOUNDATION/SOURCES.md'
+      - 'FOUNDATION/PROVENANCE.md'
+      - 'FOUNDATION/REVIEW.md'
+      - 'FOUNDATION/MAINTENANCE.md'
+      - 'FOUNDATION/claim.schema.json'
+      - 'FOUNDATION/validate.py'
+      - 'FOUNDATION/test_contract.py'
+      - 'README.md'
+      - 'index.html'
+      - 'docs/PAGES_MAINTENANCE.md'
+      - '.github/workflows/*.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify documentary core and contract tests
+        env:
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: |
+          python3 --version
+          python3 FOUNDATION/validate.py
+          python3 -m unittest FOUNDATION.test_contract -v
