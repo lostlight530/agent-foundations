@@ -100,6 +100,20 @@ review state != maintenance action
 maintenance action != scientific evidence
 ```
 
+## Retained design and plan history / 历史设计与计划
+
+- [2026-08-05 README narrative repair design](specs/2026-08-05-readme-narrative-repair-design.md) — dated approved design baseline
+- [2026-08-05 README narrative repair implementation plan](plans/2026-08-05-readme-narrative-repair.md) — retained implementation plan, not a current execution queue
+
+The [2026-08-28 public-document audit](../historical-audits/02-document-audits/2026-08-28--foundation-documents--document-audit.md) classified these as two retained spec/plan histories. Preserve their original instructions, checkboxes, base and status as provenance, not evidence of current workflow or task completion. The plan's former `.github/workflows/verify-foundation.yml` path is absent from the current main; use the current [maintenance contract](MAINTENANCE.md), actual workflow tree, validator and tests for present work. Update neither plan nor design merely for routine research maintenance.
+
+## Dated commemorative records / 一次性纪念记录
+
+- [2026-10-28 disciplinary study](CS_COMMEMORATION_2026-10-28_AGENT_SYSTEMS_THEORY.md) — independent bilingual static research note, not a canonical claim map
+- [2026-11-30 ChatGPT anniversary reflection](../CHATGPT_4TH_ANNIVERSARY.md) — dated commemorative narrative
+
+These links preserve discoverability without admitting new source IDs, Claim IDs, validation states, runtime capabilities or recurring research tasks.
+
 ## Generated and historical material / 生成与历史材料
 
 `docs/en/**` and `docs/zh/**` preserve the broader bilingual generated research stream. `historical-audits/**` preserves point-in-time corrections, reconciliations, document audits, and evidence/closure ledgers.
