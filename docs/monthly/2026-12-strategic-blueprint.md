@@ -143,3 +143,18 @@ Only documentary research and routing updates in the current owner locations. No
 ## 中文阅读口径
 
 本月截至上述实际上海部分日截点，保留31个逻辑日期 Native 原始合并交付身份及62项独立 A1/A2 原始交付身份；31日A1覆盖1–30日、A2覆盖1–31日部分日，不能把月末路径存在等同全天完成或科学验收。W49–W52为保留的既往闭合周度文档综合；W53仅编织年度内12月28–31日当前证据，1月1–3日不纳入；十二月仍 MONTH_OPEN，完整W53、自然月最终结论均 NOT_DUE。取消请求与终态、版本读取与行动准入、来源键与效果归属、缓存表示年龄与外部事实新鲜度分别保留边界。中英文、多个owner、同一来源重复使用都不是增加独立实验计数；本次只保留实际文档与交付对账，未重跑运行时或历史实验、未新增Verified Core声明、未改写历史或调度。
+
+
+## Post-boundary December settlement — 2027-01-03
+
+**Current calendar disposition (separate from the original Dec31 AS_OF header above):**
+
+- Logical month: 2026-12 Asia/Shanghai, interval ended 2027-01-01 00:00 +08:00 (2026-12-31T16:00Z). Actual post-boundary documentary review 2027-01-02T16:12:17.674Z, fixed current main `7fa416f2546738ed2611c987a35eb9f724f67d3a`.
+- Month Closure Status: CLOSED (calendar and retained documentary inventory)
+- Task Status: PARTIAL_DOCUMENTARY_MONTHLY_REVIEW / NO_SCIENTIFIC_PROMOTION. Original AS_OF observation time, partial final-day status, prior producer identities, and missing historical execution states above remain unchanged.
+- Daily coverage: 31/31 logical dates, 31/31 original merged PR delivery identities, exact merge SHA and corresponding English/Chinese changed-file pairs independently rechecked against the provider API; no duplicated bilingual or combined weekly identity.
+- Weekly coverage: W49–W52 4/4 retained merged weekly delivery identities verified by merge SHA; W53 portion Dec28–31 stays at its own prior AS_OF cutoff. Whole ISO W53 not yet due (ends Jan4 00:00 +08:00); do not promote the December slice into full weekly closure.
+
+**Final-day classification:** Dec31 original Native #643 merge 2721298ab19fe80d94ce91438c8645b7bd7d99a9 at 2026-12-30T16:23:15Z; exact English and Chinese Memory_System sections at that merge read back (RFC9111 cached evidence age versus outside-state freshness), one study lineage, no HTTP or Agent runtime experiment.
+
+**Remaining scientific and observation boundaries:** the final day has a retained original documentary delivery, but completeness of the unobserved remainder of Dec31 is UNKNOWN / NOT_OBSERVED_AT_ORIGINAL_CUTOFF. No new December data are inferred from later January reports, no raw historical command or external validation is reconstructed, and no original calendar or scientific gap becomes a success. This closure follows the existing natural-month and final-date-retention contract; it is a post-boundary inventory decision, not a full-month operational measurement or scientific certificate. No historical Daily/Weekly bytes or original AS_OF wording altered.
