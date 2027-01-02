@@ -1,5 +1,17 @@
 # Tool System: Policy Optimization & Value Alignment via NLP RL
 
+
+## 2027-01-03 Native Daily — Conditional mutation does not establish actor authority
+
+Logical date 2027-01-03 Asia/Shanghai; direct primary standards read 2027-01-02T16:04Z, current Git revision `e9ab723472155d9884f3b2ce6038af2454557c44`. [RFC 9110 §13.1.1](https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.1), [§8.8.3.2](https://www.rfc-editor.org/rfc/rfc9110.html#section-8.8.3.2), [§13.1.4](https://www.rfc-editor.org/rfc/rfc9110.html#section-13.1.4). Standards-track source, not a new publication.
+
+If-Match conditions mutation on a strong entity-tag comparison (or existence for a wildcard). This prevents certain lost updates, but is not a permission grant. If the precondition fails, the requested method must not execute; a server may report a successful status when it judges the same change has already occurred. Therefore an accepted response cannot by itself establish which actor executed a transition, particularly when multiple actors produce equivalent changes. If-Match takes precedence over the less precise date condition when both are present.
+
+Transfer to the current Tools domain: separate (1) authenticated actor and authorized operation, (2) target identity, exact revision precondition and evaluation, (3) actual effect receipt with actor/operation identity and post-state revision. A successful equality check is neither a capability grant nor a receipt; an equivalent state is not proof of the requesting actor's execution. Candidate comparison only, not local implementation. Five axes: CLAIM=HYPOTHESIS; EVIDENCE=E1_PRIMARY_STANDARD; MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED. No verified-core promotion, new Sxx or deployed API.
+
+Control plan (NOT_EXECUTED): A/B clients read same strong tag; A writes with matching tag; B sends stale tag; compare method execution, effect count, response, and actor attribution; include duplicate requested payload, weak tag, wildcard, invalid auth separately. This standard's optional successful response on already-effective mutations requires an independent operation receipt for attribution, not simply a response status. No network mutations performed; local and external runtime tests NOT_EXECUTED. English and Chinese sections one source lineage.
+
+
 <a id="current-tools-worked-boundary"></a>
 ## Historical policy objective and authority requirements
 
