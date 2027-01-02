@@ -2123,3 +2123,18 @@ ISO自然周12月28日至1月3日仍为 OPEN；截至实际部分日截点 2026-
 **继承日期输入：** [12月28日协作](https://github.com/lostlight530/agent-foundations/blob/eb48123ffd5032000c317ce34978a7f309318743/docs/zh/Collaboration_System.md) · [12月29日记忆](https://github.com/lostlight530/agent-foundations/blob/a302a6324707321d16496d7ddc544b77be4d5dec/docs/zh/Memory_System.md) · [12月30日工具](https://github.com/lostlight530/agent-foundations/blob/f8a767ae901560a81d2c6192462291a5086afcc1/docs/zh/Tool_System.md) · [12月31日记忆](https://github.com/lostlight530/agent-foundations/blob/2721298ab19fe80d94ce91438c8645b7bd7d99a9/docs/zh/Memory_System.md)；**关系：** 12月29日固定 Qwen Code S1 设计和32组构造世界有限控制区分版本身份准确、可见且已发布的查找（4组）与活动且授权的行动（1组），保留8项断言。31日对 RFC 9111 §§4.2、4.2.3–4.3.4 的有限文献核对分离来源字节身份、年龄、验证与允许复用。版本键匹配及表示验证成功仍可能无法判定当前外部事实或权限；这是两个不同证据输入的关系，不是内存运行时或缓存实验
 
 原声明及证据状态保留；不新增运行时测试、生产执行、外部复现或 Verified Core 晋升；十二月 `MONTH_OPEN`，2027年度侧1月1日至3日排除，完整 W53 结论 NOT_DUE；[十二月战略蓝图](../monthly/2026-12-strategic-blueprint.md) · [英文对应](../en/Memory_System.md)
+
+
+## 2027-01-02 Native Daily — 片段完整性已核验，不代表完整证据已保管
+
+**科研身份与采集**：`foundations/research/daily/2027-01-02/fragment-representation-custody`；Memory System；人类授权的 Native 前瞻文档研究，Asia/Shanghai 逻辑日期 2027-01-02；固定基线 `6ac61f0264af9ed35fb3804fc21fcdf6d9901e7b`；R. Polli、L. Pardue，[RFC 9530，Digest Fields](https://www.rfc-editor.org/rfc/rfc9530.html)，IETF Standards Track，2024 年 2 月发布，取代 RFC 3230；1 月 2 日在 UTC 09:21:50 本地对照前查阅官方渲染正文；这是今日研究流中的文献查阅，不是 1 月新发表声明
+
+**机制**：第 1.2、2、3、6.1 节分别区分传输内容字节的校验值与完整选定表示数据的校验值；附录 B.1–B.3 展示完整、空内容（HEAD）及部分（range）响应；内容编码及类型约束表示身份，摘要不认证响应头也不建立授权；收到的片段符合预期 Content-Digest 只支持对应字节的有限完整性，不能证明完整表示已收到或数据在事实层面正确
+
+**已执行对照**：2027-01-02T09:21:50Z，以 CPython 3.12.16 对 RFC 文本示例计算 base64(SHA-256(bytes))：完整字节 `b'{"hello": "world"}\\n'` 共 19 字节，区间 10–18（含两端）共 9 字节，以及空字节；完整摘要 `RK/0qy18MlBSVnWgjwz6lZEWjP/lF5HF9bvEF8FabDg=` 和片段摘要 `jjcgBDWNAtbYUXI37CVG3gRuGOAjaaDRGpIUFsdyepQ=` 均与文档示例一致；另构造 19 字节的表示 `b'{"jello": "world"}\\n'`，同区间字节一致而完整摘要不同，为 `4g6fBAZ013BI2IKAAb2yg3QpoO7ttWLQ8XNngCha9mM=`；空字节摘要与 RFC HEAD 内容摘要 `47DEQpj8HBSa+/TImW+5JCeuQeRkm5NMpJWZG3hSuFU=` 一致；五个 Python 断言通过（退出码 0）：长度、完整摘要、片段摘要、第二表示的片段相同且完整摘要不同、片段与完整摘要不同且空摘要相等；这是对明确字节输入的重算，不是实时 HTTP 交互或哈希碰撞实验
+
+**记忆系统设计映射**：分别保留表示身份、编码和类型、含两端的字节范围及总大小、带作用域及来源的预期摘要、实际收到的字节和重建结果；即使区间并集完整，也无法证明逐片段核验通过的数据来自同一表示，它们可能来自不同版本；候选完整性判断需要确定单一表示、区间完整覆盖、重叠内容一致，并对重建字节重新计算对应的完整表示摘要；权限和新鲜度作为独立证据保留；部分证据在所声明范围内仍有用途，不应丢弃也不应提升为完整证据；这扩展了 12 月 31 日区分缓存证据年龄与当前外部事实的论证：新鲜度不能填补缺失字节，完整字节同样不能确立当前事实
+
+**后续复验**：拟定的受控 HTTP range 实验需固定表示元数据，改变不同请求之间的源版本，引入缺口、重叠，并将重建字节的核验结果与独立预期摘要对比；今天没有执行 HTTP 实验或 Agent runtime，只核验了上述明确字节对照；不提议新增规范 Sxx 来源登记或 Verified Core 准入
+
+CLAIM=PROPOSED; EVIDENCE=E1_PRIMARY_STANDARD 加已执行的有界摘要对照；MAPPING=DESIGN_ANALOGY; IMPLEMENTATION=NOT_IMPLEMENTED; VALIDATION=NOT_TESTED（Agent 系统）；中英为同一科研身份，而非两次独立发现；[英文对应](../en/Memory_System.md)
