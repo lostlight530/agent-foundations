@@ -1,7 +1,7 @@
 # Security Policy
 
 
-Please report security-sensitive issues privately to the maintainer rather than opening a public issue.
+Please report security-sensitive issues privately to the maintainer through [GitHub Private Vulnerability Reporting](https://github.com/lostlight530/agent-foundations/security/advisories/new) rather than opening a public issue.
 
 ### 私密报告与理论／实现边界 / Private reporting and theory-to-implementation boundary
 
